@@ -1,0 +1,538 @@
+The idea is to find the "best" Wikipedia category match to each UMBEL concept, and expand UMBEL concepts with missing important category areas of Wikipedia. Missing concepts should first be supplied by Cyc if they exist. If not, the added missing concepts should be segregated into an "extended UMBEL" component.
+
+<div class="boxYellowDotted">'''Note:''' the documentation herein has been resurrected after a nearly four-year hiatus. As a result, many details are likely wrong. This current version will be used to re-run all steps based on [http://blog.dbpedia.org/2013/09/17/dbpedia-39-released-including-wider-infobox-coverage-additional-type-statements-and-new-yago-and-wikidata-links/ DBpedia v. 3.9]<ref name="dbpedia">The new 3.9 release now also contains type statements for articles without infobox that were inferred based on the link structure within the DBpedia knowledge base using the algorithm described in [http://www.heikopaulheim.com/docs/iswc2013.pdf Paulheim/Bizer 2013]. Applying the algorithm has allowed 440,000 new concepts to be typed. A similar algorithm was also used to identify and remove potentially wrong links from the knowledge base</ref>, at which time the documentation and scripts will be cleaned up and updated.</div>
+
+= I. Objectives =
+The overall objective of this effort is to reorganize Wikipedia content according to the UMBEL structure so as to have a better means of discovery, organization, inference and searching over Wikipedia content. Specific objectives to achieve this end include:
+* Find the "best" Wikipedia category match to each UMBEL concept
+* Review current initial mapping approach and results, which resulted in the mapping of about 60% of Wikipedia (EN) articles to UMBEL
+* Map remaining 40% of Wikipedia articles to UMBEL using 2-3 separate methods and voting reconciliation based on same
+* Expand UMBEL concepts with missing important category areas of Wikipedia
+* Missing concepts should first be supplied by Cyc if they exist; if not, the added concepts should be segregated into an "extended UMBEL" component
+* Test the above, including initial mappings
+* Produce counts and statistics throughout the entire processing pipeline
+* Document process
+* Map resulting types to SCO (semantic component ontology; likely done by SD).
+
+Meeting these objectives should lead to a more tractable, computable means for handling Wikipedia content.
+
+= II. Methodology =
+Efforts to date with Structured Dynamics' approach to mapping Wikipedia categories to UMBEL have followed this general process, which is also the sequence for sections presenting greater detail below:
+<ol type="A">
+<li> '''Allocate RCs to 'SuperTypes'''' - all existing UMBEL reference concepts (RCs) are allocated to one or more of 33 so-called 'SuperTypes'</li>
+<li> '''Clean''' - in order to have a "clean" set of Wikipedia categories to participate in the UMBEL mapping, a number of preliminary cleaning and pruning steps are undertaken, which may or may not all be applied to different mapping approaches</li>
+<li> '''Map''' - at various times, SD has applied six different mapping approaches to assign Wikipedia categories or individuals to either UMBEL SuperTypes (STs) or reference concepts (RCs)</li>
+<li> '''Summary and Consolidation''' - all mappings are summarized and consolidated</li>
+<li> '''Report and Document''' - correct and redress the current documentation gaps as these efforts are re-run</li>
+<li> '''Next Steps''' - key remaining next steps are summarized at the conclusion of the main narrative.</li>
+</ol>
+<div class="boxYellowDotted">'''Note:''' the files and scripts used in these steps are summarized in section '''III. Annotated Files and Scripts''', at the bottom of this document.</div>
+
+== A. Allocate RCs to 'SuperTypes' ==
+As a means to enable better management of UMBEL's approximately 28,000 reference concepts (RCs), each was manually mapped to one or more 33 current SuperTypes (more than 60% of RCs are assigned to a single ST, useful for disjoint analysis). The general process for these assignments is described in the [http://techwiki.umbel.org/index.php/UMBEL_-_Annex_G Annex G: UMBEL SuperTypes Documentation].
+
+SuperTypes are split into two main groupings. The four SuperTypes of Attributes, Abstract-level, Topics/Categories and Markets & Industries are designed to be fully non-disjoint, and do not participate in any disjoint assertions. About 10% of all RCs fall into this grouping.
+
+The remaining 29 SuperTypes are designed to be as disjoint as possible. Within the 90% of reference concepts that are putatively disjoint, about 65% are fully disjoint. How much they are disjoint and other commentary is provided in the main body of the aforementioned document.
+
+The SuperType analysis was not undertaken strictly for the purpose of mapping Wikipedia categories. However, since it was in place prior to the Wikipedia mapping process, it is leveraged in a few areas as described below.
+
+== B. Clean ==
+In order to have a "clean" set of Wikipedia categories to participate in the UMBEL mapping, since many of the steps are manual, a number of preliminary cleaning and pruning steps are undertaken. The file implementing this algorithm is "clean.php"
+
+The basic process is as follows:
+
+# Some basic cleaning is first applied to remove all underscores and URL encodings in prefLabels
+# Extraneous categories are removed from Wikipedia that will '''never''' participate in UMBEL mapping
+#* Administrative categories are the first removals
+#* Then, certain date-related categories are removed
+#* Then, certain "combined" categories (as signified by preposition constructs)
+#* This then results in a listing of legitimate, candidate categories
+# Categories clearly related to a particular superType or metadata are set aside
+# The remaining "clean" listing is what remains for further subsequent mapping (which will be added to those already linked to SuperTypes).
+
+The Mapping of this "clean" listing is covered in the next '''C. Map''' section.
+
+===Prune Administrative Categories and Simple Article Listings ===
+
+# Start by extracting all unique Wikipedia categories (should be about 473 K). Then, further removals include:
+#* Wikipedia administrative pages (~70K; based on cat_admin.csv)
+#* the 'Articles' category (~3.5 K; based on cat_articles.csv) <ref>Most "article" categories are simply topical or subject-oriented listings, and are not themselves a core part of the underlying Wikipedia structure. These are removed and set aside by:
+# Using _articles_ as a category removal match, and then create a file with (cat_articles.csv) to be used for counts and QA/QC.
+# The resulting file is the new working baseline (baseline_categories.csv). This is the file to be used for all efforts under the various remaining steps.</ref>
+# Note, that "Wikipedia" is a removal match, but there is a white list of desirable Wikipedia categories (~20; wikipedia_white.txt) that is added back in.
+
+The result is a new working baseline (~398 K; baseline_categories.csv) that is used for the next removal efforts under the various steps below.
+
+<div class="boxGreenDotted">'''Note:''' nearly all methods noted herein apply the administrative removals, but not the other cleaning methods.</div>
+
+Also note that a separate file of all removals (cat_admin.csv) is also created to be used for counts and QA/QC.
+
+Examples of the Wikipedia admin removal files include those that are entirely internal, Wikipedia administrative-related categories. For example:
+
+ Wikimedia_projects
+ Wikimedia_text_licensing_permissions
+ Wikimood_templates
+ Wikinews_administrators
+
+Inspect the actual files for a listing of all current removals (and the white list re-additions).
+
+===Prune Date-related Categories===
+Most date-tagged functional categories are then removed and set aside by:
+# Remove the date-prefaced categories as shown in the year_prefaced.csv. This file may eventually need a white list
+# Also remove all categories with trailing labels for years and decades (such as _1970 or _1920-1929 or _1980s), using the following regex:
+  ^.*_[0-9]{4}$
+  ^.*_[0-9]{4}-[0-9]{4}$
+  ^.*_[0-9]{4}s$
+<ol start="3"><li>Also remove the categories captured by the date_issues.txt list</li>
+<li>Based on all of these removals, create a separate file of all date removals (baseline_dates.csv).</li></ol>
+
+===Prune Preposition Categories===
+Involvement of prepositions in a Wikipedia category is deemed to indicate a "compound" category. A "compound" category is akin to a Cyc Fn category that either should likely result in a re-factored single category assignment, or an explicit mapping to more than one concept 
+# Based on the prepositions.txt file, remove all preposition-related categories one-by-one, each working from the baseline.csv file
+# For each preposition, write a file after each extraction containing the categories containing that preposition; name with its preposition label, such as baseline_about.csv. '''Note:''' these preposition extractions are not cumulative with regard to prior extractions; each list extraction should work off of the full baseline.csv.
+# Repeat for all prepositions in the prepositions.txt file.
+
+There are presently about 20 items in the preposition list.
+
+===Preliminary Mapped Removals and Interim Clean File===
+In order to make various mapping assignments more tractable, two interim mapping lists -- nationalities and occupations -- are applied to the working list above to produce a listing of about 82K mostly "clean" Wikipedia categories. This file, clean_categories.csv, is used in the next pruning step, and makes assignments to other STs easier to manage.
+
+=== Clean Basis for Assignments ===
+These steps result in some 82K Wikipedia categories. For other mapping steps, we also want to work with only substantive, parent categories in Wikipedia. For this purpose, we first identify all categories that also have a matching page with description (or a redirect to one), plus those which have child nodes below them (since those are putatively more important for organizational purposes within the Wikipedia category graph). This results in this kind of breakdown:
+{| style="margin-left: 20px" cellspacing="0" cellpadding="4" border="0"
+| CLEANw_o_Pg
+| "Clean" categories '''''without''''' a matching page
+| align="right" | 34,490
+|-
+| CLEANwPg
+| "Clean" categories '''''with''''' a matching page
+| align="right" | 47,987
+|-
+| CLEANwPgLeaf
+| "Clean" categories '''''with''''' a matching page, is leaf
+| align="right" | 12,715
+|-
+| CLEANwPgNoLeaf
+| "Clean" categories '''''with''''' a matching page, is '''''not''''' leaf
+| align="right" | 35,271
+|}
+
+Here are notes on the usage of these categories:
+* CLEANw_o_Pg is the listing of CLEANED categories that do NOT have a description page associated with the category; these are NOT used
+* CLEANwPg is the listing of CLEANED categories that HAVE a description page associated with the category; these are the first-tier candidates
+
+Note that CLEANw_o_Pg + CleanwPG equals about 82 K categories, the remainder from the previous steps.
+
+* CLEANwPgLeaf is the listing of CLEANED categories that HAVE a description page associated with the category; these are NOT used because they are terminal nodes without members
+* CLEANwPgNoLeaf is the listing of CLEANED categories that HAVE a description page associated with the category; these are ARE the basis for the remaining assignments.
+
+Note that CLEANwPgLeaf + CLEANwPgNoLeaf equals the total for CLEANwPg.
+
+The CleanwPgNoLeaf is also generated as a reusable file, wikipediaCategoriesArray.php.
+
+The logic surrounding the use or not of these pages may not withstand scrutiny.
+
+== C. Map ==
+At various times, SD has applied six different mapping approaches to assign Wikipedia categories or individuals to either UMBEL SuperTypes (STs) or reference concepts (RCs). These six mapping approaches are:
+
+# Wikipedia Categories
+# Wikipedia Category Lists to Individuals
+# Cyc-DBpedia
+# DBpedia Ontology
+# Semantic Vectors Method
+# Extension List Mappings
+
+These methods have all resulted in separate files. The consolidated statistics from these various methods are discussed in section '''D. Summary and Consolidation''' below.
+
+=== Map #1: Wikipedia Categories ===
+Using various string matching techniques, four files were generated that matched various extended lists against candidate UMBEL reference concepts (RCs). From these listings, a manual match was made to Wikipedia categories. The resulting mapping file of 2,987 concepts is shown in wikipediaCategories.n3.
+
+=== Map #2: Wikipedia Category Lists to Individuals ===
+This mapping approach takes takes the lists generated by the "clean.php" file (the pruning step) and then generates the N3 files with the final Wikipedia pages (individuals) categorization into UMBEL. This approach generates what we call the Wikipedia page to UMBEL Subject Concept mappings. This approach creates the baseline of individuals mappings. (Subsequent steps generate the other linkages, Proton, etc.)
+
+The basic script is the processWikipediaCategoriesLists.php. That script processes pre-made lists from:
+# lists_activities_geopolitical
+# lists_info-audio_organizations
+# lists_people1
+# lists_people2_topics
+and then:
+* puts the matching individuals into xxx_hasMapping.n3
+* gets counts for each category
+* writes out xxx_individuals.csv
+* writes out xxx_individuals.n3.
+
+Then, these files are later zipped.
+
+This approach produces the two largest files generated from any of the approaches:
+* wikipediaCategoriesListsIndividuals.n3
+* wikipediaCategoriesListsIndividualsHasMapping.n3.
+
+Both of these are stored in zip form, and need editors with large file capabilities in order to open.
+
+=== Map #3: Cyc-DBpedia ===
+This basic approach takes an initial listing of Cyc mappings to Wikipedia (made by Cycorp as part of the Opencyc effort) and checks to see if these same Cyc concepts are in UMBEL. If so, the linkage is added. If not, the discrepancy is noted.
+
+This approach works because the UMBEL reference concepts (RCs) are strictly a subset of the existing Cyc concepts.
+
+The basic approach follows these steps, using the cycWikipediaLinkage.php script: It 
+* Begins with an array of 42,278 Cyc-DBpedia pairs
+*# checks to see if Cyc concept is in UMBEL
+*# and then occurs in latest version of Cyc
+*# checks to see if arrayed item is in Wikipedia (DBpedia) and then writes out either:
+*#* cycWikipediaUmbelLinkages.csv
+*#* cycNotInUmbel.csv
+*#* cycNotExisting.csv.
+
+=== Map #4: DBpedia Ontology ===
+Each of the types in the [http://mappings.dbpedia.org/server/ontology/classes/ DBpedia ontology] were mapped manually to an individual UMBEL RC (reference concept). (This needs to be updated to DBpedia version 3.9 <ref name="dbpedia" />).
+
+Then, all pages categorized by that DBpedia ontology class were assigned to the appropriate UMBEL RC; see dbpediaOntologyPages.n3. This file was also then reified with the mapping method in dbpediaOntologyHasMapping.n3.
+
+There is no script associated with this method, though the data files contain the manual assignments.
+
+=== Map #5: Semantic Vectors Method ===
+The [http://code.google.com/p/semanticvectors/ Semantic Vectors] method was created by the <code>processWikipediaCategoriesSemanticVectors.php</code> script, and then renamed before being put on the UMBEL Github repo.
+
+The <code>processWikipediaCategoriesSemanticVectors.php</code> script:
+* applies to about 20628 categories
+* gets the individuals for the SV category
+* uses the "wikipedia_umbel_v3.csv" file to do the wikipedia/umbel linkage.
+
+The "wikipedia_umbel_v3.csv" file was created by a SV procedure (a script that uses the SV library to process the stuff) and then was manually cleaned before releasing. However, we cannot find the script that generate the wikipedia_umbel_v3.csv file, likely because we lost it at some point over the last 4 years. It was likely derived from the files generated by a semanticvectorsWikipeda.php kind of script, which was then manually cleaned and renamed.
+
+The existing <code>semanticvectorsWikipedia.php</code> works by:
+* stoplist applied
+* runs the Java SemanticVectors program (http://code.google.com/p/semanticvectors/)
+* creates a score for each clean category in relation to prefLabel and altLabel from UMBEL using the un-positioned index
+* writes to umbelCategoriesToWikipediaXXX.csv.
+
+=== Map #6: Extension List Mappings ===
+Mapping method is based on matching Wikipedia category name extensions, builds off of the listing in '''Map #1: Wikipedia Categories'''. Mapping target is one of the documented lists in Summary_Lists_Assignments_20101219.xls and the ExtendedLists folder, with the overall mapping with full correspondences shown in wikipediaCategoriesListsToUmbel.csv.
+
+== D. Summary and Consolidation ==
+A couple of summary scripts may be run to help consolidate the mappings. We then compare the summaries and point to strengths and weaknesses of the current approach.
+=== Possible Consolidation Scripts ===
+The <code>checkWikipediaPagesExistenceInUmbel.php</code> script checks if Wikipedia pages coming from the Cyc-Dbpedia mapping exist in the OpenCyc or UMBEL datasets. This script flags if there is a Cyc-DBpedia link missing in UMBEL. This script queries 6703 listed Wikipedia pages in either:
+# wikipediaPagesSV-Stats
+# dbpediaOntologyLinkageIndividuals-Stats
+# wikipediaPagesLists-Stats 
+and then writes results to either:
+# cycDbpediaPagesNotInUmbel.csv
+# cycDbpediaPagesInUmbel.csv
+
+Both files were noted earlier.
+
+The <code>cycWikipediaPagesHandsMapping.php</code> mapping appears to be created manually. This appears to be a Cyc to wikipedia linkage cleaned manually, which leads to the mapping of more UMBEL-Wikipedia pages:
+* begins with 19014 mapped UMBEL concepts
+** 9300 are Existing Cyc
+** 6730 are New Cyc
+** 2982 are SV Assigns to Wikipedia Categories
+* this file assigns the hasMapping value per above to the ManualNearlyEquivalent
+* this file is also a good source for where the mapping derived from
+
+=== Summary Mappings ===
+Here is the summary by count metrics for the various mapping approaches noted in the previous section:
+
+{|  style="text-align: left; width: 100%;" border="1" cellpadding="4" cellspacing="0" 
+|  style="vertical-align: top; font-weight: bold; text-align: center; background-color: rgb(255, 255, 204)" | File
+|  style="vertical-align: top; font-weight: bold; text-align: center; background-color: rgb(255, 255, 204)" | DBpedia Total
+|  style="vertical-align: top; font-weight: bold; text-align: center; background-color: rgb(255, 255, 204)" | DBpedia Unique
+|  style="vertical-align: top; font-weight: bold; text-align: center; background-color: rgb(255, 255, 204)" | UMBEL Unique
+|  style="vertical-align: top; font-weight: bold; text-align: center; background-color: rgb(255, 255, 204)" | UMBEL predicate
+|  style="vertical-align: top; font-weight: bold; text-align: center; background-color: rgb(255, 255, 204)" | Notes
+|- 
+|  colspan="6" rowspan="1" style="vertical-align: top; background-color: rgb(255, 255, 242)" | <span style="font-weight: bold;">Category Mappings</span><br />
+|- 
+|  style="vertical-align: top;" | wikipediaCategories.n3
+|  style="vertical-align: top; text-align: right;" | 2,983
+|  style="vertical-align: top; text-align: right;" | 2,982
+|  style="vertical-align: top; text-align: right;" | 2,785
+|  style="vertical-align: top; text-align: right;" | correspondsTo
+|  style="vertical-align: top; text-align: right;" | [1]
+|- 
+|  colspan="6" rowspan="1" style="vertical-align: top; background-color: rgb(255, 255, 242)" | <div style="font-weight: bold; float: left; width: 200px;">Individual Mappings</div><div style="float: right; text-align: right; width: 30px;">[2]</div>
+|- 
+|  style="vertical-align: top;" | wikipediaCategoriesListsIndividuals.n3
+|  style="vertical-align: top; text-align: right;" | 4,395,905
+|  style="vertical-align: top; text-align: right;" | &lt; 2,724,730
+|  style="vertical-align: top; text-align: right;" | 1,668
+|  style="vertical-align: top; text-align: right;" | relatesTo (31 STs)
+|  style="vertical-align: top; text-align: right;" | [3]
+|- 
+|  style="vertical-align: top;" | cycPages.n3
+|  style="vertical-align: top; text-align: right;" | 16,030
+|  style="vertical-align: top; text-align: right;" | 15,694
+|  style="vertical-align: top; text-align: right;" | 16,028
+|  style="vertical-align: top; text-align: right;" | correspondsTo
+|  style="vertical-align: top; text-align: right;" | [4]
+|- 
+|  style="vertical-align: top;" | dbpediaOntologyPages.n3
+|  style="vertical-align: top; text-align: right;" | 896,423
+|  style="vertical-align: top; text-align: right;" | 659,561
+|  style="vertical-align: top; text-align: right;" | 184
+|  style="vertical-align: top; text-align: right;" | rdf:type
+|  style="vertical-align: top; text-align: right;" | [5]
+|- 
+|  style="vertical-align: top;" | wikipediaCategoriesSVIndividuals.n3
+|  style="vertical-align: top; text-align: right;" | 111,920
+|  style="vertical-align: top; text-align: right;" | 102,959
+|  style="vertical-align: top; text-align: right;" | 2,484
+|  style="vertical-align: top; text-align: right;" | relatesTo (31 STs)
+|  style="vertical-align: top; text-align: right;" | [6]
+|- 
+|  colspan="6" rowspan="1" style="vertical-align: top; background-color: rgb(255, 255, 242)" | <div style="font-weight: bold; float: left; width: 200px;">Extended List Mappings</div>
+|- 
+|  style="vertical-align: top;" | wikipediaCategoriesListsToUmbel.csv
+|  style="vertical-align: top; text-align: right;" | 206,986
+|  style="vertical-align: top; text-align: right;" | 179,096
+|  style="vertical-align: top; text-align: right;" | 5,123
+|  style="vertical-align: top; text-align: right;" | needs final mapping
+|  style="vertical-align: top; text-align: right;" | [7]
+|}
+
+[1] - all source mappings are DBpedia categories; mapping method is umbel:ManualNearlyEquivalent
+
+[2] - all source mappings are individual DBpedia pages
+
+[3] - aggregates all of the individual DBpedia pages associated with the manually mapped list extensions; mapping target is one of the 31 SuperTypes; mapping method is umbel:HeuristicNotSpecified
+
+[4] - based on Cycorp manual mappings between Cyc and DBpedia; mapping method is umbel:ManualNearlyEquivalent
+
+[5] - predicate is rdf:type; based on SD manual mappings between the DBpedia ontology and specific UMBEL concepts; mapping method is umbel:ExternalDBOntologyMapping
+
+[6] - based on manual selections of the semantic vectors scoring matches in wikipedia_umbel_v3.xls (denoted by the items marked with 'x'); mapping target is one of the 31 SuperTypes; mapping method is umbel:AutomaticInspectedSV; also labelled elsewhere as Wikipedia-UMBEL.n3
+
+[7] - mapping method is based on matching Wikipedia category name extensions; mapping target is one of the documented lists in Summary_Lists_Assignments_20101219.xls and the ExtendedLists folder, with the overall mapping with full correspondences shown in wikipediaCategoriesListsToUmbel.csv.
+
+=== Strengths ===
+SD's approach to date appears to have these strengths:
+# Mappings of about 60% of Wikipedia categories to UMBEL SuperTypes
+# Mappings of about 30% of Wikipedia categories to about 60% of UMBEL reference concepts
+# Multiple mapping methods used
+# Many mappings done manually; putatively of higher quality
+# Unique and good ways Wikipedia categories and pages can be associated with STs to improve later assignments or disambiguation
+# PHP scripting framework for extensions and modifications
+# Spreadsheet (CSV) approach to manual management.
+
+=== Weaknesses ===
+SD's approach to date has these weaknesses:
+# Incomplete coverage of either UMBEL or Wikipedia categories or pages with any single method
+# Too long a history since scripts and runs last done; documentation is stale (and perhaps inaccurate in many areas!!) and base DBpedia (Wikipedia) has progressed much in past nearly 4 years
+# Certain existing methodology steps -- such as segregating major Wikipedia category areas such as dates, nationalities, etc. -- need focused, new attention to extend mappings beyond STs
+# 'Places' were given inadequate consideration in the last mappings. Given that GeoNames mappings are now explicit, improve the application of places (i.e., exclusion lists, mappings) to the prior methodology
+# Cursory results inspection of results shows a small (?) percentage of misassignments, seemingly across all or most methods. No public release of data should be made without appropriate testing and vetting
+# No use of multiple methods to establish a voting approach
+# Minimal use of machine techniques (semantic vectors, only), with what is done poorly done and documented
+# Inadequate use of existing Wikipedia assets; firstly, by relying on DBpedia, secondly, by ignoring non-Infobox options
+# Needs to be a complete inspection and re-do (not to mention improvements) from prior methods.
+
+== E. Report and Document ==
+As noted, the documentation herein has been resurrected after about a two-year hiatus. As a result, many details are likely wrong. This current version will be used to re-run all steps based on [http://blog.dbpedia.org/2013/09/17/dbpedia-39-released-including-wider-infobox-coverage-additional-type-statements-and-new-yago-and-wikidata-links/ DBpedia v. 3.9]<ref name="dbpedia" />, at which time the documentation and scripts will be cleaned up and updated.
+
+= III. Annotated Files and Scripts =
+== Allocate RCs to 'SuperTypes' ==
+There were many intermediate files and scripts used to create the SuperTypes in the first place, as documented in [http://techwiki.umbel.org/index.php/UMBEL_-_Annex_G Annex G: UMBEL SuperTypes Documentation]. However, since the ultimate means of placement was manual, only the summary retrieval files are shown here.
+=== Files ===
+The Files folder provides a list of XML files that present the specific UMBEL reference concepts (RCs) as mapped to a respective SuperType (ST):
+ abstract_level.xml
+ activities.xml
+ animals.xml
+ attributes.xml
+ audio_info.xml
+ chemistry.xml
+ diseases.xml
+ drugs.xml
+ earthscape.xml
+ events.xml
+ extraterrestrial.xml
+ facilities.xml
+ financeeconomy.xml
+ fooddrink.xml
+ geopolitical.xml
+ marketsindustries.xml
+ naturalphenomena.xml
+ naturalsubstances.xml
+ notations.xml
+ numbers.xml
+ organizations.xml
+ persontypes.xml
+ plants.xml
+ products.xml
+ prokaryotes.xml
+ protisfungus.xml
+ society.xml
+ structuresinfo.xml
+ time.xml
+ topicscategories.xml
+ visualinfo.xml
+ workplaces.xml
+ writteninfo.xml
+
+=== Scripts ===
+* get.sh is the series of cURL calls to retrieve the specific ST assignments.
+
+== Clean ==
+The Clean files and scripts relate to trimming down the Wikipedia categories (as obtained from DBpedia) to a clean, workable subset.
+=== Files ===
+In the pruning of admin and article categories, here are the files, located in the Files folder:
+* categories.csv - the starting basis of about 473 K categories from Wikipedia (DBpedia v 3.5)
+* cat_admin.csv - these are the Wikipedia administrative category pages to be removed
+* cat_articles.csv - these are the article categories to be removed
+* wikipedia_white.txt - these are desired categories that contain the term "wikipedia" that should be added back in to the working category list
+* baseline_categories.csv - this is the resulting listing of useful, working Wikipedia categories after the removals above.
+
+In the pruning of date-related categories, here are the files, located in the Files folder:
+* year_prefaced.txt - this is a listing of some 48K Wikipedia categories to be removed that have a date- (or year-) related prefix
+* regex.txt - this is the regex specification also used for date removals, as contained in the clean.php script (see below); this file also includes some other early lists (please ignore)
+* removed_dates.csv - this is an additional listing of date-related files that have issues and are also removed
+* baseline_dates.csv - this is a listing of working Wikipedia categories after the date removals
+
+In the pruning of preposition-related categories, here are the files, located in the Files folder:
+* prepositions.txt - this is the listing of the 23 prepositions within Wikipedia category names to be removed.
+
+Finally, as noted, to make manual assignments more tractable, two initial mapping categories -- nationalities and occupations -- were removed along with categories that were not terminal nodes. This file is also located in the Files folder:
+* clean_categories.csv - a listing of about 40K files for manual assignments.
+
+=== Scripts ===
+The file implementing the various Wikipedia category cleaning steps is "clean.php".
+
+A starting array of the clean 40 K Wikipedia categories is provided by wikipediaCategoriesArray.php.
+
+== Map ==
+Here is the annotated summary of the various mapping files and scripts.
+=== Files ===
+For the Wikipedia Categories mapping approach, here are the associated files:
+* lists_activities_geopolitical.csv - this is the first of four parts, activities to geopolitical, with the associated UMBEL concept marked
+* lists_info-audio_organizations.csv - this is the second of four parts, from info-audio to organizations, with the associated UMBEL concept marked
+* lists_people1.csv - this is the third of four parts, with the first part of people listings, with the associated UMBEL concept marked
+* lists_people2_topics.csv - this is the last of four parts, from the continuation of people listings to topics, with the associated UMBEL concept marked
+* lists_notes.csv - these are some useful notes for future processing and updates of these lists
+* wikipediaCategories.n3 -- this is the formal mapping file showing the relationships created by hand mapping of some 2500 Wikipedia categories to UMBEL reference concepts
+* wikipediaCategoriesHasMapping.n3 -- this is the addition to the file above that includes the assertion about how the mapping was done. 
+
+For the Wikipedia Category Lists to Individuals mapping approach, here are the associated files:
+* wikipediaCategoriesListsIndividuals.zip -- these relationships were created from the linkage between the Wikipedia categories and their linkage to the UMBEL Reference Concept (RC) structure.
+* wikipediaCategoriesListsIndividualsHasMapping.zip -- these are the reified statements that specifies how the assertions have been made (and so, their relative quality) in the file above.
+
+For the Cyc-DBpedia mapping approach, here are the associated files:
+* cycPages.n3 -- these relationships were created from the Cyc linkage to direct Wikipedia pages. This is a special set of linkage that links the pages to the concepts they (nearly) represent
+* cycPagesHasMapping.n3 -- these are the reified statements that specifies how the assertions have been made (and so, their relative quality) in the above file
+* cycNotExisting.csv -- these are the Cyc classes defined in the linkage file that are not in Cyc anymore (probably changed their URI); there are 527
+* cycNotInUmbel.csv -- these are the Cyc concepts not in UMBEL (most of them looks like named entities); the count is 30,340
+* cycWikipediaUmbelLinkages.csv -- these are the actual DBpedia/Umbel links that have been created from that linkage; the count is 11,410.
+
+For the DBpedia Ontology mapping approach, here are the associated files:
+* dbpediaOntologyPages.zip -- these relationships were created from the linkage between the DBpedia Ontology and the UMBEL Reference Concept structure
+* dbpediaOntologyHasMapping.zip -- these are the reified statements that specify how the assertions have been made (and so, their relative quality) in the file above.
+
+For the Semantic Vectors Method mapping approach, here are the associated files:
+* wikipedia_umbel_v3.xls -- the listing of all SV scores, with an 'x' noting the final choice
+* wikipedia_umbel_SV_final.xls -- the final file of 2,992 matches
+* wikipediaCategoriesSVIndividuals.zip -- these relationships were created from the linkage between the Wikipedia categories and their linkage to the UMBEL Reference Concept structure using Semantic Vectors as post-processing method
+* wikipediaCategoriesSVIndividualHasMapping.zip -- these are the reified statements that specifies how the assertions have been made (and so, their relative quality) in the above file.
+
+For the Extension List Mappings mapping approach, here are the associated files:
+* ExtendedLists folder -- the central listing of items in each extension list, plus the Wikipedia categories assigned to each
+* Summary_Lists_Assignments_20101219.xls -- the source of the extension listings, many other stats
+* wikipediaCategoriesListsToUmbel.csv -- with the overall mapping with full correspondences shown. Provides each manual list item, plus the matches in the Wikipedia categories and the individual pages within same.
+
+=== Scripts ===
+Since they were manually assigned, there are no scripts for the Wikipedia Categories mapping approach.
+
+For the Wikipedia Category Lists to Individuals mapping approach, here are the associated scripts:
+
+For the Cyc-DBpedia mapping approach, here are the associated scripts:
+* CycWikipediaLinkage.php -- which is the basic processing script, as noted above
+* cycWikipediaPagesHandsMapping.php -- this script presents the manual mapping of the Cyc-DBpedia pairs with respect to the method used and how the mapping is qualified.
+
+Since they were manually assigned, there are no scripts for the DBpedia Ontology mapping approach.
+
+For the Semantic Vectors Method mapping approach, here are the associated scripts:
+* processWikipediaCategoriesSemanticVectors.php -- gets the individuals for the SV category and uses the "wikipedia_umbel_v3.csv" file to do the wikipedia/umbel linkage
+* semanticvectorsWikipedia.php -- runs the Java SemanticVectors program (http://code.google.com/p/semanticvectors/) and creates a score for each clean category in relation to prefLabel and altLabel from UMBEL using the un-positioned index.
+
+For the Extension List Mappings mapping approach, we are not sure if an associated script exists.
+
+== Consolidate ==
+Both consolidation files and scripts may be misplaced!
+
+=== Files ===
+<div class="boxRedDotted">'''Note:''' may be missing these files!</div>
+* wikipediaPagesSV-Stats
+* dbpediaOntologyLinkageIndividuals-Stats
+* wikipediaPagesLists-Stats 
+
+and then writes results to either:
+# cycDbpediaPagesNotInUmbel.csv
+# cycDbpediaPagesInUmbel.csv
+
+=== Scripts ===
+* <code>checkWikipediaPagesExistenceInUmbel.php</code> -- checks if Wikipedia pages coming from the Cyc-Dbpedia mapping exist in the OpenCyc or UMBEL datasets. This script flags if there is a Cyc-DBpedia link missing in UMBEL
+* <code>cycWikipediaPagesHandsMapping.php</code> -- appears to manually map the Cyc to Wikipedia linkage.
+
+== Unvetted ==
+Following are some of the notable scripts that are either older versions or not yet placed and tested with respect to the earlier processing workflow.
+
+=== Files ===
+During the rapid development of nearly four years ago, frequent updates and revisions were being created, each saved under its own date-stamped folder and files. Some of these versions are incomplete. Thus, it was sometimes necessary to retrieve earlier archived versions to find a missing file. This means that all files together are likely not operable.
+
+There also may be some scope and data value differences in the lists and assignments therein. No values in any of these analyses should be used publicly prior to re-running the analysis.
+
+=== Scripts ===
+Scripts are the more problematic items. All needed to change with each revision, and some scripts were adapted to other purposes, renamed or not always kept current with the changing manual assignment lists.
+
+== Report and Document ==
+This file, plus its necessary updates as material gets inspected further, is the key result of this step.
+
+= IV. Next Steps =
+The first step is to correct the '''Weaknesses''' noted in section '''D. Summary and Consolidation''' above. A plan also needs to be developed to address this and other issues in this section.
+
+=== Basic UMBEL Improvements ===
+* Extend current mappings to include large, aggregate "set asides" such as dates, places, the lists categories, etc.
+* Extend and refine the disjoint overlaps between existing SuperTypes (STs)
+* Remove the Workplace ST in UMBEL and its consolidation with the Facility ST
+* Review current UMBEL predicates for usefulness/applicability
+
+=== Extend and Improve Wikipedia Linkages ===
+* Update to DBpedia v. 3.9;<ref name="dbpedia" /> repeat all scripts and existing mappings
+* Do SV analysis (including single pages) for the remaining 11033 RCs (already 16884 of the 27917 are mapped) and make an assignment for them 
+* For new assignments based on individual pages, find (if it exists) any eponymous Wikipedia categories for those pages for treatment like other Wikipedia category <--> RC matches
+* Based on the above, work out a methodology and propagate Wikipedia instances around key <code>correspondsTo</code> predicates<ref>See as a possible methodology springboard, Prateek Jain, Peter Z. Yeh, Kunal Verma, Reymonrod G. Vasquez, Mariana Damova, Pascal Hitzler and Amit P. Sheth, 2010. "Contextual Ontology Alignment of LOD with an Upper Ontology: A Case Study with Proton," technical report submitted for publication; see http://knoesis.wright.edu/library/download/prateek_tech_report_2010.pdf.</ref>
+* Refine and transition of many of the <code>relatedToXXX</code> predicate assignments to full <code>rdf:type</code> or <code>rdf:subClassOf</code>
+* Extend the class mappings between UMBEL reference concepts and Wikipedia instances.
+
+=== Extend the Structure ===
+* http://techwiki.umbel.org/index.php/Wikipedia_Mapping_-_Extending_the_UMBEL_Structure.
+
+=== Better Metadata Characterizations ===
+* Transfer of deconstructed Wikipedia category metadata to instance characterizations
+* Evaluation, consolidation and metadata transfer from the Wikipedia infobox attributes to instances.
+
+=== More Mappings ===
+* Re-establishment of the earlier linkages shown in the prior Annex A to the UMBEL Specifications (mappings to FOAF, SIOC, MO, PO, etc)
+* Establishment of linkages to new LOD cloud vocabularies and ontologies.
+
+=== Web Services, Related ===
+* Update the existing [http://umbel.structureddynamics.com/ UMBEL Web service] to the new structure
+* Create a vocabulary and modification facility (including CRUD, with permissions; see this [http://demo.citizen-dan.org/conStruct/browse Citizen Dan example]) on the UMBEL Web site
+* Create a Web service for tagging submitted content with UMBEL, including RDFa option.
+
+= V. Notes on Other Approaches =
+Existing notes on various miscellaneous topics are covered here. These old references may be significantly out of date and not terribly useful.
+== Alternative/Supplementary Cleaning Options ==
+* http://home.comcast.net/~thundergnat/guiprep.html
+* http://wiki.apache.org/solr/AnalyzersTokenizersTokenFilters
+* get to some common encoding 
+* split on case
+* remove most punctuation ( ( , . _ - ) ; : < > @ & ! % ^ + = { } [ ] \ / ` ~ | ' " ) --> replace with whitespace
+* remove all line/carriage breaks --> replace with whitespace
+* lowercase all tokens
+* remove stoplist words (perhaps use expanded?)
+* remove overly specific concepts (fewer than 100 words) (fewer than 5 incoming links) goes from 1.1 M articles to 241 K!! (Gabrilovich ESA)
+== Other Notes ==
+* What about patterned categories (that are actually categories with attributes?)
+* Get YAGO "relational" category heuristics
+
+= VI. Endnotes =
+<references />
