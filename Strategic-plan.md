@@ -1,8 +1,8 @@
 * [[literature review on classification|classification-literature-review]]
 * "literature review on collection/individual distinction":distionction-literature-review
 * error analysis of previous research 
-** "precision":error-analysis-precision
-** "recall":error-analysis-recall
+ * "precision":error-analysis-precision
+ * "recall":error-analysis-recall
 * run Wikipedia Miner on "largest Wikipedias":http://meta.wikimedia.org/wiki/List_of_Wikimedia_projects_by_size
 ** English 
 ** Dutch (this and the following are optional)
