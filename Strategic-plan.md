@@ -1,4 +1,4 @@
-* [[classification-literature-review|literature review on classification]]
+* [[literature review on classification|classification-literature-review]]
 * "literature review on collection/individual distinction":distionction-literature-review
 * error analysis of previous research 
 ** "precision":error-analysis-precision
