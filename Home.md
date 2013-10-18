@@ -1,5 +1,5 @@
 * [[strategic plan]]
-* [[tactic plan (10.2013)]]
+* [[tactical plan (10.2013)]]
 * [[goals]]
 * [[Classification approaches|classification approaches]]
 * [[new ideas]]
