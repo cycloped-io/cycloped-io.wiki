@@ -1,6 +1,6 @@
 ## Primary goal
 
-Provide classification for the English DBpedia resources for as many of them as possible, using the best taxonomy/ontology available, with the highest precision possible.
+Provide classification for the English Wikipedia article for as many of them as possible, using Umbel as the reference taxonomy.
 
 ## Secondary goals
 
