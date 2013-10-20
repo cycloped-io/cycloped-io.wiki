@@ -6,7 +6,7 @@ Resources
 * ISWC 2012 paper gold standard
  * Automatic Typing of DBpedia Entities
  * Aldo Gangemi, Andrea Giovanni Nuzzolese, Valentina Presutti, Francesco Draicchio, Alberto Musetti and Paolo Ciancarini
- * [paper](http://iswc2012.semanticweb.org/sites/default/files/76490065.pdf) [Data](http://stlab.istc.cnr.it/stlab/WikipediaOntology#RDF_datasets_download)
+ * [paper](http://iswc2012.semanticweb.org/sites/default/files/76490065.pdf), [data](http://stlab.istc.cnr.it/stlab/WikipediaOntology#RDF_datasets_download)
 * Reuters corpus + results from Sofie (there are types manually attached to the extracted entities)
  * need to find link for that, the Reuters corpus is available
 Methods
