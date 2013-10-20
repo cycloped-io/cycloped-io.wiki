@@ -9,10 +9,10 @@ Resources
  * [paper](http://iswc2012.semanticweb.org/sites/default/files/76490065.pdf), [data](http://stlab.istc.cnr.it/stlab/WikipediaOntology#RDF_datasets_download)
 * Reuters corpus + results from Sofie (there are types manually attached to the extracted entities)
  * need to find link for that, the Reuters corpus is available
-Methods
-* direct comparison of Wikipedia "definition" of the article with Cyc definition of the type
-* super type (e.g. if the user selects Faraoh as not the type for Alexander the Great, then Person still should be recognized as the valid type)
 * Freebase 
  * **AP** we would have to link Freebase cat-s with Cyc symbols... - this is not straight-forward
  * **PM** we have links from Freebase types to DBpedia Ontology types. We should use those. Freebase has higher type coverage as compared to DBpedia, that's why I suggested as a potential source for testing (also as a baseline for improvement, if we can find things that are not there but that we can evaluate as correct)
  * **AP** could you paste a link to the mapping?
+* Validation methods
+ * direct comparison of Wikipedia "definition" of the article with Cyc definition of the type
+ * super type (e.g. if the user selects Faraoh as not the type for Alexander the Great, then Person still should be recognized as the valid type)
