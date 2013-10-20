@@ -1,7 +1,7 @@
 Resources
 * manual
  * 1000 of manually validated classifications (2 people) already available
- * online tool which is called [[http://klon.wzks.uj.edu.pl/peacock|peacock]] used to perform the validation
+ * online tool which is called [peacock](http://klon.wzks.uj.edu.pl/peacock) used to perform the validation
  * consider mechanical Turk
 * ISWC 2012 paper gold standard
  * Automatic Typing of DBpedia Entities
