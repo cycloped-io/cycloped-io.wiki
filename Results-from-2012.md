@@ -2,13 +2,13 @@
 
 * there are 740K categories in Wikipedia (2/2011)
 * only 586K categories have at least one article (the rest are categories which redirect to other categories!)
-* the root of the category hierarchy is called [[http://en.wikipedia.org/wiki/Category:Contents|Contents]]
+* the root of the category hierarchy is called [Contents](http://en.wikipedia.org/wiki/Category:Contents)
 * there are:
  * 165K concepts without any category attached
  * 68K concepts of type "List of something"
  * 13K concepts of type "Feature of something"
  * 7.7k concepts being disambiguation pages
-* (some) administrative categories are called [[http://en.wikipedia.org/wiki/Category:Container_categories|Container categories]] (there are 3K such categories)
+* (some) administrative categories are called [Container categories](http://en.wikipedia.org/wiki/Category:Container_categories) (there are 3K such categories)
 * categories might be roughly divided into three groups:
  * semantic categories (322K) - represent hypernymy relation (e.g. Michael Jackson - Singer) (semantic_hierarchy_merged.csv)
  * topic categories (~110K) - represent relatedness relation (e.g. War in Afghanistan - Afghanistan)
