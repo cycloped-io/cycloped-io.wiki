@@ -1,5 +1,3 @@
-## Basic facts
-
 * there are 740K categories in Wikipedia (2/2011)
 * only 586K categories have at least one article (the rest are categories which redirect to other categories!)
 * the root of the category hierarchy is called [Contents](http://en.wikipedia.org/wiki/Category:Contents)
