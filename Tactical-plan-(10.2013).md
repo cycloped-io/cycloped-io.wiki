@@ -1,8 +1,8 @@
-## The development plan for the 1 stage financed by Structured Dynamics
+## The development plan for the 1 stage financed by Structured Dynamics 
 
 | Task code | Task description | Est. T | Est. start T | Est. end T | Results |
 |-----------|------------------|--------|--------------|------------|---------|
-| `wm-extraction` | Extraction of Wikipedia data with Wikipedia Miner #1 | 2w | **0w** | 2w | CSV files containing important Wikipedia data (see below) |
+| `wm-extraction` | [Extraction of Wikipedia data with Wikipedia Miner](structureddynamics/wikipedia-umbel#1) | 2w | **0w** | 2w | CSV files containing important Wikipedia data (see below) |
 | `wm-load` | Loading of extracted Wikipedia data to specialized database (ROD) | 1d | 2w | 2w+1d | fast and flexible access to Wikipedia data|
 | `dbpedia-load` | Loading of auxiliary DBpedia data to ROD | 1d | 2w+1d | 2w+2d | some important data that are not extracted by WM (see below) |
 | `category-parse` | Parsing of Wikipedia category names with full English parser | 1w | **1w** | 2w | category names with proper syntactic heads |
