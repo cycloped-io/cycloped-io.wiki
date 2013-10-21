@@ -4,7 +4,7 @@
 * [[classification approaches]]
 * [[new ideas]]
 * [[validation]]
-* [[old results]]
+* [[results from 2012]]
 * [[new results]]
 * [[papers]]
 * [[publication]]
