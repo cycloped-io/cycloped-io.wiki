@@ -3,12 +3,12 @@ The Wikipedia Miner uses Hadoop CSV to store the results of extraction. This for
 * `pageLabel.csv`
  * wikipedia_id of the article - integer
  * vector of structures:
-  * label used to link the article in Wikipedia - `string`
-  * number of occurrences of the label - `integer`
-  * number of occurrences of the label in distinct articles - `integer`
-  * ? - `boolean`
-  * ? - `boolean`
-  * ? - `boolean`
+   * label used to link the article in Wikipedia - `string`
+   * number of occurrences of the label - `integer`
+   * number of occurrences of the label in distinct articles - `integer`
+   * ? - `boolean`
+   * ? - `boolean`
+   * ? - `boolean`
 * `redirectSourcesByTarget.csv`
  * wikipedia_id of the article (target) - integer
  * vector of integers:
