@@ -127,7 +127,7 @@ The mapping might be established via the following methods:
 ### Summary
 
 * positive concepts categorizations
- * [[http://klon.wzks.uj.edu.pl/wiki-types/types_infobox.nt.bz2|infobox 1470K]]
- * [[http://klon.wzks.uj.edu.pl/wiki-types/types_direct.nt.bz2|synonym 14K]]
- * [[http://klon.wzks.uj.edu.pl/wiki-types/types_definition.nt.bz2|terms 154K]]
- * [[http://klon.wzks.uj.edu.pl/wiki-types/types_categories.nt.bz2|categories 593K]]
+ * [infobox 1470K](http://klon.wzks.uj.edu.pl/wiki-types/types_infobox.nt.bz2)
+ * [synonym 14K](http://klon.wzks.uj.edu.pl/wiki-types/types_direct.nt.bz2)
+ * [terms 154K](http://klon.wzks.uj.edu.pl/wiki-types/types_definition.nt.bz2)
+ * [categories 593K](http://klon.wzks.uj.edu.pl/wiki-types/types_categories.nt.bz2)
