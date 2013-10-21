@@ -11,11 +11,11 @@ e.g. http://dumps.wikimedia.org/enwiki/20131001/enwiki-20131001-pages-articles.x
 ### Cyc - DBpedia ontology mapping
 
 * from sw.opencyc.org 
- * <<file master:data/cyc-dbpedia-ontology/from_sw.opencyc.org.txt>>
+ * `file master:data/cyc-dbpedia-ontology/from_sw.opencyc.org.txt`
 * manual mapping of some remaining classes 
- * <<file master:data/cyc-dbpedia-ontology/from_manual_mapping.txt>>
+ * `file master:data/cyc-dbpedia-ontology/from_manual_mapping.txt`
 * missing mappings 
- * <<file master:data/cyc-dbpedia-ontology/missing_mappings.txt>>
+ * `file master:data/cyc-dbpedia-ontology/missing_mappings.txt`
 
 ### Wikidata dump
 
