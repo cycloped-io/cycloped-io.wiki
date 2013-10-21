@@ -1,4 +1,4 @@
-* [statistics concerning Wikipedia concepts and categories]
+* [[statistics concerning Wikipedia concepts and categories]]
 
 ## Mapping categories to Cyc terms
 
