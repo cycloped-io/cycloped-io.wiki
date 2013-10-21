@@ -20,3 +20,8 @@ The Wikipedia Miner uses Hadoop CSV to store the results of extraction. This for
  * wikipedia_id of the article
  * vector of integers:
   * offset of a sentence boundary
+* `translations.csv`
+ * wikipedia_id of the article
+ * vector of pairs:
+  * language code - `string`
+  * translation - `string`
