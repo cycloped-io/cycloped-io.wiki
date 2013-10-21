@@ -5,7 +5,7 @@
 
 ### Install Java (if not prestent)
 
-If you wish to use the official Oracle Java, you have to [[http://www.oracle.com/technetwork/java/javase/downloads/index.html|download it manually]]. However openjdk and other installations should work fine with hadoop.
+If you wish to use the official Oracle Java, you have to [download it manually](http://www.oracle.com/technetwork/java/javase/downloads/index.html). However openjdk and other installations should work fine with hadoop.
 
 Direct download & install from command line:
 ```bash
@@ -18,7 +18,7 @@ sudo rm server-jre-7u40-linux-x64.tar.gz
 
 ### Users and groups
 
-```
+```bash
 sudo groupadd hadoop
 sudo useradd hduser
 sudo usermod -G hadoop hduser
@@ -29,7 +29,7 @@ sudo chown hduser:hadoop /home/hduser
 ### SSH access
 
 Setup password-less access to the account:
-```
+```bash
 sudo su - hduser
 ssh-keygen -t rsa -P "" -f ~/.ssh/id_rsa
 cat $HOME/.ssh/id_rsa.pub >> $HOME/.ssh/authorized_keys
@@ -41,7 +41,7 @@ exit # from hduser session
 ### Hadoop  Installation
 
 Install from [[http://ftp.ps.pl/pub/apache/hadoop/common/hadoop-1.2.1/|sources]] - hadoop (without bin):
-```
+```bash
 cd /usr/local
 sudo wget http://ftp.ps.pl/pub/apache/hadoop/common/hadoop-1.2.1/hadoop-1.2.1.tar.gz
 sudo tar xzf hadoop-1.2.1.tar.gz
@@ -51,7 +51,7 @@ sudo chown -R hduser:hadoop hadoop
 
 ### tmp directory
 
-```
+```bash
 sudo mkdir -p /home/hadoop/tmp
 sudo chown hduser:hadoop /home/hadoop/tmp
 sudo chmod 750 /home/hadoop/tmp
@@ -59,7 +59,7 @@ sudo chmod 750 /home/hadoop/tmp
 
 ### .bashrc configuration
 
-```
+```bash
 sudo su - hduser
 echo '
 export HADOOP_PREFIX=/usr/local/hadoop
@@ -70,7 +70,7 @@ export PATH=$PATH:$HADOOP_PREFIX/bin
 
 ### Hadoop JAVA_HOME
 
-```
+```bash
 sed -i -e "s/# export JAVA_HOME.*/export JAVA_HOME=\/usr\/lib\/jvm\/java-6-openjdk-amd64/" /usr/local/hadoop/conf/hadoop-env.sh 
 exit # hduser session
 ```
@@ -78,7 +78,7 @@ exit # hduser session
 ### Hadoop Site conf
 
 core-site.xml:
-```
+```bash
 sudo su - hduser
 
 echo '<?xml version="1.0"?>
@@ -99,7 +99,7 @@ echo '<?xml version="1.0"?>
 ```
 
 mapred-site.xml:
-```
+```bash
 echo '<?xml version="1.0"?>
 <?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
 <configuration>
@@ -117,7 +117,7 @@ echo '<?xml version="1.0"?>
 ```
 
 hdfs-site.xml
-```
+```bash
 echo '<?xml version="1.0"?>
 <?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
 <configuration>
@@ -132,24 +132,24 @@ echo '<?xml version="1.0"?>
 ### HDFS format
 
 Only on master:
-```
+```bash
 hadoop namenode -format
 ```
 
 ### Server/slave config
 
-```
+```bash
 echo 'klon.wzks.uj.edu.pl' > conf/masters
 ```
 
-```
+```bash
 echo 'klon.wzks.uj.edu.pl
 node136' > conf/slaves
 ```
 
 ### Copy ID to slaves
 
-```
+```bash
 ssh-copy-id -i $HOME/.ssh/id_rsa.pub hduser@node136
 ```
 
