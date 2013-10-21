@@ -8,7 +8,7 @@
 If you wish to use the official Oracle Java, you have to [[http://www.oracle.com/technetwork/java/javase/downloads/index.html|download it manually]]. However openjdk and other installations should work fine with hadoop.
 
 Direct download & install from command line:
-```
+```bash
 sudo wget --no-cookies --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com" http://download.oracle.com/otn-pub/java/jdk/7u40-b43/server-jre-7u40-linux-x64.tar.gz
 sudo tar -xzf server-jre-7u40-linux-x64.tar.gz
 sudo ln -s jdk1.7.0_40 java-7-sun-amd64
