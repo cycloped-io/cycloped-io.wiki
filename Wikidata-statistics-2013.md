@@ -1,4 +1,3 @@
-We need to make statistics how much data have these additional information.
 * 13989956 item pages
 * 4231192 have "main type (GND)":
  * person 
