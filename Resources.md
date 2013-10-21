@@ -34,3 +34,4 @@ Need statistics how many articles are linked to Wiktionary. There is about 21226
 
 * [[Hadoop configuration]]
 * [[Wikipedia miner configuration]]
+* [[Wikipedia Miner summary files]]
