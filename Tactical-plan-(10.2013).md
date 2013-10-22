@@ -2,7 +2,7 @@
 
 | Task code | Task description | Est. T | Est. start T | Est. end T | Results |
 |-----------|------------------|--------|--------------|------------|---------|
-| `wm-extraction` | [Extraction of Wikipedia data with Wikipedia Miner](/structureddynamics/wikipedia-umbel/issues/1) | 2w | **0w** | 2w | CSV files containing important Wikipedia data (see below) |
+| `wm-extraction` | [Extraction of Wikipedia data with Wikipedia Miner](/structureddynamics/wikipedia-umbel/issues/1) | 2w | **0w** | 2w | CSV files containing [important Wikipedia data](Wikipedia-miner-summary-files) |
 | `wm-load` | [Loading of extracted Wikipedia data to specialized database (ROD)](/structureddynamics/wikipedia-umbel/issues/2) | 1d | 2w | 2w+1d | fast and flexible access to Wikipedia data|
 | `dbpedia-load` | [Loading of auxiliary DBpedia data to ROD](/structureddynamics/wikipedia-umbel/issues/3) | 1d | 2w+1d | 2w+2d | some important data that are not extracted by WM (see below) |
 | `category-parse` | [Parsing of Wikipedia category names with full English parser](/structureddynamics/wikipedia-umbel/issues/4) | 1w | **1w** | 2w | category names with proper syntactic heads |
@@ -14,14 +14,6 @@
 | `validation` | Validation of the results obtained in `conflict-resolution` | 1w | **7w** | 8w | precision/recall metrics of the results |
 | `type-instance-distinction` | Tell apart instances from classes | 1w | **8w** | 9w | the classification relation is identified as isa or genls |
 
-
-Remarks
-* wm-extraction - results contain
- * articles/redirects/categories separation into distinct classes
- * redirects to articles mapping
- * incoming/outgoing links for all articles
- * word/link statistics
- * ...
 * dbpedia-load - auxiliary data
  * short description of the article
  * infoboxes (type in particular)
