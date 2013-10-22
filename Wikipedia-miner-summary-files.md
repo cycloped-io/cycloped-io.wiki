@@ -1,7 +1,35 @@
 The Wikipedia Miner uses Hadoop CSV to store the results of extraction. This format in probably no longer supported, but we have a Ruby library [hadoop-csv](/apohllo/hadoop-csv) facilitating access to these files.
 
+* `articleParents.csv`
+  * wikipedia_id of the article - `integer`
+  * vector of:
+     * wikipedia_id of categories, the article belongs to - `integer`
+* `categoryParents.csv`
+  * wikipedia_id of the category - `integer`
+  * vector of:
+     * wikipedia_id of categories, the category belongs to - `integer`
+* `childArticles.csv`
+  * wikipedia_id of the category - `integer`
+  * vector of:
+     * wikipedia_id of articles that belong to this category - `integer` 
+* `childCategories.csv`
+  * wikipedia_id of the category - `integer`
+  * vector of:
+     * wikipedia_id of categories that belong to this category - `integer`
+* `label.csv`
+  * TODO
+* `page.csv`
+  * wikipdia_id of the page - `integer`
+  * canonical label of the page - `string`
+  * page type - `integer`
+     * 0 - article
+     * 1 - category
+     * 2 - redirect
+     * 3 - disambiguation
+     * 4 - template
+  * page depth - `integer` (needs clarification) 
 * `pageLabel.csv`
-  * wikipedia_id of the article - integer
+  * wikipedia_id of the article - `integer`
   * vector of structures:
      * label used to link the article in Wikipedia - `string`
      * number of occurrences of the label - `integer`
@@ -9,17 +37,24 @@ The Wikipedia Miner uses Hadoop CSV to store the results of extraction. This for
      * ? - `boolean`
      * ? - `boolean`
      * ? - `boolean`
+* `pageLinkIn.csv`
+  * wikipedia_id of the page - `integer`
+  * vector of:
+     * structures of:
+         * wikipedia_id of the linking page - `integer`
+         * vector of:
+              * offset of the link - `integer` (needs clarification)
 * `redirectSourcesByTarget.csv`
-  * wikipedia_id of the article (target) - integer
-  * vector of integers:
-     * wikipedia_id of the redirect page
+  * wikipedia_id of the article (target) - `integer`
+  * vector of:
+     * wikipedia_id of the redirect page - `integer`
 * `redirectTargetsBySource.csv`
-  * wikipedia_id of the redirect
-  * wikipedia_id of the article (target)
+  * wikipedia_id of the redirect - `integer`
+  * wikipedia_id of the article (target) - `integer`
 * `sentenceSplits.csv` (probably)
   * wikipedia_id of the article
-  * vector of integers:
-     * offset of a sentence boundary
+  * vector of:
+     * offset of a sentence boundary - `integer`
 * `translations.csv`
   * wikipedia_id of the article
   * vector of pairs:
