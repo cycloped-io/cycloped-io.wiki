@@ -18,10 +18,10 @@ The Wikipedia Miner uses Hadoop CSV to store the results of extraction. This for
      * wikipedia_id of categories that belong to this category - `integer`
 * `label.csv`
   * the label - `string`
-  * number of occurrences as a link
-  * number of occurrences as a link in distinct documents (not sure)
-  * number of occurrences not as a link
-  * number of occurrences not as a link in distinct documents (not sure)
+  * `LinkOccCount` - number of occurrences as a link
+  * `LinkDocCount` - number of occurrences as a link in distinct documents (not sure)
+  * `TextOccCount` - number of occurrences not as a link
+  * `TextDocCount` - number of occurrences not as a link in distinct documents (not sure)
   * vector of:
      * wikipedia_id of a linked article - `integer`
      * `LinkOccCount` - number of occurrences as a link to that article
