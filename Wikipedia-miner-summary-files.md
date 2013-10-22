@@ -17,7 +17,17 @@ The Wikipedia Miner uses Hadoop CSV to store the results of extraction. This for
   * vector of:
      * wikipedia_id of categories that belong to this category - `integer`
 * `label.csv`
-  * TODO
+  * the label - `string`
+  * number of occurrences as a link
+  * number of occurrences as a link in distinct sentences (not sure)
+  * number of occurrences not as a link
+  * number of occurrences not as a link in distinct sentences (not sure)
+  * vector of:
+     * wikipedia_id of a linked article - `integer`
+     * number of occurrences as a link in that article
+     * number of occurrences as a link in that article in distinct sentences (not sure)
+     * ? - `boolean`
+     * ? - `boolean`
 * `page.csv`
   * wikipdia_id of the page - `integer`
   * canonical label of the page - `string`
@@ -42,6 +52,13 @@ The Wikipedia Miner uses Hadoop CSV to store the results of extraction. This for
   * vector of:
      * structures of:
          * wikipedia_id of the linking page - `integer`
+         * vector of:
+              * offset of the link - `integer` (needs clarification)
+* `pageLinkOut.csv`
+  * wikipedia_id of the page - `integer`
+  * vector of:
+     * structures of:
+         * wikipedia_id of the linked page - `integer`
          * vector of:
               * offset of the link - `integer` (needs clarification)
 * `redirectSourcesByTarget.csv`
