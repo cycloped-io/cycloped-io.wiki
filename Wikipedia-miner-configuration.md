@@ -11,6 +11,8 @@ bin/start-mapred.sh
 
 ### Upload files
 
+Check [[resources]] on how to get Wikipedia dump (enwiki-latest...xml).
+
 ```bash
 hadoop fs -mkdir input
 hadoop fs -mkdir output
