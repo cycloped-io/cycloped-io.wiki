@@ -11,6 +11,6 @@ In order to achieve the above goal, the Wikipedia data has to be properly proces
 * Wikidata
 * Wiki-prop 
 
-We use Wikipedia Miner (WM) as our primary extraction framework. Although the program is no longer actively developed, it works quite good. It uses Apache Hadoop to process the data in parallel. Although its [configuration](hadoop-configuration) is not as simple, the speed gains are worth that effort. On the other hand the configuration of WM is [rather simple](wikipedia-miner-configuration). The output of the extraction are [CSV files](wikipedia-miner-summary-files), which contain many useful informations.
+We use [Wikipedia Miner](http://wikipedia-miner.cms.waikato.ac.nz/) (WM) as our primary extraction framework. Although the program is no longer actively developed, it works quite good. It uses [Apache Hadoop](http://hadoop.apache.org/) to process the data in parallel. Although its [configuration](hadoop-configuration) is not as simple, the speed gains are worth that effort. On the other hand the configuration of WM is [rather simple](wikipedia-miner-configuration). The output of the extraction are [CSV files](wikipedia-miner-summary-files), which contain many useful informations.
 
 TODO next task - description of ROD.
