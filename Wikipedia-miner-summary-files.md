@@ -22,7 +22,7 @@ The Wikipedia Miner uses Hadoop CSV to store the results of extraction. This for
   * `LinkDocCount` - number of occurrences as a link in distinct documents (not sure)
   * `TextOccCount` - number of occurrences not as a link
   * `TextDocCount` - number of occurrences not as a link in distinct documents (not sure)
-  * vector of:
+  * `SensesById` - vector of:
      * wikipedia_id of a linked article - `integer`
      * `LinkOccCount` - number of occurrences as a link to that article
      * `LinkDocCount` number of occurrences as a link to that article in distinct documents (not sure)
@@ -37,7 +37,7 @@ The Wikipedia Miner uses Hadoop CSV to store the results of extraction. This for
      * 2 - redirect
      * 3 - disambiguation
      * 4 - template
-  * page depth - `integer` (needs clarification) 
+  * page category depth running from root category - `integer` 
 * `pageLabel.csv`
   * wikipedia_id of the article - `integer`
   * vector of structures:
