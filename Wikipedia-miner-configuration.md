@@ -2,7 +2,7 @@
 
 [Obtaining wikipedia data](https://github.com/dnmilne/wikipediaminer/wiki/Obtaining-wikipedia-data)
 
-### Start the services (via master)
+### Start the Hadoop services (on master server)
 
 ```bash
 bin/start-dfs.sh
