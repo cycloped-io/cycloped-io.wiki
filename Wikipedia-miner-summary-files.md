@@ -26,8 +26,8 @@ The Wikipedia Miner uses Hadoop CSV to store the results of extraction. This for
      * wikipedia_id of a linked article - `integer`
      * `LinkOccCount` - number of occurrences as a link to that article
      * `LinkDocCount` number of occurrences as a link to that article in distinct documents (not sure)
-     * `FromTitle` - (case disambiguation)? - `boolean`
-     * `FromRedirect` - (case redirect)? - `boolean`
+     * `FromTitle` - if label matches title of linked article (case disambiguation)? - `boolean`
+     * `FromRedirect` - if there is a redirect that associates this label with the article (case redirect)? - `boolean`
 * `page.csv`
   * wikipdia_id of the page - `integer`
   * canonical label of the page - `string`
@@ -42,11 +42,11 @@ The Wikipedia Miner uses Hadoop CSV to store the results of extraction. This for
   * wikipedia_id of the article - `integer`
   * vector of structures:
      * label used to link the article in Wikipedia - `string`
-     * number of occurrences of the label - `integer`
-     * number of occurrences of the label in distinct articles - `integer`
-     * ? - `boolean`
-     * ? - `boolean`
-     * ? - `boolean`
+     * `LinkOccCount` - number of occurrences of the label - `integer`
+     * `LinkDocCount` - number of occurrences of the label in distinct articles - `integer`
+     * `FromTitle` -  if label matches title of article - `boolean`
+     * `FromRedirect` - if there is a redirect that associates this label with the article - `boolean`
+     * `IsPrimary` - if the article is the primary, most common sense for the given label ? - `boolean`
 * `pageLinkIn.csv`
   * wikipedia_id of the page - `integer`
   * vector of:
