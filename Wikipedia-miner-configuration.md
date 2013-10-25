@@ -4,7 +4,8 @@
 
 ### Start the Hadoop services (on master server)
 
-```bash
+```
+bash
 bin/start-dfs.sh
 bin/start-mapred.sh
 ```
@@ -13,7 +14,8 @@ bin/start-mapred.sh
 
 Check [[resources]] on how to get Wikipedia dump (enwiki-latest...xml).
 
-```bash
+```
+bash
 hadoop fs -mkdir input
 hadoop fs -mkdir output
 hadoop fs -put en-sent.bin input
@@ -23,7 +25,8 @@ hadoop fs -put enwiki-latest-pages-articles.xml input
 
 ### Start miner process
 
-```bash
+```
+bash
 hadoop jar wikipedia-miner-hadoop.jar org.wikipedia.miner.extraction.DumpExtractor input/enwiki-latest-pages-articles.xml input/languages.xml en input/en-sent.bin output
 ```
 
