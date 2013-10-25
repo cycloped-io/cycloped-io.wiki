@@ -1,5 +1,16 @@
 By parsing the category names, we will be able to precisely identify the syntactic heads of the names, thus properly indicate the word or expression that describes the category the best. This will allow to identify the semantic parent of the category or will be the basis for mapping the category names to Umbel types.
 
+## Statistics
+
+* number of categories: 1 845 823
+* number of categories with 0 pages and 0 subcategories: 769 453
+* number of categories with >0 pages or >0 subcategories: 1 076 297
+** % stubs : 12 001
+** % articles : 37 832
+** % by % : 67 246
+** % in % : 33 9905
+** % of % : 170 827
+
 ## Tools and links
 
 * Stanford Parser - http://nlp.stanford.edu/software/lex-parser.shtml
