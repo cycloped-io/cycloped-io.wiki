@@ -1,8 +1,10 @@
 By parsing the category names, we will be able to precisely identify the syntactic heads of the names, thus properly indicate the word or expression that describes the category the best. This will allow to identify the semantic parent of the category or will be the basis for mapping the category names to Umbel types.
 
-## Tools
+## Tools and links
 
-Stanford Parser - http://nlp.stanford.edu/software/lex-parser.shtml
+* Stanford Parser - http://nlp.stanford.edu/software/lex-parser.shtml
+* Penn Treebank II Tags - http://bulba.sdsu.edu/jeanette/thesis/PennTags.html
+* Stanford typed dependencies manual - http://nlp.stanford.edu/software/dependencies_manual.pdf
 
 ## Usage
 
@@ -51,3 +53,7 @@ nsubj(good-7, season-5)
 cop(good-7, are-6)
 root(ROOT-0, good-7)
 ```
+
+## Approach
+
+Stanford parser is a statistical parser. To create sentences from category names we add verb phrase "is/are good". Test 300 category names showed no difference in output between forms "is" and "are".
