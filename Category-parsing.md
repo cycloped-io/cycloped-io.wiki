@@ -57,3 +57,12 @@ root(ROOT-0, good-7)
 ## Approach
 
 Stanford parser is a statistical parser. To create sentences from category names we add verb phrase "is/are good". Test 300 category names showed no difference in output between forms "is" and "are".
+
+Running time for 300 sentences:
+```
+Parsed 2188 words in 300 sentences (371.98 wds/sec; 51.00 sents/sec).
+
+real	0m7.212s
+user	0m12.841s
+sys	0m0.187s
+```
