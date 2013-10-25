@@ -4,9 +4,50 @@ By parsing the category names, we will be able to precisely identify the syntact
 
 Stanford Parser - http://nlp.stanford.edu/software/lex-parser.shtml
 
+## Usage
+
+Command and arguments used to parse category names:
 ```bash
 java -Xmx4g -cp stanford-parser.jar:stanford-parser-3.2.0-models.jar 
 edu.stanford.nlp.parser.lexparser.LexicalizedParser -outputFormat "oneline, typedDependencies" 
 -outputFormatOptions "markHeadNodes" -sentences newline -retainTmpSubcategories 
 edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz [FILE]
+```
+Example output for one line FILE:
+```
+(ROOT (S=H (NP (NP=H (JJ Natural) (NNS=H disasters)) (PP (IN=H in) (NP (NNP Cape) (NNP=H Verde)))) (VP=H (VBP=H are) (ADJP (JJ=H good))) (. .)))
+amod(disasters-2, Natural-1)
+nsubj(good-7, disasters-2)
+nn(Verde-5, Cape-4)
+prep_in(disasters-2, Verde-5)
+cop(good-7, are-6)
+root(ROOT-0, good-7)
+```
+
+### Argument -retainTmpSubcategories
+
+> Note that using the -retainTmpSubcategories option is necessary to get the best results in the typed dependencies output recognizing temporal noun phrases ("last week", "next February").
+
+In the test 300 category names this argument influenced one:
+```
+(ROOT (S=H (NP (NNP Association) (NN football) (NNS=H clubs)) (NP-TMP (CD 1927) (NN=H season)) (VP=H (VBP=H are) (ADJP (JJ=H good))) (. .)))
+nn(clubs-3, Association-1)
+nn(clubs-3, football-2)
+nsubj(good-7, clubs-3)
+num(season-5, 1927-4)
+tmod(good-7, season-5)
+cop(good-7, are-6)
+root(ROOT-0, good-7)
+```
+
+Without -retainTmpSubcategories:
+```
+(ROOT (S=H (NP (NNP Association) (NN football) (NNS=H clubs)) (NP (CD 1927) (NN=H season)) (VP=H (VBP=H are) (ADJP (JJ=H good))) (. .)))
+nn(clubs-3, Association-1)
+nn(clubs-3, football-2)
+nsubj(good-7, clubs-3)
+num(season-5, 1927-4)
+nsubj(good-7, season-5)
+cop(good-7, are-6)
+root(ROOT-0, good-7)
 ```
