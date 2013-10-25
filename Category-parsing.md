@@ -9,7 +9,7 @@ Stanford Parser - http://nlp.stanford.edu/software/lex-parser.shtml
 Command and arguments used to parse category names:
 ```bash
 java -Xmx4g -cp stanford-parser.jar:stanford-parser-3.2.0-models.jar 
-edu.stanford.nlp.parser.lexparser.LexicalizedParser -outputFormat "oneline, typedDependencies" 
+edu.stanford.nlp.parser.lexparser.LexicalizedParser -outputFormat "oneline, typedDependenciesCollapsed" 
 -outputFormatOptions "markHeadNodes" -sentences newline -retainTmpSubcategories 
 edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz [FILE]
 ```
