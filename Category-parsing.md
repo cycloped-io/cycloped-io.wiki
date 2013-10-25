@@ -5,11 +5,12 @@ By parsing the category names, we will be able to precisely identify the syntact
 * number of categories: 1 845 823
 * number of categories with 0 pages and 0 subcategories: 769 453
 * number of categories with >0 pages or >0 subcategories: 1 076 297
- * % stubs : 12 001
- * % articles : 37 832
- * % by % : 67 246
- * % in % : 33 9905
- * % of % : 170 827
+ * LIKE % stubs : 12 001
+ * LIKE % articles : 37 832
+ * LIKE % by % : 67 246
+ * LIKE % in % : 33 9905
+ * LIKE % of % : 170 827
+ * REGEXP ^[0-9]{4}[^0-9] : 166 795
 
 ## Tools and links
 
