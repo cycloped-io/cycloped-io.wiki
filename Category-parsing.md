@@ -78,3 +78,12 @@ real	0m7.212s
 user	0m12.841s
 sys	0m0.187s
 ```
+
+## Results
+
+> Watch out about encoding. Despite of information in documentation of Stanford Parser and setting argument `-encoding utf-8`, encoding depends on system locale.
+
+```
+Parsed file: all_sentences [1076297 sentences].
+Parsed 7745332 words in 1076297 sentences (342,05 wds/sec; 47,53 sents/sec).
+```
