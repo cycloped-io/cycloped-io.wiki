@@ -87,3 +87,6 @@ sys	0m0.187s
 Parsed file: all_sentences [1076297 sentences].
 Parsed 7745332 words in 1076297 sentences (342,05 wds/sec; 47,53 sents/sec).
 ```
+
+* all categories having pages or subcategories - http://klon.wzks.uj.edu.pl/wiki-types/categories/categories.gz
+* categories parsed by Stanford Parser - http://klon.wzks.uj.edu.pl/wiki-types/categories/parsed_categories.gz
