@@ -84,6 +84,12 @@ sys	0m0.187s
 > Watch out about encoding. Despite of information in documentation of Stanford Parser and setting argument `-encoding utf-8`, encoding depends on system locale.
 
 ```
+export LC_ALL=pl_PL.UTF-8
+export LANG=pl_PL.UTF-8
+export LANGUAGE=pl_PL.UTF-8
+```
+
+```
 Parsed file: all_sentences [1076297 sentences].
 Parsed 7745332 words in 1076297 sentences (342,05 wds/sec; 47,53 sents/sec).
 ```
