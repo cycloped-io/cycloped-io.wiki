@@ -1,4 +1,4 @@
-=== Use logistic regression classifier
+### Use logistic regression classifier
 
 Nothman et al. in paper regarding multilingual NER consider 3 approaches towards coars-grained entity classification:
 * category key-words - categories are inspected (their parents and grand-parents, and so on), if a treshold for a particular category is exceeded the appropriate type is applied, the article has a list of key-wrods
