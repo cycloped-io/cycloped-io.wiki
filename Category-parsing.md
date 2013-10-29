@@ -99,6 +99,15 @@ Parsed 7745332 words in 1076297 sentences (342,05 wds/sec; 47,53 sents/sec).
 
 # Analysis
 
+## Searching head nouns
+
+We wrote some methods findoong head nouns:
+* using dependency to word good: nsubj(good, HEAD_NOUN)
+* first noun phrase (NP) marked as head using BFS and DFS
+* first noun phrase in plural using BFS and DFS
+
+If all results was the same, it is believed to be correct. There is about [980k such category names](http://klon.wzks.uj.edu.pl/wiki-types/categories/sentences_agreed.gz). However there are false classified.
+ 
 ## Syntactic trees
 
 We performed statistics about all syntactic trees. Top 10:
