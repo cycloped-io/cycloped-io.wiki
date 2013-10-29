@@ -101,12 +101,10 @@ Parsed 7745332 words in 1076297 sentences (342,05 wds/sec; 47,53 sents/sec).
 
 ## Syntactic trees
 
-We performed statistics about all syntactic trees. Top:
+We performed statistics about all syntactic trees. Top 10:
 
-| sdf | sdfd |
+| Tree | Count |
 | --- | --- |
-| sdsdf | sdfsd |
-
 |(ROOT (S=H (NP (NP=H (NNS=H )) (PP (IN=H ) (NP (NNP=H )))) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 44925|
 |(ROOT (S=H (NP (JJ ) (NNS=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 39851|
 |(ROOT (S=H (NP (NNP ) (NNP ) (NNS=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 33771|
@@ -117,3 +115,5 @@ We performed statistics about all syntactic trees. Top:
 |(ROOT (S=H (NP (NNP=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 22086|
 |(ROOT (S=H (NP (NP=H (CD ) (NNS=H )) (PP (IN=H ) (NP (NNP=H )))) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 20833|
 |(ROOT (S=H (NP (JJ ) (NN ) (NNS=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 19723|
+
+However there is 28426 different trees. First 100 covers 66% category names.
