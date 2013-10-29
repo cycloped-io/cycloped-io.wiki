@@ -117,3 +117,8 @@ We performed statistics about all syntactic trees. Top 10:
 |(ROOT (S=H (NP (JJ ) (NN ) (NNS=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 19723|
 
 However there is 28426 different trees. First 100 covers 66% category names.
+
+Statistics in ODS format:
+* [All trees](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/tree_stats_all.ods?raw=true)
+* [Trees classified as postive](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/tree_stats_ok.ods?raw=true)
+* [Trees classified as negative](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/tree_stats_error.ods?raw=true)
