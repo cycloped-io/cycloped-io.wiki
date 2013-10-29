@@ -96,3 +96,24 @@ Parsed 7745332 words in 1076297 sentences (342,05 wds/sec; 47,53 sents/sec).
 
 * all categories having pages or subcategories - http://klon.wzks.uj.edu.pl/wiki-types/categories/categories.gz
 * categories parsed by Stanford Parser - http://klon.wzks.uj.edu.pl/wiki-types/categories/parsed_categories.gz
+
+# Analysis
+
+## Syntactic trees
+
+We performed statistics about all syntactic trees. Top:
+
+| sdf | sdfd |
+| --- | --- |
+| sdsdf | sdfsd |
+
+|(ROOT (S=H (NP (NP=H (NNS=H )) (PP (IN=H ) (NP (NNP=H )))) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 44925|
+|(ROOT (S=H (NP (JJ ) (NNS=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 39851|
+|(ROOT (S=H (NP (NNP ) (NNP ) (NNS=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 33771|
+|(ROOT (S=H (NP (NNP ) (NNP=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 33019|
+|(ROOT (S=H (NP (NP=H (CD=H )) (PP (IN=H ) (NP (NNP=H )))) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 26686|
+|(ROOT (S=H (NP (NP=H (JJ ) (NNS=H )) (PP (IN=H ) (NP (NNP=H )))) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 25541|
+|(ROOT (S=H (NP (NP=H (NNP=H )) (PP (IN=H ) (NP (NNP=H )))) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 25101|
+|(ROOT (S=H (NP (NNP=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 22086|
+|(ROOT (S=H (NP (NP=H (CD ) (NNS=H )) (PP (IN=H ) (NP (NNP=H )))) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 20833|
+|(ROOT (S=H (NP (JJ ) (NN ) (NNS=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 19723|
