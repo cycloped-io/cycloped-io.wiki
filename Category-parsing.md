@@ -131,16 +131,16 @@ We performed statistics about all syntactic trees. Top 10:
 
 | Tree | Count |
 | --- | --- |
-|(ROOT (S=H (NP (NP=H (NNS=H )) (PP (IN=H ) (NP (NNP=H )))) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 44925|
-|(ROOT (S=H (NP (JJ ) (NNS=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 39851|
-|(ROOT (S=H (NP (NNP ) (NNP ) (NNS=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 33771|
-|(ROOT (S=H (NP (NNP ) (NNP=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 33019|
-|(ROOT (S=H (NP (NP=H (CD=H )) (PP (IN=H ) (NP (NNP=H )))) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 26686|
-|(ROOT (S=H (NP (NP=H (JJ ) (NNS=H )) (PP (IN=H ) (NP (NNP=H )))) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 25541|
-|(ROOT (S=H (NP (NP=H (NNP=H )) (PP (IN=H ) (NP (NNP=H )))) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 25101|
-|(ROOT (S=H (NP (NNP=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 22086|
-|(ROOT (S=H (NP (NP=H (CD ) (NNS=H )) (PP (IN=H ) (NP (NNP=H )))) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 20833|
-|(ROOT (S=H (NP (JJ ) (NN ) (NNS=H )) (VP=H (VBP=H ) (ADJP (JJ=H ))) (. ))) | 19723|
+|(NP (NP=H (NNS=H )) (PP (IN=H ) (NP (NNP=H ))))| 44925|
+|(NP (JJ ) (NNS=H ))| 39851|
+|(NP (NNP ) (NNP ) (NNS=H ))| 33771|
+|(NP (NNP ) (NNP=H ))| 33019|
+|(NP (NP=H (CD=H )) (PP (IN=H ) (NP (NNP=H ))))| 26686|
+|(NP (NP=H (JJ ) (NNS=H )) (PP (IN=H ) (NP (NNP=H ))))| 25541|
+|(NP (NP=H (NNP=H )) (PP (IN=H ) (NP (NNP=H ))))| 25101|
+|(NP (NNP=H ))| 22086|
+|(NP (NP=H (CD ) (NNS=H )) (PP (IN=H ) (NP (NNP=H )))) | 20833|
+|(NP (JJ ) (NN ) (NNS=H ))| 19723|
 
 However there is 28426 different trees. First 100 covers 66% category names.
 
