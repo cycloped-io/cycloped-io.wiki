@@ -129,7 +129,7 @@ If all results was the same, it is believed to be correct. There is about [980k 
 
 We performed statistics about all syntactic trees. Top 10:
 
-| Tree | Count |
+| Tree (NP-only) | Count |
 | --- | --- |
 |(NP (NP=H (NNS=H )) (PP (IN=H ) (NP (NNP=H ))))| 44925|
 |(NP (JJ ) (NNS=H ))| 39851|
