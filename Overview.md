@@ -14,6 +14,14 @@ In order to achieve the above goal, the Wikipedia data has to be properly proces
 
 We use [Wikipedia Miner](http://wikipedia-miner.cms.waikato.ac.nz/) (WM) as our primary extraction framework. Although the program is no longer actively developed, it works quite good. It uses [Apache Hadoop](http://hadoop.apache.org/) to process the data in parallel. Although its [configuration](hadoop-configuration) is not as simple, the speed gains are worth that effort. On the other hand the configuration of WM is [rather simple](wikipedia-miner-configuration). The output of the extraction are [CSV files](wikipedia-miner-summary-files), which contain many useful informations.
 
-## Category pre-processing
+## Wikipedia categories
+
+Wikipedia categories seem to the most promising source for the semantic classification. The well known assumption about them (credits to Suchanek) is that if their head is in plural, they are **semantic categories**, i.e. they are good indicators of the type of entity, that is described in the Wikipedia article. So one of the task related to classification is detection of category heads, together with their modifiers, in order to identify the most important information that is carried by the category.
+
+On the other hand, there are many categories, that do not provide information on the type of the entity. First of all, there are **topic categories**, which only indicate some semantic relation (but not isa, neither genls) that might exist between the entity and the category. They are valuable for finding relevant information in Wikipedia, but are not used to classify the article. 
+
+There are also categories that are only relevant for the Wikipedia maintenance procedures. These are **administrative categories** and in most of the cases they lack information that could be used during the classification. However, there are important exceptions, e.g. **stubs**, that might indicate the entity type. So at least some of the administrative categories should be treated with care.
+
+### Category pre-processing
 
 TODO
