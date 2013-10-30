@@ -29,7 +29,13 @@ edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz [FILE]
 ```
 Example output for one line FILE:
 ```
-(ROOT (S=H (NP (NP=H (JJ Natural) (NNS=H disasters)) (PP (IN=H in) (NP (NNP Cape) (NNP=H Verde)))) (VP=H (VBP=H are) (ADJP (JJ=H good))) (. .)))
+(ROOT 
+  (S=H 
+    (NP 
+      (NP=H (JJ Natural) (NNS=H disasters)) 
+      (PP (IN=H in) (NP (NNP Cape) (NNP=H Verde)))) 
+    (VP=H (VBP=H are) (ADJP (JJ=H good))) (. .)))
+
 amod(disasters-2, Natural-1)
 nsubj(good-7, disasters-2)
 nn(Verde-5, Cape-4)
