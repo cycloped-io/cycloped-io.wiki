@@ -53,13 +53,6 @@ In the test 300 category names this argument influenced one:
 (ROOT 
   (S=H 
     (NP 
-      (NP=H (JJ Natural) (NNS=H disasters)) 
-      (PP (IN=H in) (NP (NNP Cape) (NNP=H Verde)))) 
-    (VP=H (VBP=H are) (ADJP (JJ=H good))) (. .)))
-
-(ROOT 
-  (S=H 
-    (NP 
       (NNP Association) (NN football) (NNS=H clubs)) 
       (NP-TMP (CD 1927) (NN=H season)) 
     (VP=H (VBP=H are) (ADJP (JJ=H good))) (. .)))
@@ -75,7 +68,12 @@ root(ROOT-0, good-7)
 
 Without -retainTmpSubcategories:
 ```
-(ROOT (S=H (NP (NNP Association) (NN football) (NNS=H clubs)) (NP (CD 1927) (NN=H season)) (VP=H (VBP=H are) (ADJP (JJ=H good))) (. .)))
+(ROOT 
+  (S=H 
+    (NP (NNP Association) (NN football) (NNS=H clubs)) 
+    (NP (CD 1927) (NN=H season)) 
+    (VP=H (VBP=H are) (ADJP (JJ=H good))) (. .)))
+
 nn(clubs-3, Association-1)
 nn(clubs-3, football-2)
 nsubj(good-7, clubs-3)
