@@ -298,3 +298,5 @@ histogram = Category.inject(Hash.new(0)){|h,c| h[c.concepts.count] += 1; h }
 **Remarks**: 
 * There are 319326 + 134466 = 453792 categories with less than 2 articles. 
   This is almost a half of the number of categories.
+* These stats are quite different from [stats obtained by loading raw sql Wikipedia data](category-parsing). 
+  The difference may stem from some error in Wikipedia Miner extraction algorithm.
