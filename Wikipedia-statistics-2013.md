@@ -50,6 +50,12 @@ Concept.inject([]){|s,c| break s if s.size == 5; s + (c.categories.count == 0 &&
 
 #### With 1 category
 
+ * [Agricultural science](http://en.wikipedia.org/wiki/Agricultural_science)
+ * [Affirming the consequent](http://en.wikipedia.org/wiki/Affirming_the consequent)
+ * [Adventure](http://en.wikipedia.org/wiki/Adventure)
+ * [Politics of Angola](http://en.wikipedia.org/wiki/Politics_of Angola)
+ * [Absolute value](http://en.wikipedia.org/wiki/Absolute_value)
+
 #### With 2 categories
 
 ### Histogram
