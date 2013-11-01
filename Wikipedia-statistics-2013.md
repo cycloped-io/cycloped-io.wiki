@@ -78,7 +78,7 @@ histogram.sort{|(k1,v1),(k2,v2)| v1 == v2 ? k1 <=> k2 : v2 <=> v1 }.
   select{|k,v| v > 10 }.each{|k,v| puts "| #{k} | #{v} |"}
 ```
 
-(limited to article count > 10)
+(limited to article count > 1000)
 
 | categories count | article count |
 |------------------|---------------|
@@ -110,37 +110,6 @@ histogram.sort{|(k1,v1),(k2,v2)| v1 == v2 ? k1 <=> k2 : v2 <=> v1 }.
 | 25 | 1516 |
 | 26 | 1250 |
 | 27 | 1046 |
-| 28 | 754 |
-| 29 | 595 |
-| 30 | 473 |
-| 31 | 437 |
-| 32 | 335 |
-| 33 | 278 |
-| 34 | 238 |
-| 35 | 187 |
-| 36 | 139 |
-| 37 | 128 |
-| 38 | 113 |
-| 39 | 101 |
-| 41 | 76 |
-| 42 | 66 |
-| 40 | 60 |
-| 43 | 46 |
-| 45 | 45 |
-| 47 | 43 |
-| 46 | 35 |
-| 44 | 34 |
-| 48 | 24 |
-| 52 | 24 |
-| 49 | 20 |
-| 50 | 20 |
-| 51 | 19 |
-| 56 | 14 |
-| 54 | 13 |
-| 53 | 12 |
-| 58 | 12 |
-| 61 | 12 |
-| 57 | 11 |
 
 **Remarks**: 
 * there are 863259 + 197990 = 1061249 articles with less than 2 categories. This is almost a 
@@ -310,7 +279,7 @@ Category.inject([]){|s,c| break s if s.size == 5; s + (c.children.count == 0 && 
 * categories with only a few children are contents categories that are at the bottom of the 
   category tree
 
-(limited to number of categories > 100)
+(limited to number of categories > 1000)
 
 | number of children | number of categories |
 |--------------------|----------------------|
@@ -336,42 +305,6 @@ Category.inject([]){|s,c| break s if s.size == 5; s + (c.children.count == 0 && 
 | 19 | 1340 |
 | 20 | 1123 |
 | 21 | 1068 |
-| 22 | 885 |
-| 23 | 800 |
-| 24 | 786 |
-| 25 | 710 |
-| 26 | 630 |
-| 27 | 567 |
-| 28 | 545 |
-| 29 | 462 |
-| 30 | 434 |
-| 31 | 389 |
-| 32 | 386 |
-| 33 | 352 |
-| 35 | 284 |
-| 36 | 277 |
-| 34 | 276 |
-| 40 | 253 |
-| 37 | 250 |
-| 39 | 242 |
-| 38 | 224 |
-| 44 | 200 |
-| 41 | 199 |
-| 42 | 195 |
-| 50 | 195 |
-| 51 | 191 |
-| 45 | 187 |
-| 46 | 185 |
-| 48 | 173 |
-| 43 | 172 |
-| 49 | 163 |
-| 52 | 159 |
-| 47 | 155 |
-| 55 | 142 |
-| 53 | 127 |
-| 54 | 124 |
-| 57 | 114 |
-| 56 | 113 |
 
 ## Number of parents (parent categories) per category
 
@@ -418,7 +351,7 @@ Category.inject([]){|s,c| break s if s.size == 5; s + (c.parents.count == 0 && r
 
 ### Histogram
 
-(limited to number of categories > 100)
+(limited to number of categories > 1000)
 
 | number of children | number of categories |
 |----|----|
