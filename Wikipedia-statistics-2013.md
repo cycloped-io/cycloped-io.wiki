@@ -226,10 +226,12 @@ Category.inject([]){|s,c| break s if s.size == 5; s + (c.articles.count == 0 && 
 
 **Remarks**: 
 * There are 319326 + 134466 = 453792 categories with less than 2 articles. 
-  This is almost a half of the number of categories.
-* These stats are quite different from [stats obtained by loading raw sql Wikipedia data](category-parsing). 
+  This is almost a half of the number of categories. 
+* These stats are quite different from [stats obtained by loading raw sql 
+  Wikipedia data](category-parsing). 
   The difference may stem from some error/feature of Wikipedia Miner extraction algorithm.
-  As it is shown in article examples, not all categories are registered (e.g. disambiguation categories)
+  As it is shown in article examples, not all categories are registered (e.g. disambiguation categories).
+  So probably WM discards/do not process articles/categories with "stub", "year" and similar names.
 
 ## Number of children (child categories) per category
 
@@ -410,7 +412,7 @@ Category.inject([]){|s,c| break s if s.size == 5; s + (c.children.count == 0 && 
  * [International civil aircraft](http://en.wikipedia.org/wiki/Category:International_civil aircraft)
  * [German military transport aircraft](http://en.wikipedia.org/wiki/Category:German_military transport aircraft)
  * [International fighter aircraft](http://en.wikipedia.org/wiki/Category:International_fighter aircraft)
-
+ 
 #### With 2 articles and 0 children
 
  * [Smithing goddesses](http://en.wikipedia.org/wiki/Category:Smithing_goddesses)
@@ -418,3 +420,14 @@ Category.inject([]){|s,c| break s if s.size == 5; s + (c.children.count == 0 && 
  * [Middle-earth swords](http://en.wikipedia.org/wiki/Category:Middle-earth_swords)
  * [Lists of state leaders by year](http://en.wikipedia.org/wiki/Category:Lists_of state leaders by year)
  * [1940 Summer Olympics](http://en.wikipedia.org/wiki/Category:1940_Summer Olympics)
+
+**Remarks**:
+* categories with 0 children and 0 articles are redirect categories, belonging to "Wikipedia soft 
+  redirected categories"
+* Some categories with a few of articles are marked for deletion - they belong to category "Categories 
+  for deletion"
+* On the other hand, some are wrongly classified as categories with 0 children - some of the children
+  are discarded by WM (probably those with year/number in their name)
+* Yet another group are categories with links to article sections - they contain many entries, but most of
+  them have #something suffix
+
