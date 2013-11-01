@@ -70,9 +70,9 @@ Concept.inject([]){|s,c| break s if s.size == 5; s + (c.categories.count == 0 &&
   due to the fact, that some categories are discarded by Wikipedia Miner as valid. However it is strange
   that there are disambiguation pages among the results for articles with 0 categories (they should be
   in the Disambiguation category).
-* Also some of the category assignments that are shown in Wikipedia are produced by templates (e.g. 
-  Amsbach, which is in category of "Towns in Bavaria" but doesn't have this information stated directly
-  in the source).
+* Also some of the category assignments that are shown in Wikipedia are produced (probably) 
+  by templates (e.g. Amsbach, which is in category of "Towns in Bavaria" but doesn't 
+  have this information stated directly in the source).
 
 
 ### Histogram
