@@ -36,11 +36,6 @@ histogram.sort_by{|k,v| k }.inject(0){|s,(k,v)| break k if(s + v > Concept.count
 
 ### Samples
 
-**Note**: the examples show that the actual number of categories in Wikipedia might be different
-due to the fact, that some categories are discarded by Wikipedia Miner as valid. However it is strange
-that there are disambiguation pages among the results for articles with 0 categories (they should be
-in the Disambiguation category).
-
 ```ruby
 Concept.inject([]){|s,c| break s if s.size == 5; s + (c.categories.count == 0 && rand < 0.1 ? [c] : []) }.
   each{|c| puts " * [#{c.name}](http://en.wikipedia.org/wiki/#{c.name.sub(" ","_")})"}
@@ -68,6 +63,12 @@ Concept.inject([]){|s,c| break s if s.size == 5; s + (c.categories.count == 0 &&
  * [Analog Brothers](http://en.wikipedia.org/wiki/Analog_Brothers)
  * [April 15](http://en.wikipedia.org/wiki/April_15)
  * [Abscess](http://en.wikipedia.org/wiki/Abscess)
+
+**Note**: the examples show that the actual number of categories in Wikipedia might be different
+due to the fact, that some categories are discarded by Wikipedia Miner as valid. However it is strange
+that there are disambiguation pages among the results for articles with 0 categories (they should be
+in the Disambiguation category).
+
 
 ### Histogram
 
