@@ -21,6 +21,7 @@ Category.count
 Rod query:
 
 ```ruby
+histogram = Concept.inject(Hash.new(0)){|h,c| h[c.categories.count] += 1; h }
 histogram.sort{|(k1,v1),(k2,v2)| v1 == v2 ? k1 <=> k2 : v2 <=> v1 }.
   select{|k,v| v > 10 }.each{|k,v| puts "| #{k} | #{v} |"}
 ```
