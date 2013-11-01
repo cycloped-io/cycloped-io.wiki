@@ -368,3 +368,53 @@ Category.inject([]){|s,c| break s if s.size == 5; s + (c.parents.count == 0 && r
 | 10 | 382 |
 | 11 | 247 |
 | 12 | 142 |
+
+## Number of articles per category (for cats with 0 children)
+
+```ruby
+histogram = Category.inject(Hash.new(0)){|h,c| h[c.concepts.count] += 1 if c.children.count == 0; h }
+```
+
+### Mean = 12.05
+
+```ruby
+histogram.inject(0){|s,(k,v)| s + k * v } / histogram.inject(0){|s,(k,v)| s + v }.to_f
+```
+
+### Median = 2
+
+```ruby
+half = histogram.inject(0){|s,(k,v)| s + v }.to_f / 2
+histogram.sort_by{|k,v| k }.inject(0){|s,(k,v)| break k if(s + v > half); s + v}
+```
+
+### Samples
+
+```ruby
+Category.inject([]){|s,c| break s if s.size == 5; s + (c.children.count == 0 && c.concepts.count == 0 && rand < 0.1 ? [c] : []) }.
+  each{|c| puts " * [#{c.name}](http://en.wikipedia.org/wiki/Category:#{c.name.sub(" ","_")})"}
+```
+
+#### With 0 articles and 0 children
+
+ * [Smashing Pumpkins albums](http://en.wikipedia.org/wiki/Category:Smashing_Pumpkins albums)
+ * [Transportation](http://en.wikipedia.org/wiki/Category:Transportation)
+ * [GNU project software](http://en.wikipedia.org/wiki/Category:GNU_project software)
+ * [Star Trek novels](http://en.wikipedia.org/wiki/Category:Star_Trek novels)
+ * [Maya mythology](http://en.wikipedia.org/wiki/Category:Maya_mythology)
+
+#### With 1 article and 0 children
+
+ * [EC 1.9.3](http://en.wikipedia.org/wiki/Category:EC_1.9.3)
+ * [World War II Italian experimental aircraft](http://en.wikipedia.org/wiki/Category:World_War II Italian experimental aircraft)
+ * [International civil aircraft](http://en.wikipedia.org/wiki/Category:International_civil aircraft)
+ * [German military transport aircraft](http://en.wikipedia.org/wiki/Category:German_military transport aircraft)
+ * [International fighter aircraft](http://en.wikipedia.org/wiki/Category:International_fighter aircraft)
+
+#### With 2 articles and 0 children
+
+ * [Smithing goddesses](http://en.wikipedia.org/wiki/Category:Smithing_goddesses)
+ * [The Avalanches albums](http://en.wikipedia.org/wiki/Category:The_Avalanches albums)
+ * [Middle-earth swords](http://en.wikipedia.org/wiki/Category:Middle-earth_swords)
+ * [Lists of state leaders by year](http://en.wikipedia.org/wiki/Category:Lists_of state leaders by year)
+ * [1940 Summer Olympics](http://en.wikipedia.org/wiki/Category:1940_Summer Olympics)
