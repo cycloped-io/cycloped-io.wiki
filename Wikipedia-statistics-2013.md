@@ -1,16 +1,26 @@
+## Number of articles
+
+| article type | count |
+|--------------|-------|
+| regular article | 4237308 |
+| redirect | 6107677 |
+| category | 1062752 |
+| disambiguation page | ? |
+| template | ? |
+
 ## Number of categories per article
 
 (limited to article count > 10)
 
 | categories count | article count |
 |------------------|---------------|
-| *1* | *863259* |
+| **1** | **863259** |
 | 2 | 753383 |
 | 3 | 615969 |
 | 4 | 463224 |
 | 5 | 354215 |
 | 6 | 260335 |
-| *0* | *197990* |
+| **0** | **197990** |
 | 7 | 190159 |
 | 8 | 138280 |
 | 9 | 100514 |
@@ -64,4 +74,6 @@
 | 61 | 12 |
 | 57 | 11 |
 
-Remarks there are 
+**Remarks**: 
+* there are 863259 + 197990 = 1061249 articles with less than 2 categories. This is almost a 
+  quarter of the number of articles.
