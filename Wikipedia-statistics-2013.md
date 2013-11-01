@@ -1,5 +1,13 @@
 ## Number of articles
 
+Rod query:
+
+```ruby
+Concept.count
+Redirect.count
+Category.count
+```
+
 | article type | count |
 |--------------|-------|
 | regular article | 4237308 |
