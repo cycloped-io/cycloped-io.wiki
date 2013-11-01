@@ -34,6 +34,23 @@ histogram.inject(0){|s,(k,v)| s + k * v } / Concept.count.to_f
 histogram.sort_by{|k,v| k }.inject(0){|s,(k,v)| break k if(s + v > Concept.count / 2); s + v}
 ```
 
+### Samples
+
+```ruby
+```
+
+#### With 0 categories
+
+ * http://en.wikipedia.org/wiki/Alexander_I
+ * http://en.wikipedia.org/wiki/Alexander_II
+ * http://en.wikipedia.org/wiki/Alexander_III
+ * http://en.wikipedia.org/wiki/Bell
+ * http://en.wikipedia.org/wiki/Band
+
+#### With 1 category
+
+#### With 2 categories
+
 ### Histogram
 
 ```ruby
