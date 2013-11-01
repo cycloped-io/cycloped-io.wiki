@@ -37,15 +37,16 @@ histogram.sort_by{|k,v| k }.inject(0){|s,(k,v)| break k if(s + v > Concept.count
 ### Samples
 
 ```ruby
+Concept.inject([]){|s,c| break s if s.size == 5; s + (c.categories.count == 0 && rand < 0.1 ? [c] : []) }.
+  each{|c| puts " * [#{c.name}](http://en.wikipedia.org/wiki/#{c.name.sub(" ","_")})"}
 ```
-
 #### With 0 categories
 
- * http://en.wikipedia.org/wiki/Alexander_I
- * http://en.wikipedia.org/wiki/Alexander_II
- * http://en.wikipedia.org/wiki/Alexander_III
- * http://en.wikipedia.org/wiki/Bell
- * http://en.wikipedia.org/wiki/Band
+ * [Arthur Wellesley](http://en.wikipedia.org/wiki/Arthur_Wellesley)
+ * [Au](http://en.wikipedia.org/wiki/Au)
+ * [Ansbach](http://en.wikipedia.org/wiki/Ansbach)
+ * [Bangor](http://en.wikipedia.org/wiki/Bangor)
+ * [Buffalo](http://en.wikipedia.org/wiki/Buffalo)
 
 #### With 1 category
 
