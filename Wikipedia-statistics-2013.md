@@ -40,6 +40,7 @@ histogram.sort_by{|k,v| k }.inject(0){|s,(k,v)| break k if(s + v > Concept.count
 Concept.inject([]){|s,c| break s if s.size == 5; s + (c.categories.count == 0 && rand < 0.1 ? [c] : []) }.
   each{|c| puts " * [#{c.name}](http://en.wikipedia.org/wiki/#{c.name.sub(" ","_")})"}
 ```
+
 #### With 0 categories
 
  * [Arthur Wellesley](http://en.wikipedia.org/wiki/Arthur_Wellesley)
@@ -154,6 +155,37 @@ histogram = Category.inject(Hash.new(0)){|h,c| h[c.concepts.count] += 1; h }
 ### Mean = 15.8
 
 ### Median = 2
+
+### Samples
+
+```ruby
+Category.inject([]){|s,c| break s if s.size == 5; s + (c.articles.count == 0 && rand < 0.1 ? [c] : []) }.
+  each{|c| puts " * [#{c.name}](http://en.wikipedia.org/wiki/Category:#{c.name.sub(" ","_")})"}
+```
+
+#### With 0 articles
+
+ * [Writers](http://en.wikipedia.org/wiki/Category:Writers)
+ * [Snooker players](http://en.wikipedia.org/wiki/Category:Snooker_players)
+ * [Australian politicians by party](http://en.wikipedia.org/wiki/Category:Australian_politicians by party)
+ * [Internet standards](http://en.wikipedia.org/wiki/Category:Internet_standards)
+ * [Ceremonial heads of state](http://en.wikipedia.org/wiki/Category:Ceremonial_heads of state)
+
+#### With 1 articles
+
+ * [Techno-thrillers](http://en.wikipedia.org/wiki/Category:Techno-thrillers)
+ * [Writers by genre](http://en.wikipedia.org/wiki/Category:Writers_by genre)
+ * [World War II jet aircraft](http://en.wikipedia.org/wiki/Category:World_War II jet aircraft)
+ * [New Brunswick](http://en.wikipedia.org/wiki/Category:New_Brunswick)
+ * [Thracian goddesses](http://en.wikipedia.org/wiki/Category:Thracian_goddesses)
+
+#### With 2 articles
+
+ * [Barbados](http://en.wikipedia.org/wiki/Category:Barbados)
+ * [Saint Lucia](http://en.wikipedia.org/wiki/Category:Saint_Lucia)
+ * [Short story writers](http://en.wikipedia.org/wiki/Category:Short_story writers)
+ * [Cambodia](http://en.wikipedia.org/wiki/Category:Cambodia)
+ * [American Civil War](http://en.wikipedia.org/wiki/Category:American_Civil War)
 
 ### Histogram
 
