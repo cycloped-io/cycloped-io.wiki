@@ -307,9 +307,12 @@ Category.inject([]){|s,c| break s if s.size == 5; s + (c.children.count == 0 && 
 
 **Remarks:** 
 
-(limited to number of categories > 1000)
+* categories with only a few children are contents categories that are at the bottom of the 
+  category tree
 
-| number of articles | number of categories |
+(limited to number of categories > 100)
+
+| number of children | number of categories |
 |--------------------|----------------------|
 | **0** | **681790** |
 | **1** | **137919** |
@@ -369,3 +372,66 @@ Category.inject([]){|s,c| break s if s.size == 5; s + (c.children.count == 0 && 
 | 54 | 124 |
 | 57 | 114 |
 | 56 | 113 |
+
+## Number of parents (parent categories) per category
+
+```ruby
+histogram = Category.inject(Hash.new(0)){|h,c| h[c.parents.count] += 1; h }
+```
+
+### Mean = 1.96
+
+### Median = 2
+
+### Samples
+
+```ruby
+Category.inject([]){|s,c| break s if s.size == 5; s + (c.parents.count == 0 && rand < 0.1 ? [c] : []) }.
+  each{|c| puts " * [#{c.name}](http://en.wikipedia.org/wiki/Category:#{c.name.sub(" ","_")})"}
+```
+
+#### With 0 parents
+
+ * [2000 albums](http://en.wikipedia.org/wiki/Category:2000_albums)
+ * [1995 albums](http://en.wikipedia.org/wiki/Category:1995_albums)
+ * [Smashing Pumpkins albums](http://en.wikipedia.org/wiki/Category:Smashing_Pumpkins albums)
+ * [1989 albums](http://en.wikipedia.org/wiki/Category:1989_albums)
+ * [Tohoku region](http://en.wikipedia.org/wiki/Category:Tohoku_region)
+
+#### With 1 parent
+
+ * [1986 albums](http://en.wikipedia.org/wiki/Category:1986_albums)
+ * [Crass](http://en.wikipedia.org/wiki/Category:Crass)
+ * [Artists](http://en.wikipedia.org/wiki/Category:Artists)
+ * [Set theory](http://en.wikipedia.org/wiki/Category:Set_theory)
+ * [Ramsey theory](http://en.wikipedia.org/wiki/Category:Ramsey_theory)
+
+#### With 2 parents
+
+ * [1984](http://en.wikipedia.org/wiki/Category:1984)
+ * [World War II ships](http://en.wikipedia.org/wiki/Category:World_War II ships)
+ * [Primal Scream albums](http://en.wikipedia.org/wiki/Category:Primal_Scream albums)
+ * [Albums by year](http://en.wikipedia.org/wiki/Category:Albums_by year)
+ * [Popular music](http://en.wikipedia.org/wiki/Category:Popular_music)
+
+**Remarks:** 
+
+### Histogram
+
+(limited to number of categories > 100)
+
+| number of children | number of categories |
+|----|----|
+| 2 | 378386 |
+| 3 | 225544 |
+| **1** | **200721** |
+| **0** | **160260** |
+| 4 | 65754 |
+| 5 | 20624 |
+| 6 | 5973 |
+| 7 | 2513 |
+| 8 | 1173 |
+| 9 | 590 |
+| 10 | 382 |
+| 11 | 247 |
+| 12 | 142 |
