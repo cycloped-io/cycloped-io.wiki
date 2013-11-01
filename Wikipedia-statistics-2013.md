@@ -18,10 +18,25 @@ Category.count
 
 ## Number of categories per article
 
-Rod query:
-
 ```ruby
 histogram = Concept.inject(Hash.new(0)){|h,c| h[c.categories.count] += 1; h }
+```
+
+### Mean 3.96
+
+```ruby
+histogram.inject(0){|s,(k,v)| s + k * v } / Concept.count.to_f
+```
+
+### Median 3
+
+```ruby
+histogram.sort_by{|k,v| k }.inject(0){|s,(k,v)| break k if(s + v > Concept.count / 2); s + v}
+```
+
+### Histogram
+
+```ruby
 histogram.sort{|(k1,v1),(k2,v2)| v1 == v2 ? k1 <=> k2 : v2 <=> v1 }.
   select{|k,v| v > 10 }.each{|k,v| puts "| #{k} | #{v} |"}
 ```
