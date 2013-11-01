@@ -187,7 +187,14 @@ Category.inject([]){|s,c| break s if s.size == 5; s + (c.articles.count == 0 && 
  * [Cambodia](http://en.wikipedia.org/wiki/Category:Cambodia)
  * [American Civil War](http://en.wikipedia.org/wiki/Category:American_Civil War)
 
+**Remarks:** 
+* if a category has small number of articles, it doesn't mean that it is empty - it might be a broad
+  category with many sub-categories
+* some categories with 0 pages are redirect categories
+
 ### Histogram
+
+(limited to number of categories > 1000)
 
 | number of articles | number of categories |
 |--------------------|----------------------|
@@ -247,124 +254,118 @@ Category.inject([]){|s,c| break s if s.size == 5; s + (c.articles.count == 0 && 
 | 55 | 1051 |
 | 53 | 1043 |
 | 54 | 1021 |
-| 56 | 978 |
-| 57 | 936 |
-| 58 | 908 |
-| 59 | 874 |
-| 61 | 826 |
-| 60 | 815 |
-| 62 | 801 |
-| 63 | 759 |
-| 64 | 752 |
-| 65 | 717 |
-| 66 | 689 |
-| 67 | 647 |
-| 69 | 644 |
-| 68 | 624 |
-| 71 | 616 |
-| 70 | 610 |
-| 73 | 602 |
-| 72 | 577 |
-| 74 | 571 |
-| 77 | 550 |
-| 76 | 527 |
-| 75 | 523 |
-| 81 | 504 |
-| 79 | 501 |
-| 78 | 480 |
-| 80 | 463 |
-| 82 | 449 |
-| 85 | 448 |
-| 84 | 441 |
-| 83 | 418 |
-| 86 | 397 |
-| 87 | 388 |
-| 90 | 385 |
-| 89 | 380 |
-| 88 | 370 |
-| 91 | 343 |
-| 93 | 338 |
-| 94 | 337 |
-| 96 | 333 |
-| 95 | 325 |
-| 99 | 325 |
-| 92 | 315 |
-| 97 | 312 |
-| 100 | 308 |
-| 98 | 306 |
-| 104 | 290 |
-| 101 | 288 |
-| 102 | 280 |
-| 105 | 274 |
-| 110 | 271 |
-| 103 | 268 |
-| 106 | 268 |
-| 108 | 260 |
-| 109 | 258 |
-| 114 | 246 |
-| 113 | 244 |
-| 107 | 243 |
-| 116 | 235 |
-| 115 | 226 |
-| 111 | 223 |
-| 112 | 219 |
-| 119 | 212 |
-| 118 | 207 |
-| 121 | 203 |
-| 126 | 201 |
-| 122 | 200 |
-| 124 | 197 |
-| 128 | 195 |
-| 117 | 193 |
-| 120 | 193 |
-| 125 | 192 |
-| 132 | 189 |
-| 131 | 184 |
-| 133 | 177 |
-| 127 | 175 |
-| 123 | 174 |
-| 139 | 171 |
-| 135 | 169 |
-| 141 | 166 |
-| 130 | 164 |
-| 129 | 161 |
-| 140 | 155 |
-| 146 | 152 |
-| 136 | 150 |
-| 138 | 144 |
-| 149 | 143 |
-| 134 | 141 |
-| 143 | 140 |
-| 151 | 140 |
-| 145 | 136 |
-| 137 | 135 |
-| 164 | 132 |
-| 148 | 129 |
-| 159 | 129 |
-| 152 | 125 |
-| 144 | 122 |
-| 165 | 122 |
-| 142 | 121 |
-| 150 | 121 |
-| 154 | 120 |
-| 173 | 119 |
-| 147 | 115 |
-| 155 | 114 |
-| 156 | 112 |
-| 161 | 112 |
-| 162 | 110 |
-| 158 | 109 |
-| 153 | 106 |
-| 163 | 104 |
-| 167 | 104 |
-| 168 | 104 |
-| 166 | 103 |
-| 170 | 102 |
-| 157 | 101 |
-| 174 | 101 |
 
 **Remarks**: 
 * There are 319326 + 134466 = 453792 categories with less than 2 articles. 
   This is almost a half of the number of categories.
 * These stats are quite different from [stats obtained by loading raw sql Wikipedia data](category-parsing). 
-  The difference may stem from some error in Wikipedia Miner extraction algorithm.
+  The difference may stem from some error/feature of Wikipedia Miner extraction algorithm.
+  As it is shown in article examples, not all categories are registered (e.g. disambiguation categories)
+
+## Number of children (child categories) per category
+
+```ruby
+histogram = Category.inject(Hash.new(0)){|h,c| h[c.children.count] += 1; h }
+```
+
+### Mean = 1.96
+
+### Median = 0 
+
+### Samples
+
+```ruby
+Category.inject([]){|s,c| break s if s.size == 5; s + (c.children.count == 0 && rand < 0.1 ? [c] : []) }.
+  each{|c| puts " * [#{c.name}](http://en.wikipedia.org/wiki/Category:#{c.name.sub(" ","_")})"}
+```
+
+#### With 0 children
+
+ * [Rammstein albums](http://en.wikipedia.org/wiki/Category:Rammstein_albums)
+ * [Southwest Asian countries](http://en.wikipedia.org/wiki/Category:Southwest_Asian countries)
+ * [Keyboard percussion](http://en.wikipedia.org/wiki/Category:Keyboard_percussion)
+ * [Aminoglycoside antibiotics](http://en.wikipedia.org/wiki/Category:Aminoglycoside_antibiotics)
+ * [Cephalosporin antibiotics](http://en.wikipedia.org/wiki/Category:Cephalosporin_antibiotics)
+
+#### With 1 child
+
+ * [Discworld games](http://en.wikipedia.org/wiki/Category:Discworld_games)
+ * [Chess games](http://en.wikipedia.org/wiki/Category:Chess_games)
+ * [Soundgarden albums](http://en.wikipedia.org/wiki/Category:Soundgarden_albums)
+ * [Star Trek politics](http://en.wikipedia.org/wiki/Category:Star_Trek politics)
+ * [Macrolide antibiotics](http://en.wikipedia.org/wiki/Category:Macrolide_antibiotics)
+
+#### With 2 children
+
+ * [Multi-dimensional geometry](http://en.wikipedia.org/wiki/Category:Multi-dimensional_geometry)
+ * [Swedish monarchs](http://en.wikipedia.org/wiki/Category:Swedish_monarchs)
+ * [Crass](http://en.wikipedia.org/wiki/Category:Crass)
+ * [Egyptian gods](http://en.wikipedia.org/wiki/Category:Egyptian_gods)
+ * [Solar deities](http://en.wikipedia.org/wiki/Category:Solar_deities)
+
+### Histogram
+
+**Remarks:** 
+
+(limited to number of categories > 1000)
+
+| number of articles | number of categories |
+|--------------------|----------------------|
+| **0** | **681790** |
+| **1** | **137919** |
+| 2 | 73093 |
+| 3 | 41431 |
+| 4 | 26387 |
+| 5 | 19384 |
+| 6 | 13889 |
+| 7 | 9743 |
+| 8 | 7579 |
+| 9 | 6312 |
+| 10 | 6196 |
+| 11 | 4386 |
+| 12 | 3559 |
+| 13 | 3055 |
+| 14 | 2600 |
+| 15 | 2254 |
+| 16 | 2012 |
+| 17 | 1617 |
+| 18 | 1478 |
+| 19 | 1340 |
+| 20 | 1123 |
+| 21 | 1068 |
+| 22 | 885 |
+| 23 | 800 |
+| 24 | 786 |
+| 25 | 710 |
+| 26 | 630 |
+| 27 | 567 |
+| 28 | 545 |
+| 29 | 462 |
+| 30 | 434 |
+| 31 | 389 |
+| 32 | 386 |
+| 33 | 352 |
+| 35 | 284 |
+| 36 | 277 |
+| 34 | 276 |
+| 40 | 253 |
+| 37 | 250 |
+| 39 | 242 |
+| 38 | 224 |
+| 44 | 200 |
+| 41 | 199 |
+| 42 | 195 |
+| 50 | 195 |
+| 51 | 191 |
+| 45 | 187 |
+| 46 | 185 |
+| 48 | 173 |
+| 43 | 172 |
+| 49 | 163 |
+| 52 | 159 |
+| 47 | 155 |
+| 55 | 142 |
+| 53 | 127 |
+| 54 | 124 |
+| 57 | 114 |
+| 56 | 113 |
