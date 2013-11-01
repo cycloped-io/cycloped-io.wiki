@@ -10,6 +10,13 @@
 
 ## Number of categories per article
 
+Rod query:
+
+```ruby
+histogram.sort{|(k1,v1),(k2,v2)| v1 == v2 ? k1 <=> k2 : v2 <=> v1 }.
+  select{|k,v| v > 10 }.each{|k,v| puts "| #{k} | #{v} |"}
+```
+
 (limited to article count > 10)
 
 | categories count | article count |
