@@ -73,6 +73,11 @@ Concept.inject([]){|s,c| break s if s.size == 5; s + (c.categories.count == 0 &&
 * Also some of the category assignments that are shown in Wikipedia are produced (probably) 
   by templates (e.g. Amsbach, which is in category of "Towns in Bavaria" but doesn't 
   have this information stated directly in the source).
+* **Resolved**: the difference between the number of categories to article mappings (and all others)
+  between Wikipedia Miner and Wikipedia real pages are due to the fact, that some of the assignments are 
+  provided solely on the basis of Wikipedia templates. We have to check if the sql with categories
+  and articles include the mappings or not. I.e. we have to establish this relationship in other way
+  since some of the assignments are semantic (e.g. Towns in Bavaria!)
 
 
 ### Histogram
