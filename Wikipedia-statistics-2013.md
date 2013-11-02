@@ -354,10 +354,13 @@ Category.inject([]){|s,c| break s if s.size == 5; s + (c.parents.count == 0 && r
  * [Popular music](http://en.wikipedia.org/wiki/Category:Popular_music)
 
 **Remarks:** 
+* once again, categories with 0 parents are usually categories with rejected parents (years and similar)
+* some of the categories with 0 parents are redirects (although they belong to **hidden** categories)
+* there are small differences between the extracted assignments and actual Wikipedia assignments
 
 ### Histogram
 
-(limited to number of categories > 1000)
+(limited to number of categories > 100)
 
 | number of children | number of categories |
 |----|----|
