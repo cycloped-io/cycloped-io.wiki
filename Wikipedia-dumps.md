@@ -4,10 +4,10 @@ E.g. http://dumps.wikimedia.org/enwiki/20131001/
 
 Important SQL files:
 
-* *-abstract.xml - article abstracts
-* *-langlinks.sql.gz - interlingual links
-* *-redirect.sql.gz - redirect targets
-* *-page.sql.gz - articles
+* abstract.xml - article abstracts
+* langlinks.sql.gz - interlingual links
+* redirect.sql.gz - redirect targets
+* page.sql.gz - articles
   * `page_id` - the id of the page `int`
   * `page_namespace` - the namespace of the page `int` - [list of Wikipedia namespaces](http://en.wikipedia.org/wiki/Wikipedia%3ANamespace)
   * `page_title` - the page title `string`
@@ -19,8 +19,8 @@ Important SQL files:
   * `page_touched` - last modification time `timestamp`
   * `page_latest` - ? `int`
   * `page_len` - the length of the page `int`
-* *-category.sql.gz - categories
-* *-templatelinks.sql.gz - page template usage
-* *-categorylinks.sql.gz - article and subcategory assignment to categories
-* *-pagelinks.sql.gz - links between pages
-* *-sitestats.sql.gz - statistics
+* category.sql.gz - categories
+* templatelinks.sql.gz - page template usage
+* categorylinks.sql.gz - article and subcategory assignment to categories
+* pagelinks.sql.gz - links between pages
+* sitestats.sql.gz - statistics
