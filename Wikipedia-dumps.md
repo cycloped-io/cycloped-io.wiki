@@ -9,7 +9,7 @@ Important SQL files:
 * *-redirect.sql.gz - redirect targets
 * *-page.sql.gz - articles
   * `page_id` - the id of the page `int`
-  * `page_namespace` - the namespace of the page `int`
+  * `page_namespace` - the namespace of the page `int` - [list of Wikipedia namespaces](http://en.wikipedia.org/wiki/Wikipedia%3ANamespace)
   * `page_title` - the page title `string`
   * `page_restrictions` - page sestrictions `tinyblob`
   * `page_counter` - ? `int`
