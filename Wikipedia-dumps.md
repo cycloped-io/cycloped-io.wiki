@@ -22,5 +22,12 @@ Important SQL files:
 * category.sql.gz - categories
 * templatelinks.sql.gz - page template usage
 * categorylinks.sql.gz - article and subcategory assignment to categories
+  * `cl_from` - id of the described page `int`
+  * `cl_to` - name of the target page `string`
+  * `cl_sortkey` - name of the described page `string`
+  * `cl_timestamp` - link creation time `timestamp`
+  * `cl_sortkey_prefix` - sort-key prefix `string`
+  * `cl_collation` - ? `string`
+  * `cl_type` - type of link `enum('page','subcat','file')`
 * pagelinks.sql.gz - links between pages
 * sitestats.sql.gz - statistics
