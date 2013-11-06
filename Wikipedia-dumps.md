@@ -1,3 +1,7 @@
+http://dumps.wikimedia.org
+
+E.g. http://dumps.wikimedia.org/enwiki/20131001/
+
 Important SQL files:
 
 * *-abstract.xml - article abstracts
