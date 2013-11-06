@@ -7,6 +7,18 @@ Important SQL files:
 * *-abstract.xml - article abstracts
 * *-langlinks.sql.gz - interlingual links
 * *-redirect.sql.gz - redirect targets
+* *-page.sql.gz - articles
+  * `page_id` - the id of the page `int`
+  * `page_namespace` - the namespace of the page `int`
+  * `page_title` - the page title `string`
+  * `page_restrictions` - page sestrictions `tinyblob`
+  * `page_counter` - ? `int`
+  * `page_is_redirect` - indicates if the page is a redirect `int`
+  * `page_is_new` - indicates if the page was recently created `int`
+  * `page_random` - random value associated with the page `float`
+  * `page_touched` - last modification time `timestamp`
+  * `page_latest` - ? `int`
+  * `page_len` - the length of the page `int`
 * *-category.sql.gz - categories
 * *-templatelinks.sql.gz - page template usage
 * *-categorylinks.sql.gz - article and subcategory assignment to categories
