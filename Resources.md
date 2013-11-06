@@ -2,9 +2,11 @@ This page contains links to resources used to determine the mapping. It also con
 
 ### Wikipedia Dumps
 
+[[Wikipedia dumps]]
+
 http://dumps.wikimedia.org/
 
-The file to download is "pages-articles.xml.bz2"
+The primary file is "pages-articles.xml.bz2"
 
 e.g. http://dumps.wikimedia.org/enwiki/20131001/enwiki-20131001-pages-articles.xml.bz2
 
