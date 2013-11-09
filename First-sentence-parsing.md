@@ -62,4 +62,24 @@ Regular expression causing error, because of nested `}}` in template:
 $text = preg_replace( '#\\{\\{.*?\\}\\}#s', '', $text ); // template calls
 ```
 
-# DBpedia
+## DBpedia
+
+DBpedia abstracts generated from Wikipedia dump from late March 2013 - http://downloads.dbpedia.org/3.9/en/short_abstracts_en.ttl.bz2
+
+There is about 20k missing abstracts out of 4M articles (0.5%), half of them are lists and dates related lists of events.
+
+### Examples of empty abstracts
+
+Wiktionary redirects:
+* http://en.wikipedia.org/wiki/Ttul
+* http://en.wikipedia.org/wiki/Account_suicide
+* http://en.wikipedia.org/wiki/LYLAB
+
+Potentially valuable Articles without assigned abstracts:
+* http://en.wikipedia.org/wiki/Forms_of_energy
+* http://en.wikipedia.org/wiki/Coats_of_arms_of_Cyprus
+* http://en.wikipedia.org/wiki/Generalized_Jacobian
+* http://en.wikipedia.org/wiki/Solomonari
+* http://en.wikipedia.org/wiki/Hungen
+* http://en.wikipedia.org/wiki/A
+* http://en.wikipedia.org/wiki/Anarchism
