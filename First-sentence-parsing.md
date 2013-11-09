@@ -68,7 +68,9 @@ DBpedia abstracts generated from Wikipedia dump from late March 2013 - http://do
 
 There is about 20k missing abstracts out of 4M articles (0.5%), half of them are lists and dates related lists of events.
 
-### Examples of empty abstracts
+### Examples
+
+#### Empty abstracts
 
 Wiktionary redirects:
 * http://en.wikipedia.org/wiki/Ttul
@@ -83,3 +85,12 @@ Potentially valuable Articles without assigned abstracts:
 * http://en.wikipedia.org/wiki/Hungen
 * http://en.wikipedia.org/wiki/A
 * http://en.wikipedia.org/wiki/Anarchism
+
+#### Errors
+
+Parsed list pages:
+* http://dbpedia.org/page/List_of_anthropologists
+* http://dbpedia.org/resource/Index_of_economics_articles
+
+Others:
+* http://dbpedia.org/resource/Japanese_proverbs
