@@ -94,3 +94,37 @@ Parsed list pages:
 
 Others:
 * http://dbpedia.org/resource/Japanese_proverbs
+
+# Method
+
+We used Stanford Tokenizer (http://nlp.stanford.edu/downloads/tokenizer.shtml) to divide abstracts into sentences and focus only on first.
+
+| Number of words | Number of sentences | 
+|---|---|
+| 0 | 19898 |
+| 1 | 6066 |
+| 2 | 3690 |
+| 3 | 5614 |
+| 4 | 6806 |
+| 5 | 8463 |
+| 6 | 28732 |
+| 7 | 44935 |
+| 8 | 54355 |
+
+The most common first sentences have words:
+
+| Word | Number of sentences | 
+|---|---|
+| is | 2803871 |
+| was | 855869 |
+| are | 98493 |
+| were | 49040 |
+| - | 63082 |
+| refer | 16053 |
+| refers | 15936 |
+| describe | 3133 |
+| describes | 3847 |
+
+Number of sentences not having words mentioned above: 260501 (6.5%).
+
+Tokenizer make errors while determining sentence boundaries. By merging first two sentences in case of not having above words we can reduce this amount to 152279 (3.8%). Other approach may be joining sentences while not having verb in first one.
