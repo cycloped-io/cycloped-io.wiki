@@ -68,8 +68,13 @@ Concept.inject([]){|s,c| break s if s.size == 5; s + (c.categories.count == 0 &&
  * [Telecommunications in Belgium](http://en.wikipedia.org/wiki/Telecommunications_in Belgium)
 
 **Remarks:** 
-* there are articles without categories (e.g. Ileia)
-* there are wrongly processed article titles (e.g. "Government_of Ghanna"), this issue has [to be fixed](/structureddynamics/wikipedia-umbel/issues/7)
+* There are articles without categories both in extraction results and Wikipedia  (e.g. Ileia) 
+* There are some articles that lack category, although it is present in Wikipedia 
+  (e.g. Government of Ghana). It seems they are wrongly processed, but also the assignment could
+  have been provided after the dump was processed. Since the number of articles with 0 categories is
+  very small (480), we won't bother with that issue so far
+* There are some differences in the number of categories (e.g. Antiparticle), where the SQL based 
+  assignments have more categories. This is due to the fact, that some categories are hidden in Wikipedia.
 
 ### Histogram
 
