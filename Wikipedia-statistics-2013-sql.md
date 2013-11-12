@@ -40,7 +40,7 @@ histogram.sort_by{|k,v| k }.inject(0){|s,(k,v)| break k if(s + v > Concept.count
 
 ```ruby
 Concept.inject([]){|s,c| break s if s.size == 5; s + (c.categories.count == 0 && rand < 0.1 ? [c] : []) }.
-  each{|c| puts " * [#{c.name}](http://en.wikipedia.org/wiki/#{c.name.sub(" ","_")})"}
+  each{|c| puts " * [#{c.name}](http://en.wikipedia.org/wiki/#{c.name.gsub(" ","_")})"}
 ```
 
 #### With 0 categories
