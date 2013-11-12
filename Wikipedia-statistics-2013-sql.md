@@ -52,4 +52,71 @@ Concept.inject([]){|s,c| break s if s.size == 5; s + (c.categories.count == 0 &&
  * [Current United States Congress](http://en.wikipedia.org/wiki/Current_United States Congress)
 
 **Remarks:** 
-* 
+* there are articles without categories (e.g. Ileia)
+* there are wrongly processed article titles (e.g. "Government_of Ghanna"), this issue has [to be fixed](/structureddynamics/wikipedia-umbel/issues/7)
+
+### Histogram
+
+```ruby
+histogram.sort{|(k1,v1),(k2,v2)| v1 == v2 ? k1 <=> k2 : v2 <=> v1 }.
+  select{|k,v| v > 100 }.each{|k,v| puts "| #{k} | #{v} |"}
+```
+
+(limited to article count > 100)
+
+| categories count | article count |
+|------------------|---------------|
+| 3 | 704254 |
+| 4 | 565912 |
+| 5 | 490740 |
+| 6 | 418524 |
+| 2 | 408932 |
+| 7 | 350080 |
+| 8 | 283077 |
+| 9 | 219816 |
+| 10 | 173039 |
+| *1* | *138544* |
+| 11 | 134500 |
+| 12 | 102858 |
+| 13 | 78879 |
+| 14 | 61345 |
+| 15 | 47540 |
+| 16 | 37234 |
+| 17 | 29462 |
+| 18 | 22870 |
+| 19 | 18312 |
+| 20 | 14599 |
+| 21 | 11755 |
+| 22 | 9390 |
+| 23 | 7732 |
+| 24 | 6123 |
+| 25 | 5000 |
+| 26 | 4154 |
+| 27 | 3322 |
+| 28 | 2851 |
+| 29 | 2347 |
+| 30 | 1892 |
+| 31 | 1644 |
+| 32 | 1279 |
+| 33 | 1102 |
+| 34 | 920 |
+| 35 | 728 |
+| 36 | 667 |
+| 37 | 559 |
+| *0* | *480* |
+| 38 | 464 |
+| 39 | 385 |
+| 40 | 352 |
+| 41 | 324 |
+| 42 | 300 |
+| 43 | 201 |
+| 44 | 201 |
+| 45 | 193 |
+| 46 | 162 |
+| 47 | 138 |
+| 48 | 125 |
+| 49 | 111 |
+
+**Remarks**:
+* There is only a few articles with 0 categories (good result)
+* The majority of articles has at leas 4 categories (very good result)
