@@ -1,4 +1,4 @@
-These statistics are computed for the data extracted from the [[Wikipedia SQL dumps]].
+These statistics are computed for the data extracted from the [Wikipedia SQL dumps](wikipedia-dumps).
 
 ## Number of articles
 
