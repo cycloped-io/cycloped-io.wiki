@@ -51,6 +51,22 @@ Concept.inject([]){|s,c| break s if s.size == 5; s + (c.categories.count == 0 &&
  * [Lakhnauti](http://en.wikipedia.org/wiki/Lakhnauti)
  * [Current United States Congress](http://en.wikipedia.org/wiki/Current_United States Congress)
 
+#### With 1 categories
+
+ * [Demographics of the Cayman Islands](http://en.wikipedia.org/wiki/Demographics_of the Cayman Islands)
+ * [Continuum mechanics](http://en.wikipedia.org/wiki/Continuum_mechanics)
+ * [Politics of the Comoros](http://en.wikipedia.org/wiki/Politics_of the Comoros)
+ * [Creaky voice](http://en.wikipedia.org/wiki/Creaky_voice)
+ * [Crystallographic defect](http://en.wikipedia.org/wiki/Crystallographic_defect)
+
+#### With 2 categories
+
+ * [Antiparticle](http://en.wikipedia.org/wiki/Antiparticle)
+ * [Alligatoridae](http://en.wikipedia.org/wiki/Alligatoridae)
+ * [AI-complete](http://en.wikipedia.org/wiki/AI-complete)
+ * [The Bush (Alaska)](http://en.wikipedia.org/wiki/The_Bush (Alaska))
+ * [Telecommunications in Belgium](http://en.wikipedia.org/wiki/Telecommunications_in Belgium)
+
 **Remarks:** 
 * there are articles without categories (e.g. Ileia)
 * there are wrongly processed article titles (e.g. "Government_of Ghanna"), this issue has [to be fixed](/structureddynamics/wikipedia-umbel/issues/7)
