@@ -1,3 +1,5 @@
+These stats were computer for the data extracted by [Wikipedia Miner](Wikipedia miner summary files)
+
 ## Number of articles
 
 Rod query:
