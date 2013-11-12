@@ -40,7 +40,12 @@ histogram.sort_by{|k,v| k }.inject(0){|s,(k,v)| break k if(s + v > Concept.count
 
 ```ruby
 Concept.inject([]){|s,c| break s if s.size == 5; s + (c.categories.count == 0 && rand < 0.1 ? [c] : []) }.
-  each{|c| puts " * [#{c.name}](http://en.wikipedia.org/wiki/#{c.name.gsub(" ","_")})"}
+  each do |concept| 
+    puts " * [#{concept.name}](http://en.wikipedia.org/wiki/#{concept.name.gsub(" ","_")})"
+    concept.categories.each do |cat|
+      puts "   * [#{cat.name}](http://en.wikipedia.org/wiki/Category:#{cat.name.gsub(" ","_")})"
+    end
+  end
 ```
 
 #### With 0 categories
@@ -54,18 +59,34 @@ Concept.inject([]){|s,c| break s if s.size == 5; s + (c.categories.count == 0 &&
 #### With 1 categories
 
  * [Demographics of the Cayman Islands](http://en.wikipedia.org/wiki/Demographics_of the Cayman Islands)
+   * [Caymanian society](http://en.wikipedia.org/wiki/Category:Caymanian_society)
  * [Continuum mechanics](http://en.wikipedia.org/wiki/Continuum_mechanics)
+   * [Continuum mechanics](http://en.wikipedia.org/wiki/Category:Continuum_mechanics)
  * [Politics of the Comoros](http://en.wikipedia.org/wiki/Politics_of the Comoros)
+   * [Politics of Comoros](http://en.wikipedia.org/wiki/Category:Politics_of_Comoros)
  * [Creaky voice](http://en.wikipedia.org/wiki/Creaky_voice)
+   * [Phonation](http://en.wikipedia.org/wiki/Category:Phonation)
  * [Crystallographic defect](http://en.wikipedia.org/wiki/Crystallographic_defect)
+   * [Crystallographic defects](http://en.wikipedia.org/wiki/Category:Crystallographic_defects)
 
 #### With 2 categories
 
  * [Antiparticle](http://en.wikipedia.org/wiki/Antiparticle)
- * [Alligatoridae](http://en.wikipedia.org/wiki/Alligatoridae)
- * [AI-complete](http://en.wikipedia.org/wiki/AI-complete)
- * [The Bush (Alaska)](http://en.wikipedia.org/wiki/The_Bush (Alaska))
- * [Telecommunications in Belgium](http://en.wikipedia.org/wiki/Telecommunications_in Belgium)
+   * [Antimatter](http://en.wikipedia.org/wiki/Category:Antimatter)
+   * [Commons category with local link same as on Wikidata](http://en.wikipedia.org/wiki/Category:Commons_category_with_local_link_same_as_on_Wikidata)
+ * [Anthophyta](http://en.wikipedia.org/wiki/Anthophyta)
+   * [Plants](http://en.wikipedia.org/wiki/Category:Plants)
+   * [Use dmy dates from June 2013](http://en.wikipedia.org/wiki/Category:Use_dmy_dates_from_June_2013)
+ * [Earned run](http://en.wikipedia.org/wiki/Earned_run)
+   * [Baseball terminology](http://en.wikipedia.org/wiki/Category:Baseball_terminology)
+   * [Pitching statistics](http://en.wikipedia.org/wiki/Category:Pitching_statistics)
+ * [BQP](http://en.wikipedia.org/wiki/BQP)
+   * [Probabilistic complexity classes](http://en.wikipedia.org/wiki/Category:Probabilistic_complexity_classes)
+   * [Quantum complexity theory](http://en.wikipedia.org/wiki/Category:Quantum_complexity_theory)
+ * [Book of Micah](http://en.wikipedia.org/wiki/Book_of_Micah)
+   * [Commons category with local link same as on Wikidata](http://en.wikipedia.org/wiki/Category:Commons_category_with_local_link_same_as_on_Wikidata)
+   * [Minor Prophets](http://en.wikipedia.org/wiki/Category:Minor_Prophets)
+
 
 **Remarks:** 
 * There are articles without categories both in extraction results and Wikipedia  (e.g. Ileia) 
