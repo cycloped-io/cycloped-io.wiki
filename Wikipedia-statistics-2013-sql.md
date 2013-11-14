@@ -59,6 +59,10 @@ end
  * [The Casinos](http://en.wikipedia.org/wiki/The_Casinos)
  * [Mary Alexander](http://en.wikipedia.org/wiki/Mary_Alexander)
  * [Good Time Boys](http://en.wikipedia.org/wiki/Good_Time_Boys)
+ * [Government of Ghana](http://en.wikipedia.org/wiki/Government_of_Ghana)
+ * [Pyrenoid](http://en.wikipedia.org/wiki/Pyrenoid)
+ * [Ileia](http://en.wikipedia.org/wiki/Ileia)
+ * [Lakhnauti](http://en.wikipedia.org/wiki/Lakhnauti)
 
 #### With 1 category
 
@@ -95,7 +99,8 @@ end
 **Remarks:** 
 * There are articles without categories both in extraction results and Wikipedia  (e.g. Ileia) 
 * There are some articles that lack category, although it is present in Wikipedia 
-  (e.g. Government of Ghana). It seems they are wrongly processed, but also the assignment could
+  (e.g. The Casinos, Government of Ghana). It seems they are wrongly processed, 
+  but also the assignment could
   have been provided after the dump was processed. Since the number of articles with 0 categories is
   very small (480), we won't bother with that issue so far
 * There are some differences in the number of categories (e.g. Antiparticle), where the SQL based 
