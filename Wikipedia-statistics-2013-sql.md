@@ -1,7 +1,5 @@
 These statistics are computed for the data extracted from the [Wikipedia SQL dumps](wikipedia-dumps).
 
-* [counts](#number-of-articles)
-
 ## Number of articles
 
 Rod query:
