@@ -266,3 +266,80 @@ end
 | 14 | 11889 |
 | 15 | 10575 |
 
+**Remarks:**
+* the categories with only a few articles are not a problem, since they contain many sub-categories
+
+## Number of children
+
+### Mean 2.712921312364017
+
+### Median 0
+
+### Samples
+
+#### With 0 child/children
+
+ * [Middle-earth places](http://en.wikipedia.org/wiki/Category:Middle-earth_places)
+ * [Albums by genre](http://en.wikipedia.org/wiki/Category:Albums_by_genre)
+ * [Novelists](http://en.wikipedia.org/wiki/Category:Novelists)
+ * [Bassists](http://en.wikipedia.org/wiki/Category:Bassists)
+ * [Student societies](http://en.wikipedia.org/wiki/Category:Student_societies)
+
+#### With 1 child/children
+
+ * [Sociology](http://en.wikipedia.org/wiki/Category:Sociology)
+   * [Sociology](http://en.wikipedia.org/wiki/Sociology)
+ * [Social conventions](http://en.wikipedia.org/wiki/Category:Social_conventions)
+   * [Mos Teutonicus](http://en.wikipedia.org/wiki/Mos_Teutonicus)
+ * [New York City](http://en.wikipedia.org/wiki/Category:New_York_City)
+   * [New York City](http://en.wikipedia.org/wiki/New_York_City)
+ * [Museums in Minnesota](http://en.wikipedia.org/wiki/Category:Museums_in_Minnesota)
+   * [List of museums in Minnesota](http://en.wikipedia.org/wiki/List_of_museums_in_Minnesota)
+ * [Justice deities](http://en.wikipedia.org/wiki/Category:Justice_deities)
+   * [Datin](http://en.wikipedia.org/wiki/Datin)
+
+#### With 2 child/children
+
+ * [Argentina](http://en.wikipedia.org/wiki/Category:Argentina)
+   * [Outline of Argentina](http://en.wikipedia.org/wiki/Outline_of_Argentina)
+   * [Argentina](http://en.wikipedia.org/wiki/Argentina)
+ * [Newfoundland and Labrador](http://en.wikipedia.org/wiki/Category:Newfoundland_and_Labrador)
+   * [Newfoundland Standard Time Zone](http://en.wikipedia.org/wiki/Newfoundland_Standard_Time_Zone)
+   * [Newfoundland and Labrador](http://en.wikipedia.org/wiki/Newfoundland_and_Labrador)
+ * [Belizean politicians](http://en.wikipedia.org/wiki/Category:Belizean_politicians)
+   * [Leigh Richardson](http://en.wikipedia.org/wiki/Leigh_Richardson)
+   * [Dan Silva](http://en.wikipedia.org/wiki/Dan_Silva)
+ * [Tagalog mythology](http://en.wikipedia.org/wiki/Category:Tagalog_mythology)
+   * [Ama-ron](http://en.wikipedia.org/wiki/Ama-ron)
+   * [Diwata](http://en.wikipedia.org/wiki/Diwata)
+ * [Guatemala](http://en.wikipedia.org/wiki/Category:Guatemala)
+   * [Outline of Guatemala](http://en.wikipedia.org/wiki/Outline_of_Guatemala)
+   * [Guatemala](http://en.wikipedia.org/wiki/Guatemala)
+
+### Histogram
+
+| a | b |
+|---|---|
+| 0 | 617136 |
+| 1 | 159052 |
+| 2 | 84861 |
+| 3 | 46869 |
+| 4 | 29764 |
+| 5 | 21089 |
+| 6 | 17510 |
+| 7 | 11576 |
+| 8 | 9212 |
+| 10 | 8167 |
+| 9 | 7572 |
+| 11 | 5885 |
+| 12 | 4626 |
+| 13 | 3715 |
+| 14 | 3149 |
+| 15 | 2673 |
+| 16 | 2347 |
+| 17 | 2281 |
+| 18 | 1895 |
+| 19 | 1777 |
+| 20 | 1662 |
+| 21 | 1277 |
+| 22 | 1062 |
