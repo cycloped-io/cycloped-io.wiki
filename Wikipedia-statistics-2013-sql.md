@@ -1,5 +1,7 @@
 These statistics are computed for the data extracted from the [Wikipedia SQL dumps](wikipedia-dumps).
 
+* [counts](#number-of-articles)
+
 ## Number of articles
 
 Rod query:
@@ -348,7 +350,7 @@ end
 
 ### Mean 2.71
 
-### Median 0
+### Median 3
 
 ### Samples 
 
@@ -395,26 +397,11 @@ end
 
 | parents count | category count |
 |---|---|
-| 0 | 617136 |
-| 1 | 159052 |
-| 2 | 84861 |
-| 3 | 46869 |
-| 4 | 29764 |
-| 5 | 21089 |
-| 6 | 17510 |
-| 7 | 11576 |
-| 8 | 9212 |
-| 10 | 8167 |
-| 9 | 7572 |
-| 11 | 5885 |
-| 12 | 4626 |
-| 13 | 3715 |
-| 14 | 3149 |
-| 15 | 2673 |
-| 16 | 2347 |
-| 17 | 2281 |
-| 18 | 1895 |
-| 19 | 1777 |
-| 20 | 1662 |
-| 21 | 1277 |
-| 22 | 1062 |
+| 2 | 380057 |
+| 3 | 296211 |
+| 4 | 158135 |
+| 1 | 145937 |
+| 5 | 58647 |
+| 6 | 14185 |
+| 7 | 4562 |
+| 8 | 1967 |
