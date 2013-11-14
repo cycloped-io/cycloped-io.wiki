@@ -1,6 +1,6 @@
 ### Parents of categories with 0 articles and 0 children
 
-| Category | Number of categories with 0 articles and 0 children |
+| Category | Number of child categories |
 |----|----|
 | [Wikipedia soft redirected categories](http://en.wikiepdia.org/wiki/Category:Wikipedia soft redirected categories) | 21293 |
 | [Wikipedia template categories](http://en.wikiepdia.org/wiki/Category:Wikipedia template categories) | 18042 |
