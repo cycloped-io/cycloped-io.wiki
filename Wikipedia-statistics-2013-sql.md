@@ -398,8 +398,82 @@ end
 | 2 | 380057 |
 | 3 | 296211 |
 | 4 | 158135 |
-| 1 | 145937 |
+| **1** | **145937** |
 | 5 | 58647 |
 | 6 | 14185 |
 | 7 | 4562 |
 | 8 | 1967 |
+| 9 | 945 |
+| 10 | 490 |
+| **0** | **368** |
+| 11 | 335 |
+| 12 | 219 |
+| 13 | 150 |
+
+**Remarks:**
+* only a few categories (368) don't have parents (good)
+* most of the categories have at least 2 parents (good)
+
+## Number of articles for categories with 0 children
+
+### Mean 15.83
+
+### Median 20
+
+### Samples 
+
+#### With 0 articles
+
+ * [Smashing Pumpkins albums](http://en.wikipedia.org/wiki/Category:Smashing_Pumpkins_albums)
+ * [Nonfiction books](http://en.wikipedia.org/wiki/Category:Nonfiction_books)
+ * [Akkadian mythology](http://en.wikipedia.org/wiki/Category:Akkadian_mythology)
+ * [Phrygian mythology](http://en.wikipedia.org/wiki/Category:Phrygian_mythology)
+ * [San Francisco](http://en.wikipedia.org/wiki/Category:San_Francisco)
+
+#### With 1 article
+
+ * [Blind Faith albums](http://en.wikipedia.org/wiki/Category:Blind_Faith_albums)
+   * [Blind Faith (Blind Faith album)](http://en.wikipedia.org/wiki/Blind_Faith_(Blind_Faith_album))
+ * [Black Star albums](http://en.wikipedia.org/wiki/Category:Black_Star_albums)
+   * [Mos Def & Talib Kweli Are Black Star](http://en.wikipedia.org/wiki/Mos_Def_&_Talib_Kweli_Are_Black_Star)
+ * [Fat Truckers albums](http://en.wikipedia.org/wiki/Category:Fat_Truckers_albums)
+   * [The First Fat Truckers Album Is for Sale](http://en.wikipedia.org/wiki/The_First_Fat_Truckers_Album_Is_for_Sale)
+ * [1480s BC](http://en.wikipedia.org/wiki/Category:1480s_BC)
+   * [1480s BC](http://en.wikipedia.org/wiki/1480s_BC)
+ * [Atonal music](http://en.wikipedia.org/wiki/Category:Atonal_music)
+   * [New Complexity](http://en.wikipedia.org/wiki/New_Complexity)
+
+#### With 2 articles
+
+ * [Lakota goddesses](http://en.wikipedia.org/wiki/Category:Lakota_goddesses)
+   * [White Buffalo Calf Woman](http://en.wikipedia.org/wiki/White_Buffalo_Calf_Woman)
+   * [Wohpe](http://en.wikipedia.org/wiki/Wohpe)
+ * [EC 1.15.1](http://en.wikipedia.org/wiki/Category:EC_1.15.1)
+   * [Superoxide reductase](http://en.wikipedia.org/wiki/Superoxide_reductase)
+   * [Superoxide dismutase](http://en.wikipedia.org/wiki/Superoxide_dismutase)
+ * [Middle-earth rivers](http://en.wikipedia.org/wiki/Category:Middle-earth_rivers)
+   * [List of Middle-earth rivers](http://en.wikipedia.org/wiki/List_of_Middle-earth_rivers)
+   * [Anduin](http://en.wikipedia.org/wiki/Anduin)
+ * [Software Projects games](http://en.wikipedia.org/wiki/Category:Software_Projects_games)
+   * [Jet Set Willy II](http://en.wikipedia.org/wiki/Jet_Set_Willy_II)
+   * [Jet Set Willy](http://en.wikipedia.org/wiki/Jet_Set_Willy)
+ * [84](http://en.wikipedia.org/wiki/Category:84)
+   * [List of state leaders in 84](http://en.wikipedia.org/wiki/List_of_state_leaders_in_84)
+   * [84](http://en.wikipedia.org/wiki/84)
+
+### Histogram
+
+| children count | parent count |
+|---|---|
+| 0 | 125427 |
+| 1 | 92373 |
+| 2 | 60800 |
+| 3 | 45685 |
+| 4 | 35515 |
+| 5 | 28210 |
+| 6 | 22476 |
+| 7 | 18771 |
+| 8 | 15723 |
+| 9 | 13750 |
+| 10 | 11796 |
+| 11 | 10329 |
