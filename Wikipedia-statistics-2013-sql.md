@@ -463,7 +463,7 @@ end
 
 ### Histogram
 
-| children count | parent count |
+| articles count | categories count |
 |---|---|
 | 0 | 125427 |
 | 1 | 92373 |
