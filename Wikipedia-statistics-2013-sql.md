@@ -343,3 +343,78 @@ end
 | 20 | 1662 |
 | 21 | 1277 |
 | 22 | 1062 |
+
+## Number of parents
+
+### Mean 2.71
+
+### Median 0
+
+### Samples 
+
+#### With 0 parents
+
+ * [Forms of Vishnu](http://en.wikipedia.org/wiki/Category:Forms_of_Vishnu)
+ * [Television series by GRC Productions](http://en.wikipedia.org/wiki/Category:Television_series_by_GRC_Productions)
+ * [Amṣar](http://en.wikipedia.org/wiki/Category:Amṣar)
+ * [Characters created by Joe Quesada](http://en.wikipedia.org/wiki/Category:Characters_created_by_Joe_Quesada)
+ * [2013 African Youth Championship squad templates](http://en.wikipedia.org/wiki/Category:2013_African_Youth_Championship_squad_templates)
+
+#### With 1 parents
+
+ * [Kanto region](http://en.wikipedia.org/wiki/Category:Kanto_region)
+   * [Wikipedia soft redirected categories](http://en.wikipedia.org/wiki/Category:Wikipedia_soft_redirected_categories)
+ * [Southwest Asian countries](http://en.wikipedia.org/wiki/Category:Southwest_Asian_countries)
+   * [Wikipedia soft redirected categories](http://en.wikipedia.org/wiki/Category:Wikipedia_soft_redirected_categories)
+ * [Real analysis](http://en.wikipedia.org/wiki/Category:Real_analysis)
+   * [Mathematical analysis](http://en.wikipedia.org/wiki/Category:Mathematical_analysis)
+ * [Alphabetic writing systems](http://en.wikipedia.org/wiki/Category:Alphabetic_writing_systems)
+   * [Wikipedia soft redirected categories](http://en.wikipedia.org/wiki/Category:Wikipedia_soft_redirected_categories)
+ * [Nonfiction books](http://en.wikipedia.org/wiki/Category:Nonfiction_books)
+   * [Wikipedia soft redirected categories](http://en.wikipedia.org/wiki/Category:Wikipedia_soft_redirected_categories)
+
+#### With 2 parents
+
+ * [Star Control](http://en.wikipedia.org/wiki/Category:Star_Control)
+   * [Adventure games set in space](http://en.wikipedia.org/wiki/Category:Adventure_games_set_in_space)
+   * [Space opera video games](http://en.wikipedia.org/wiki/Category:Space_opera_video_games)
+ * [Soundgarden](http://en.wikipedia.org/wiki/Category:Soundgarden)
+   * [Commons category with local link same as on Wikidata](http://en.wikipedia.org/wiki/Category:Commons_category_with_local_link_same_as_on_Wikidata)
+   * [Wikipedia categories named after musical groups](http://en.wikipedia.org/wiki/Category:Wikipedia_categories_named_after_musical_groups)
+ * [Thrash metal albums](http://en.wikipedia.org/wiki/Category:Thrash_metal_albums)
+   * [Heavy metal albums by genre](http://en.wikipedia.org/wiki/Category:Heavy_metal_albums_by_genre)
+   * [Thrash metal](http://en.wikipedia.org/wiki/Category:Thrash_metal)
+ * [Organic chemistry](http://en.wikipedia.org/wiki/Category:Organic_chemistry)
+   * [Chemistry](http://en.wikipedia.org/wiki/Category:Chemistry)
+   * [Commons category with local link same as on Wikidata](http://en.wikipedia.org/wiki/Category:Commons_category_with_local_link_same_as_on_Wikidata)
+ * [Fawcett Comics characters](http://en.wikipedia.org/wiki/Category:Fawcett_Comics_characters)
+   * [Comics characters by company](http://en.wikipedia.org/wiki/Category:Comics_characters_by_company)
+   * [Fawcett Comics](http://en.wikipedia.org/wiki/Category:Fawcett_Comics)
+
+### Histogram
+
+| parents count | category count |
+|---|---|
+| 0 | 617136 |
+| 1 | 159052 |
+| 2 | 84861 |
+| 3 | 46869 |
+| 4 | 29764 |
+| 5 | 21089 |
+| 6 | 17510 |
+| 7 | 11576 |
+| 8 | 9212 |
+| 10 | 8167 |
+| 9 | 7572 |
+| 11 | 5885 |
+| 12 | 4626 |
+| 13 | 3715 |
+| 14 | 3149 |
+| 15 | 2673 |
+| 16 | 2347 |
+| 17 | 2281 |
+| 18 | 1895 |
+| 19 | 1777 |
+| 20 | 1662 |
+| 21 | 1277 |
+| 22 | 1062 |
