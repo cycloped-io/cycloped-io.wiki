@@ -1,0 +1,45 @@
+### Parents of categories with 0 articles and 0 children
+
+| Category | Number of categories with 0 articles and 0 children |
+|----|----|
+|[Wikipedia soft redirected categories(http://en.wikiepdia.org/wiki/Category:Wikipedia soft redirected categories) | 21293 |
+|[Wikipedia template categories(http://en.wikiepdia.org/wiki/Category:Wikipedia template categories) | 18042 |
+|[Noindexed pages(http://en.wikiepdia.org/wiki/Category:Noindexed pages) | 10760 |
+|[Suspected Wikipedia sockpuppets(http://en.wikiepdia.org/wiki/Category:Suspected Wikipedia sockpuppets) | 5999 |
+|[Wikipedia sockpuppets(http://en.wikiepdia.org/wiki/Category:Wikipedia sockpuppets) | 3663 |
+|[Hidden categories(http://en.wikiepdia.org/wiki/Category:Hidden categories) | 2289 |
+|[Unassessed-Class articles(http://en.wikiepdia.org/wiki/Category:Unassessed-Class articles) | 1840 |
+|[GA-Class articles(http://en.wikiepdia.org/wiki/Category:GA-Class articles) | 1813 |
+|[B-Class articles(http://en.wikiepdia.org/wiki/Category:B-Class articles) | 1808 |
+|[FA-Class articles(http://en.wikiepdia.org/wiki/Category:FA-Class articles) | 1805 |
+|[C-Class articles(http://en.wikiepdia.org/wiki/Category:C-Class articles) | 1804 |
+|[Start-Class articles(http://en.wikiepdia.org/wiki/Category:Start-Class articles) | 1803 |
+|[Stub-Class articles(http://en.wikiepdia.org/wiki/Category:Stub-Class articles) | 1781 |
+|[A-Class articles(http://en.wikiepdia.org/wiki/Category:A-Class articles) | 1778 |
+|[NA-Class articles(http://en.wikiepdia.org/wiki/Category:NA-Class articles) | 1772 |
+|[FL-Class articles(http://en.wikiepdia.org/wiki/Category:FL-Class articles) | 1771 |
+|[List-Class articles(http://en.wikiepdia.org/wiki/Category:List-Class articles) | 1763 |
+|[High-importance articles(http://en.wikiepdia.org/wiki/Category:High-importance articles) | 1624 |
+|[NA-importance articles(http://en.wikiepdia.org/wiki/Category:NA-importance articles) | 1620 |
+|[Mid-importance articles(http://en.wikiepdia.org/wiki/Category:Mid-importance articles) | 1615 |
+|[Low-importance articles(http://en.wikiepdia.org/wiki/Category:Low-importance articles) | 1606 |
+|[Top-importance articles(http://en.wikiepdia.org/wiki/Category:Top-importance articles) | 1598 |
+|[Unknown-importance articles(http://en.wikiepdia.org/wiki/Category:Unknown-importance articles) | 1574 |
+|[Template-Class articles(http://en.wikiepdia.org/wiki/Category:Template-Class articles) | 1437 |
+|[Category-Class articles(http://en.wikiepdia.org/wiki/Category:Category-Class articles) | 1435 |
+|[Commons category with local link same as on Wikidata(http://en.wikiepdia.org/wiki/Category:Commons category with local link same as on Wikidata) | 1360 |
+|[Wikipedians by WikiProject(http://en.wikiepdia.org/wiki/Category:Wikipedians by WikiProject) | 1308 |
+|[Disambig-Class articles(http://en.wikiepdia.org/wiki/Category:Disambig-Class articles) | 1294 |
+|[File-Class articles(http://en.wikiepdia.org/wiki/Category:File-Class articles) | 1289 |
+|[Project-Class articles(http://en.wikiepdia.org/wiki/Category:Project-Class articles) | 1248 |
+|[Portal-Class articles(http://en.wikiepdia.org/wiki/Category:Portal-Class articles) | 1172 |
+|[Disambiguation categories(http://en.wikiepdia.org/wiki/Category:Disambiguation categories) | 972 |
+|[Redirect-Class articles(http://en.wikiepdia.org/wiki/Category:Redirect-Class articles) | 829 |
+|[Book-Class articles(http://en.wikiepdia.org/wiki/Category:Book-Class articles) | 702 |
+|[Wikipedia 1.0 assessments(http://en.wikiepdia.org/wiki/Category:Wikipedia 1.0 assessments) | 647 |
+|[Commons category without a link on Wikidata(http://en.wikiepdia.org/wiki/Category:Commons category without a link on Wikidata) | 539 |
+|[WikiProject templates(http://en.wikiepdia.org/wiki/Category:WikiProject templates) | 500 |
+|[Monthly clean up category counter(http://en.wikiepdia.org/wiki/Category:Monthly clean up category counter) | 467 |
+|[User templates by location(http://en.wikiepdia.org/wiki/Category:User templates by location) | 401 |
+|[Album covers by recording artist(http://en.wikiepdia.org/wiki/Category:Album covers by recording artist) | 355 |
+|[Comics images by artist(http://en.wikiepdia.org/wiki/Category:Comics images by artist) | 351 |
