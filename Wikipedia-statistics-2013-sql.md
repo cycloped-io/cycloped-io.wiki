@@ -103,8 +103,9 @@ end
   but also the assignment could
   have been provided after the dump was processed. Since the number of articles with 0 categories is
   very small (480), we won't bother with that issue so far
-* There are some differences in the number of categories (e.g. Antiparticle), where the SQL based 
-  assignments have more categories. This is due to the fact, that some categories are hidden in Wikipedia.
+* There are some differences in the number of categories (e.g. Armed Forces of Bosnia and Herzegovina),
+  where the SQL based assignments have more categories. This is due to the fact, that some 
+  categories are hidden in Wikipedia.
 
 ### Histogram
 
@@ -180,60 +181,62 @@ histogram = Category.inject(Hash.new(0)){|h,c| h[c.concepts.count] += 1; h }
 
 ### Mean = 26.3
 
-### Median = 3
+### Median = 2
 
 ### Samples
 
 ```ruby
-Category.inject([]){|s,c| break s if s.size == 5; s + (c.concepts.count == 2 && rand < 0.1 ? [c] : []) }.
-  each do |cat| 
+3.times do |index|
+  Category.inject([]) do |selected,category| 
+    break selected if selected.size == 5
+    selected + (category.concepts.count == index && rand < 0.1 ? [category] : [])
+  end.each do |cat| 
     puts " * [#{cat.name}](http://en.wikipedia.org/wiki/Category:#{cat.name.gsub(" ","_")})"
     cat.concepts.each do |concept|
       puts "   * [#{concept.name}](http://en.wikipedia.org/wiki/#{concept.name.gsub(" ","_")})"
     end
   end
+end
 ```
 
 #### With 0 articles
 
- * [Smashing Pumpkins albums](http://en.wikipedia.org/wiki/Category:Smashing_Pumpkins_albums)
- * [Post-colonial theory](http://en.wikipedia.org/wiki/Category:Post-colonial_theory)
- * [Student societies](http://en.wikipedia.org/wiki/Category:Student_societies)
- * [Musicians by nationality](http://en.wikipedia.org/wiki/Category:Musicians_by_nationality)
+ * [Tohoku region](http://en.wikipedia.org/wiki/Category:Tohoku_region)
+ * [Chugoku region](http://en.wikipedia.org/wiki/Category:Chugoku_region)
+ * [Computability](http://en.wikipedia.org/wiki/Category:Computability)
+ * [Lithuanian society](http://en.wikipedia.org/wiki/Category:Lithuanian_society)
  * [Ice hockey teams](http://en.wikipedia.org/wiki/Category:Ice_hockey_teams)
 
-#### With 1 articles
+#### With 1 article
 
- * [Latvian society](http://en.wikipedia.org/wiki/Category:Latvian_society)
-   * [Culture of Lithuania](http://en.wikipedia.org/wiki/Culture_of_Lithuania)
- * [Islands](http://en.wikipedia.org/wiki/Category:Islands)
-   * [Stockholm](http://en.wikipedia.org/wiki/Stockholm)
- * [Electronic documents](http://en.wikipedia.org/wiki/Category:Electronic_documents)
-   * [Mos Teutonicus](http://en.wikipedia.org/wiki/Mos_Teutonicus)
- * [Chickasaw tribe](http://en.wikipedia.org/wiki/Category:Chickasaw_tribe)
-   * [List of Canadian musicians](http://en.wikipedia.org/wiki/List_of_Canadian_musicians)
- * [Honduran politicians](http://en.wikipedia.org/wiki/Category:Honduran_politicians)
-   * [List of sects in the Latter Day Saint movement](http://en.wikipedia.org/wiki/List_of_sects_in_the_Latter_Day_Saint_movement)
- 
+ * [Ancient philosophers](http://en.wikipedia.org/wiki/Category:Ancient_philosophers)
+   * [Androcydes (Pythagorean)](http://en.wikipedia.org/wiki/Androcydes_(Pythagorean))
+ * [New York City](http://en.wikipedia.org/wiki/Category:New_York_City)
+   * [New York City](http://en.wikipedia.org/wiki/New_York_City)
+ * [Directors](http://en.wikipedia.org/wiki/Category:Directors)
+   * [Mazhar Kamran](http://en.wikipedia.org/wiki/Mazhar_Kamran)
+ * [Northwest Territories](http://en.wikipedia.org/wiki/Category:Northwest_Territories)
+   * [Northwest Territories](http://en.wikipedia.org/wiki/Northwest_Territories)
+ * [Nunavut](http://en.wikipedia.org/wiki/Category:Nunavut)
+   * [Nunavut](http://en.wikipedia.org/wiki/Nunavut)
 
 #### With 2 articles
 
- * [Canada](http://en.wikipedia.org/wiki/Category:Canada)
-   * [Outline of Venezuela](http://en.wikipedia.org/wiki/Outline_of_Venezuela)
-   * [Venezuela](http://en.wikipedia.org/wiki/Venezuela)
- * [Antigua and Barbuda](http://en.wikipedia.org/wiki/Category:Antigua_and_Barbuda)
-   * [Outline of Cuba](http://en.wikipedia.org/wiki/Outline_of_Cuba)
-   * [Cuba](http://en.wikipedia.org/wiki/Cuba)
- * [Saint Vincent and the Grenadines](http://en.wikipedia.org/wiki/Category:Saint_Vincent_and_the_Grenadines)
-   * [Outline of Saint Lucia](http://en.wikipedia.org/wiki/Outline_of_Saint_Lucia)
-   * [Saint Lucia](http://en.wikipedia.org/wiki/Saint_Lucia)
- * [World War I guns](http://en.wikipedia.org/wiki/Category:World_War_I_guns)
-   * [Outline of Estonia](http://en.wikipedia.org/wiki/Outline_of_Estonia)
-   * [Estonia](http://en.wikipedia.org/wiki/Estonia)
- * [Jazz composers](http://en.wikipedia.org/wiki/Category:Jazz_composers)
-   * [Jazz](http://en.wikipedia.org/wiki/Jazz)
-   * [Outline of jazz](http://en.wikipedia.org/wiki/Outline_of_jazz)
- 
+ * [Mathematics](http://en.wikipedia.org/wiki/Category:Mathematics)
+   * [Mathematics](http://en.wikipedia.org/wiki/Mathematics)
+   * [Institute of Mathematical Sciences (Spain)](http://en.wikipedia.org/wiki/Institute_of_Mathematical_Sciences_(Spain))
+ * [Guyana](http://en.wikipedia.org/wiki/Category:Guyana)
+   * [Outline of Guyana](http://en.wikipedia.org/wiki/Outline_of_Guyana)
+   * [Guyana](http://en.wikipedia.org/wiki/Guyana)
+ * [Nauru](http://en.wikipedia.org/wiki/Category:Nauru)
+   * [Outline of Nauru](http://en.wikipedia.org/wiki/Outline_of_Nauru)
+   * [Nauru](http://en.wikipedia.org/wiki/Nauru)
+ * [Djibouti](http://en.wikipedia.org/wiki/Category:Djibouti)
+   * [Outline of Djibouti](http://en.wikipedia.org/wiki/Outline_of_Djibouti)
+   * [Djibouti](http://en.wikipedia.org/wiki/Djibouti)
+ * [Chad](http://en.wikipedia.org/wiki/Category:Chad)
+   * [Outline of Chad](http://en.wikipedia.org/wiki/Outline_of_Chad)
+   * [Chad](http://en.wikipedia.org/wiki/Chad)
 
 **Remarks:** 
 
