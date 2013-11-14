@@ -39,54 +39,58 @@ histogram.sort_by{|k,v| k }.inject(0){|s,(k,v)| break k if(s + v > Concept.count
 ### Samples
 
 ```ruby
-Concept.inject([]){|s,c| break s if s.size == 5; s + (c.categories.count == 0 && rand < 0.1 ? [c] : []) }.
-  each do |concept| 
+3.times do |index|
+  Concept.inject([]) do |selected,concept| 
+    break selected if selected.size == 5
+    selected + (concept.categories.count == index && rand < 0.1 ? [concept] : [])
+  end.each do |concept| 
     puts " * [#{concept.name}](http://en.wikipedia.org/wiki/#{concept.name.gsub(" ","_")})"
     concept.categories.each do |cat|
       puts "   * [#{cat.name}](http://en.wikipedia.org/wiki/Category:#{cat.name.gsub(" ","_")})"
     end
   end
+end
 ```
 
 #### With 0 categories
 
- * [Government of Ghana](http://en.wikipedia.org/wiki/Government_of Ghana)
- * [Pyrenoid](http://en.wikipedia.org/wiki/Pyrenoid)
- * [Ileia](http://en.wikipedia.org/wiki/Ileia)
- * [Lakhnauti](http://en.wikipedia.org/wiki/Lakhnauti)
- * [Current United States Congress](http://en.wikipedia.org/wiki/Current_United States Congress)
+ * [Four Cardinal Principles](http://en.wikipedia.org/wiki/Four_Cardinal_Principles)
+ * [Biathlon at the 1960 Winter Olympics](http://en.wikipedia.org/wiki/Biathlon_at_the_1960_Winter_Olympics)
+ * [The Casinos](http://en.wikipedia.org/wiki/The_Casinos)
+ * [Mary Alexander](http://en.wikipedia.org/wiki/Mary_Alexander)
+ * [Good Time Boys](http://en.wikipedia.org/wiki/Good_Time_Boys)
 
-#### With 1 categories
+#### With 1 category
 
- * [Demographics of the Cayman Islands](http://en.wikipedia.org/wiki/Demographics_of the Cayman Islands)
-   * [Caymanian society](http://en.wikipedia.org/wiki/Category:Caymanian_society)
+ * [Antianginal](http://en.wikipedia.org/wiki/Antianginal)
+   * [Antianginals](http://en.wikipedia.org/wiki/Category:Antianginals)
+ * [Book of Haggai](http://en.wikipedia.org/wiki/Book_of_Haggai)
+   * [Minor Prophets](http://en.wikipedia.org/wiki/Category:Minor_Prophets)
  * [Continuum mechanics](http://en.wikipedia.org/wiki/Continuum_mechanics)
    * [Continuum mechanics](http://en.wikipedia.org/wiki/Category:Continuum_mechanics)
- * [Politics of the Comoros](http://en.wikipedia.org/wiki/Politics_of the Comoros)
+ * [Politics of the Comoros](http://en.wikipedia.org/wiki/Politics_of_the_Comoros)
    * [Politics of Comoros](http://en.wikipedia.org/wiki/Category:Politics_of_Comoros)
- * [Creaky voice](http://en.wikipedia.org/wiki/Creaky_voice)
-   * [Phonation](http://en.wikipedia.org/wiki/Category:Phonation)
- * [Crystallographic defect](http://en.wikipedia.org/wiki/Crystallographic_defect)
-   * [Crystallographic defects](http://en.wikipedia.org/wiki/Category:Crystallographic_defects)
+ * [Compactron](http://en.wikipedia.org/wiki/Compactron)
+   * [Vacuum tubes](http://en.wikipedia.org/wiki/Category:Vacuum_tubes)
 
 #### With 2 categories
 
- * [Antiparticle](http://en.wikipedia.org/wiki/Antiparticle)
-   * [Antimatter](http://en.wikipedia.org/wiki/Category:Antimatter)
-   * [Commons category with local link same as on Wikidata](http://en.wikipedia.org/wiki/Category:Commons_category_with_local_link_same_as_on_Wikidata)
- * [Anthophyta](http://en.wikipedia.org/wiki/Anthophyta)
-   * [Plants](http://en.wikipedia.org/wiki/Category:Plants)
-   * [Use dmy dates from June 2013](http://en.wikipedia.org/wiki/Category:Use_dmy_dates_from_June_2013)
- * [Earned run](http://en.wikipedia.org/wiki/Earned_run)
-   * [Baseball terminology](http://en.wikipedia.org/wiki/Category:Baseball_terminology)
-   * [Pitching statistics](http://en.wikipedia.org/wiki/Category:Pitching_statistics)
- * [BQP](http://en.wikipedia.org/wiki/BQP)
-   * [Probabilistic complexity classes](http://en.wikipedia.org/wiki/Category:Probabilistic_complexity_classes)
-   * [Quantum complexity theory](http://en.wikipedia.org/wiki/Category:Quantum_complexity_theory)
- * [Book of Micah](http://en.wikipedia.org/wiki/Book_of_Micah)
-   * [Commons category with local link same as on Wikidata](http://en.wikipedia.org/wiki/Category:Commons_category_with_local_link_same_as_on_Wikidata)
+ * [Abzyme](http://en.wikipedia.org/wiki/Abzyme)
+   * [Enzyme stubs](http://en.wikipedia.org/wiki/Category:Enzyme_stubs)
+   * [Monoclonal antibodies](http://en.wikipedia.org/wiki/Category:Monoclonal_antibodies)
+ * [Antiderivative](http://en.wikipedia.org/wiki/Antiderivative)
+   * [Integral calculus](http://en.wikipedia.org/wiki/Category:Integral_calculus)
+   * [Linear operators in calculus](http://en.wikipedia.org/wiki/Category:Linear_operators_in_calculus)
+ * [Armed Forces of Bosnia and Herzegovina](http://en.wikipedia.org/wiki/Armed_Forces_of_Bosnia_and_Herzegovina)
+   * [Articles with missing files](http://en.wikipedia.org/wiki/Category:Articles_with_missing_files)
+   * [Military of Bosnia and Herzegovina](http://en.wikipedia.org/wiki/Category:Military_of_Bosnia_and_Herzegovina)
+ * [Transport in Botswana](http://en.wikipedia.org/wiki/Transport_in_Botswana)
+   * [CIA World Factbook cleanup](http://en.wikipedia.org/wiki/Category:CIA_World_Factbook_cleanup)
+   * [Transport in Botswana](http://en.wikipedia.org/wiki/Category:Transport_in_Botswana)
+ * [Book of Joel](http://en.wikipedia.org/wiki/Book_of_Joel)
+   * [1st-millennium BC books](http://en.wikipedia.org/wiki/Category:1st-millennium_BC_books)
    * [Minor Prophets](http://en.wikipedia.org/wiki/Category:Minor_Prophets)
-
+ 
 
 **Remarks:** 
 * There are articles without categories both in extraction results and Wikipedia  (e.g. Ileia) 
