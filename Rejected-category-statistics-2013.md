@@ -2,7 +2,7 @@
 
 | Category | Number of categories with 0 articles and 0 children |
 |----|----|
-|[Wikipedia soft redirected categories(http://en.wikiepdia.org/wiki/Category:Wikipedia soft redirected categories) | 21293 |
+| [Wikipedia soft redirected categories(http://en.wikiepdia.org/wiki/Category:Wikipedia soft redirected categories) | 21293 |
 |[Wikipedia template categories(http://en.wikiepdia.org/wiki/Category:Wikipedia template categories) | 18042 |
 |[Noindexed pages(http://en.wikiepdia.org/wiki/Category:Noindexed pages) | 10760 |
 |[Suspected Wikipedia sockpuppets(http://en.wikiepdia.org/wiki/Category:Suspected Wikipedia sockpuppets) | 5999 |
