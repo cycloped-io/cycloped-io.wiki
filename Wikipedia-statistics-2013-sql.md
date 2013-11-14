@@ -240,6 +240,9 @@ end
 
 **Remarks:** 
 
+* there are differences in popular categories (e.g. Mathematics), but they are due to recent changes
+  in Wikipedia (new articles have updates from October and November - most probably category assignments)
+
 ### Histogram
 
 (limited to number of categories > 10000)
