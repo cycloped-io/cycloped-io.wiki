@@ -279,46 +279,46 @@ end
 
 #### With 0 child/children
 
- * [Middle-earth places](http://en.wikipedia.org/wiki/Category:Middle-earth_places)
- * [Albums by genre](http://en.wikipedia.org/wiki/Category:Albums_by_genre)
- * [Novelists](http://en.wikipedia.org/wiki/Category:Novelists)
- * [Bassists](http://en.wikipedia.org/wiki/Category:Bassists)
- * [Student societies](http://en.wikipedia.org/wiki/Category:Student_societies)
+ * [The Afghan Whigs albums](http://en.wikipedia.org/wiki/Category:The_Afghan_Whigs_albums)
+ * [Chubu region](http://en.wikipedia.org/wiki/Category:Chubu_region)
+ * [ABBA members](http://en.wikipedia.org/wiki/Category:ABBA_members)
+ * [Aminoglycoside antibiotics](http://en.wikipedia.org/wiki/Category:Aminoglycoside_antibiotics)
+ * [FFT algorithms](http://en.wikipedia.org/wiki/Category:FFT_algorithms)
 
 #### With 1 child/children
 
- * [Sociology](http://en.wikipedia.org/wiki/Category:Sociology)
-   * [Sociology](http://en.wikipedia.org/wiki/Sociology)
- * [Social conventions](http://en.wikipedia.org/wiki/Category:Social_conventions)
-   * [Mos Teutonicus](http://en.wikipedia.org/wiki/Mos_Teutonicus)
- * [New York City](http://en.wikipedia.org/wiki/Category:New_York_City)
-   * [New York City](http://en.wikipedia.org/wiki/New_York_City)
- * [Museums in Minnesota](http://en.wikipedia.org/wiki/Category:Museums_in_Minnesota)
-   * [List of museums in Minnesota](http://en.wikipedia.org/wiki/List_of_museums_in_Minnesota)
- * [Justice deities](http://en.wikipedia.org/wiki/Category:Justice_deities)
-   * [Datin](http://en.wikipedia.org/wiki/Datin)
+ * [Differential operators](http://en.wikipedia.org/wiki/Category:Differential_operators)
+   * [Connection (mathematics)](http://en.wikipedia.org/wiki/Category:Connection_(mathematics))
+ * [Orchestral percussion](http://en.wikipedia.org/wiki/Category:Orchestral_percussion)
+   * [Cymbals](http://en.wikipedia.org/wiki/Category:Cymbals)
+ * [Australian Labor Party politicians](http://en.wikipedia.org/wiki/Category:Australian_Labor_Party_politicians)
+   * [Australian Labor Party politician stubs](http://en.wikipedia.org/wiki/Category:Australian_Labor_Party_politician_stubs)
+ * [Chicago Blackhawks players](http://en.wikipedia.org/wiki/Category:Chicago_Blackhawks_players)
+   * [Chicago Blackhawks captains](http://en.wikipedia.org/wiki/Category:Chicago_Blackhawks_captains)
+ * [Irish philosophers](http://en.wikipedia.org/wiki/Category:Irish_philosophers)
+   * [Irish logicians](http://en.wikipedia.org/wiki/Category:Irish_logicians)
 
 #### With 2 child/children
 
- * [Argentina](http://en.wikipedia.org/wiki/Category:Argentina)
-   * [Outline of Argentina](http://en.wikipedia.org/wiki/Outline_of_Argentina)
-   * [Argentina](http://en.wikipedia.org/wiki/Argentina)
- * [Newfoundland and Labrador](http://en.wikipedia.org/wiki/Category:Newfoundland_and_Labrador)
-   * [Newfoundland Standard Time Zone](http://en.wikipedia.org/wiki/Newfoundland_Standard_Time_Zone)
-   * [Newfoundland and Labrador](http://en.wikipedia.org/wiki/Newfoundland_and_Labrador)
- * [Belizean politicians](http://en.wikipedia.org/wiki/Category:Belizean_politicians)
-   * [Leigh Richardson](http://en.wikipedia.org/wiki/Leigh_Richardson)
-   * [Dan Silva](http://en.wikipedia.org/wiki/Dan_Silva)
- * [Tagalog mythology](http://en.wikipedia.org/wiki/Category:Tagalog_mythology)
-   * [Ama-ron](http://en.wikipedia.org/wiki/Ama-ron)
-   * [Diwata](http://en.wikipedia.org/wiki/Diwata)
- * [Guatemala](http://en.wikipedia.org/wiki/Category:Guatemala)
-   * [Outline of Guatemala](http://en.wikipedia.org/wiki/Outline_of_Guatemala)
-   * [Guatemala](http://en.wikipedia.org/wiki/Guatemala)
+ * [Multi-dimensional geometry](http://en.wikipedia.org/wiki/Category:Multi-dimensional_geometry)
+   * [Polytopes](http://en.wikipedia.org/wiki/Category:Polytopes)
+   * [Four-dimensional geometry](http://en.wikipedia.org/wiki/Category:Four-dimensional_geometry)
+ * [Lexx](http://en.wikipedia.org/wiki/Category:Lexx)
+   * [Lexx planets](http://en.wikipedia.org/wiki/Category:Lexx_planets)
+   * [Lexx characters](http://en.wikipedia.org/wiki/Category:Lexx_characters)
+ * [Star Trek fandom](http://en.wikipedia.org/wiki/Category:Star_Trek_fandom)
+   * [Fan films based on Star Trek](http://en.wikipedia.org/wiki/Category:Fan_films_based_on_Star_Trek)
+   * [Star Trek fan fiction](http://en.wikipedia.org/wiki/Category:Star_Trek_fan_fiction)
+ * [Analytic philosophers](http://en.wikipedia.org/wiki/Category:Analytic_philosophers)
+   * [Wittgensteinian philosophers](http://en.wikipedia.org/wiki/Category:Wittgensteinian_philosophers)
+   * [Vienna Circle](http://en.wikipedia.org/wiki/Category:Vienna_Circle)
+ * [Debating societies](http://en.wikipedia.org/wiki/Category:Debating_societies)
+   * [Student debating societies in Ireland](http://en.wikipedia.org/wiki/Category:Student_debating_societies_in_Ireland)
+   * [Student debating societies](http://en.wikipedia.org/wiki/Category:Student_debating_societies)
 
 ### Histogram
 
-| a | b |
+| Children number | Category number |
 |---|---|
 | 0 | 617136 |
 | 1 | 159052 |
