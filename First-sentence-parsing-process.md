@@ -13,3 +13,7 @@
 # Filter
 
 1. Find entries with defined words in first sentences: `ruby filter1.rb`
+  * `ok1.csv` - (3,742,515)
+  * `next1.csv` - abstracts needed further analysis (261,963)
+
+2. 
