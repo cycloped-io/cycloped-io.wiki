@@ -23,3 +23,8 @@
   * `next2.csv` - (227,071)
 
 # `gem install stanford-core-nlp`
+
+
+# DBpedia parsing errors
+
+* http://en.wikipedia.org/wiki/Touch_typing
