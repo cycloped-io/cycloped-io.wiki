@@ -21,9 +21,28 @@
 2. Remove brackets:
   * `ok2.csv` - (14,941)
   * `next2.csv` - (227,071)
+    * 18514 "List"
+    * 8511 "season"
+    * 8136 "team"
+    * 5495 "Olympics"
+    * 4196 "Championship"
+    * 1988 "discography"
+    * 1894 "railway station"
+
+> Despite of category names parsing we should also find heads in all article titles.
 
 # `gem install stanford-core-nlp`
 
+3. Fixing sentence segmentation
+
+There is about 7000 sentences with only one word.
+Minimal number of words in sentence is 2 (without counting words in name of entitle).
+
+There was an idea: join sentences until you have some verb. However Stanford POS tagger makes a lot of errors. Maybe using list of all verbs will be better.
+
+  * `ok3.csv` - ()
+  * `next3.csv` - ()
+  * `bad3.csv` - abstracts shorter than 2 words ()
 
 # DBpedia parsing errors
 
