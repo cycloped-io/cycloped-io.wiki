@@ -18,6 +18,8 @@
   * `ok1.csv` - (3,742,515)
   * `next1.csv` - abstracts needed further analysis (261,963)
 
+> TODO articles without abstracts get lost
+
 2. Remove brackets:
   * `ok2.csv` - (14,941)
   * `next2.csv` - (227,071)
@@ -40,9 +42,11 @@ Minimal number of words in sentence is 2 (without counting words in name of enti
 
 There was an idea: join sentences until you have some verb. However Stanford POS tagger makes a lot of errors. Maybe using list of all verbs will be better.
 
-  * `ok3.csv` - ()
-  * `next3.csv` - ()
-  * `bad3.csv` - abstracts shorter than 2 words ()
+  * `ok3.csv` - (11,440)
+  * `next3.csv` - (214,152)
+  * `bad3.csv` - abstracts shorter than 2 words (1,518)
+
+> memory leak?
 
 # DBpedia parsing errors
 
