@@ -40,9 +40,9 @@ Minimal number of words in sentence is 2 (without counting words in name of enti
 
 There was an idea: join sentences until you have some verb. However Stanford POS tagger makes a lot of errors. Maybe using list of all verbs will be better.
 
-  * `ok3.csv` - (11,440)
-  * `next3.csv` - (214,152)
-  * `bad3.csv` - abstracts shorter than 2 words (21,430)
+  * `ok3.csv` - (12,201)
+  * `next3.csv` - (213,339)
+  * `bad3.csv` - abstracts shorter than 2 words (21482)
 
 > memory leak?
 > 9k times title is in further sentence 
