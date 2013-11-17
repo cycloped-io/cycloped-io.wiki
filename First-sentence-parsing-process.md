@@ -18,11 +18,9 @@
   * `ok1.csv` - (3,742,515)
   * `next1.csv` - abstracts needed further analysis (261,963)
 
-> TODO articles without abstracts get lost
-
 2. Remove brackets:
   * `ok2.csv` - (14,941)
-  * `next2.csv` - (227,071)
+  * `next2.csv` - (247,022)
     * 18514 "List"
     * 8511 "season"
     * 8136 "team"
@@ -35,7 +33,7 @@
 
 # `gem install stanford-core-nlp`
 
-3. Fixing sentence segmentation
+3. Fixing sentence segmentation by joining short sentences.
 
 There is about 7000 sentences with only one word.
 Minimal number of words in sentence is 2 (without counting words in name of entitle).
