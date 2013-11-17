@@ -45,6 +45,7 @@ There was an idea: join sentences until you have some verb. However Stanford POS
   * `bad3.csv` - abstracts shorter than 2 words (21,430)
 
 > memory leak?
+> 9k times title is in further sentence 
 
 # DBpedia parsing errors
 
