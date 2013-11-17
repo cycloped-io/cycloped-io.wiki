@@ -42,7 +42,7 @@ There was an idea: join sentences until you have some verb. However Stanford POS
 
   * `ok3.csv` - (11,440)
   * `next3.csv` - (214,152)
-  * `bad3.csv` - abstracts shorter than 2 words (1,518)
+  * `bad3.csv` - abstracts shorter than 2 words (21,430)
 
 > memory leak?
 
