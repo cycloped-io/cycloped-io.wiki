@@ -6,6 +6,9 @@ Important SQL files:
 
 * abstract.xml - article abstracts
 * langlinks.sql.gz - interlingual links
+  * `ll_from` - the id of the linking page (source) `int`
+  * `ll_lang` - the name of the  linked language `string`
+  * `ll_title` - the name of the linked page `string`
 * redirect.sql.gz - redirect targets
 * page.sql.gz - articles
   * `page_id` - the id of the page `int`
