@@ -31,7 +31,7 @@
 
 > Despite of category names parsing we should also find heads in all article titles.
 
-# `gem install stanford-core-nlp`
+> `gem install stanford-core-nlp`
 
 3. Fixing sentence segmentation by joining short sentences.
 
@@ -42,10 +42,12 @@ There was an idea: join sentences until you have some verb. However Stanford POS
 
   * `ok3.csv` - (12,201)
   * `next3.csv` - (213,339)
+    * 9,454 - `TITLE+' (is|are|was|were|refer|refers|describe|describes)`
+    * 16,614 - `TITLE+' ?,`
+    * 74,285 - `(is|are|was|were|refer|refers|describe|describes)` in second sentence
   * `bad3.csv` - abstracts shorter than 2 words (21482)
 
 > memory leak?
-> 9k times title is in further sentence 
 
 # DBpedia parsing errors
 
