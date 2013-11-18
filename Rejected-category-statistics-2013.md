@@ -54,7 +54,7 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 
 | Name fragment | Count | Orphaned articles| Remarks |
 |---------------|------:|-----------------:|---------|
-| *wiki*        | 34093 | 57 | |
+| wiki          | 34093 | 57 | Universal match |
 | lists         | 8662  | 7315 | Probably list pages |
 | template      | 13612 | 2 | |
 | user          | 4308  | 31 | |
