@@ -62,3 +62,4 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 | categories    | 1125  | 22 | |
 | articles      | 65583 | 169 | |
 | pages         | 853 | 144 | |
+| sockpuppets   | 13262 |  0 | |
