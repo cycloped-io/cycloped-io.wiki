@@ -48,16 +48,14 @@
 ### Blacklisted names
 
 ```ruby
-categories = Category.select{|c| c.name =~ /\bwikipedia/i }
+categories = Category.select{|c| c.name =~ /wiki/i }
 categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.count == 1 ? 1 : 0 ) } }
 ```
 
 | Name fragment | Count | Orphaned articles| Remarks |
 |---------------|------:|-----------------:|---------|
-| wikipedia     | 27781 | 51 | |
-| wikiproject   | 6113  | 0  | |
+| *wiki*        | 34093 | 57 | |
 | lists         | 8662  | 7315 | Probably list pages |
-| mediawiki     | 12    | 1 | |
 | template      | 13612 | 2 | |
 | user          | 4308  | 31 | |
 | portal        | 2041  | 10 | |
