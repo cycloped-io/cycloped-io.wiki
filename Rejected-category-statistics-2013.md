@@ -43,3 +43,24 @@
 | [User templates by location](http://en.wikiepdia.org/wiki/Category:User templates by location) | 401 |
 | [Album covers by recording artist](http://en.wikiepdia.org/wiki/Category:Album covers by recording artist) | 355 |
 | [Comics images by artist](http://en.wikiepdia.org/wiki/Category:Comics images by artist) | 351 |
+
+
+### Blacklisted names
+
+```ruby
+categories = Category.select{|c| c.name =~ /\bwikipedia/i }
+categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.count == 1 ? 1 : 0 ) } }
+```
+
+| Name fragment | Count | Orphaned articles| Remarks |
+|---------------|------:|-----------------:|---------|
+| wikipedia     | 27781 | 51 | |
+| wikiproject   | 6113  | 0  | |
+| lists         | 8662  | 7315 | Probably list pages |
+| mediawiki     | 12    | 1 | |
+| template      | 13612 | 2 | |
+| user          | 4308  | 31 | |
+| portal        | 2041  | 10 | |
+| categories    | 1125  | 22 | |
+| articles      | 65583 | 169 | |
+| pages         | 853 | 144 | |
