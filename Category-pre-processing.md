@@ -21,7 +21,7 @@ Administratice categories:
 
 * see [description](http://en.wikipedia.org/wiki/Wikipedia:PROJCATS#Non-article_and_maintenance_categories) on Wikipedia
 
-[results](rejected-categories-statistics-2013)
+[results](rejected-category-statistics-2013)
 
 ## Name transformation
 
