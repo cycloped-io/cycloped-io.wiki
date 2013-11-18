@@ -13,6 +13,11 @@ From Ponzetto & Strube:
 * articles
 * pages
 
+plus:
+
+* sockpuppets
+* wiki - universal match
+
 From SD work:
 
 * see [admin.csv file](structureddynamics/wikipedia-umbel/blob/master/SD-UMBEL-Wikipedia-Mappings/2-Clean/Files/admin.txt) - manually produced file, not up-to-date
