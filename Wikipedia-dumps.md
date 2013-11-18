@@ -24,6 +24,9 @@ Important SQL files:
   * `page_len` - the length of the page `int`
 * category.sql.gz - categories
 * templatelinks.sql.gz - page template usage
+  * `tl_from` - id of the described page `int`
+  * `tl_namespace` - id of the page namespace `int`
+  * `tl_title` - name of the template `string`
 * categorylinks.sql.gz - article and subcategory assignment to categories
   * `cl_from` - id of the described page `int`
   * `cl_to` - name of the target page `string`
