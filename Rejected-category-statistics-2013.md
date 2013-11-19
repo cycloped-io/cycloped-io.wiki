@@ -1,7 +1,7 @@
 ### Blacklisted names
 
 ```ruby
-blacklist = /wiki|(\b(template|user|portal|navigation|maintenance|translation|disambig|article|redirect|infobox))|(\b(lists|categories|pages|sockpuppets|reviews|list|images|links|references)\b)/i
+blacklist = /wiki|(\b(template|user|portal|navigation|maintenance|translation|disambig|ambig|article|redirect|infobox|dispute))|(\b(lists|categories|pages|sockpuppets|reviews|list|images|links|references|scope)\b)/i
 categories = Category.select{|c| c.name =~ blacklist }
 categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.count == 1 ? 1 : 0 ) } }
 ```
@@ -52,6 +52,28 @@ Grand-grand children false positives (in 100 sample):
 **Remarks**:
 * most of grand-children and  grand-grand children categories are filtered out by 
   stop-keywords (besides stubs) (need stats)
+* out of 37 thousand grand-grand children 9.5 thousand are **not** filtered-out by the blacklist 
+  (extended with the **stub** keyword), most of the remaining categories seem to be valid, e.g.
+  * Ruins albums
+  * 1940s American animated films
+  * Lincoln
+  * Spouses of politicians
+  * Works originally published in periodicals
+  * Populated places in Arkansas by county
+  * Anime television series by date
+  * Musicians from Sheffield
+  * Olympic competitors for Poland
+  * Limburg
+  * Soul-jazz drummers
+  * Constructed scripts
+  * People from Castlemaine, Victoria
+  * Kilkenny hurlers by club
+  * People of the Caucasian War
+  * Seychellois democracy activists
+  * All NPOV disputes (this one is now filtered out by *dispute*)
+  * 17th-century Chinese people
+  * Musicians by city
+  * Gatsibo District
 
 ### Parents of categories with 0 articles and 0 children
 
