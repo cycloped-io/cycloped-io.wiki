@@ -63,3 +63,27 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 | articles      | 65583 | 169 | |
 | pages         | 853 | 144 | |
 | sockpuppets   | 13262 |  0 | |
+| redirects     | | |
+
+### Wikipedia administration
+
+Main category: [Wikipedia administration](http://en.wikipedia.org/wiki/Category:Wikipedia_administration)
+
+| relationship | count | remarks |
+|--------------|-------|---------|
+| children | | |
+| grand children | 1305 | no false-positives |
+| grand-grand children | 37576 | there are false positives (sample below) |
+
+Grand-grand children false positives (in 100 sample):
+* Manchester College
+* 21st-century Welsh writers
+* Fictional pimps
+* Albums by Pakistani artists by genre
+* People from Leigh
+* Italian pool players
+* Waikato
+
+**Remarks**:
+* most of grand-children and  grand-grand children categories are filtered out by 
+  stop-keywords (besides stubs) (need stats)
