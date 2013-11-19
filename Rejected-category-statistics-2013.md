@@ -71,7 +71,7 @@ Main category: [Wikipedia administration](http://en.wikipedia.org/wiki/Category:
 
 | relationship | count | remarks |
 |--------------|------:|---------|
-| children | 85 | no false-positivies |
+| children | 85 | no false-positivies, almost all have wikipedia in name |
 | grand children | 1305 | no false-positives |
 | grand-grand children | 37576 | there are false positives (sample below) |
 
