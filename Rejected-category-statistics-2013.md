@@ -1,7 +1,7 @@
 ### Blacklisted names
 
 ```ruby
-blacklist = /wiki|(\b(template|user|portal|navigation|maintenance|translation|disambig|article|redirect))|(\b(lists|categories|pages|sockpuppets|reviews|list|images|links|references)\b)/i
+blacklist = /wiki|(\b(template|user|portal|navigation|maintenance|translation|disambig|article|redirect|infobox))|(\b(lists|categories|pages|sockpuppets|reviews|list|images|links|references)\b)/i
 categories = Category.select{|c| c.name =~ blacklist }
 categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.count == 1 ? 1 : 0 ) } }
 ```
@@ -27,7 +27,8 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 | disambig      | 1612 | 20 | |
 | links         | 568 | 7 | |
 | references    | 379 | 8 | |
-| **combined**  | **128 041** | 7897 | some black-listed words give overlapping category sets|
+| infobox       | 1369 | 7 | |
+| **combined**  | **128 141** | 7904 | some black-listed words give overlapping category sets|
 
 ### Wikipedia administration
 
