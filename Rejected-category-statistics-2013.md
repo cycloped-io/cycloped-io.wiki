@@ -27,7 +27,7 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 | disambig      | 1612 | 20 | |
 | links         | 568 | 7 | |
 | references    | 379 | 8 | |
-| **combined**  |  | | some black-listed words give overlapping category sets|
+| **combined**  | **128 041** | 7897 | some black-listed words give overlapping category sets|
 
 ### Wikipedia administration
 
