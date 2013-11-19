@@ -70,8 +70,8 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 Main category: [Wikipedia administration](http://en.wikipedia.org/wiki/Category:Wikipedia_administration)
 
 | relationship | count | remarks |
-|--------------|-------|---------|
-| children | | |
+|--------------|------:|---------|
+| children | 85 | no false-positivies |
 | grand children | 1305 | no false-positives |
 | grand-grand children | 37576 | there are false positives (sample below) |
 
