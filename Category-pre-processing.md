@@ -18,6 +18,15 @@ plus:
 * sockpuppets
 * wiki - universal match
 * redirects
+* reviews (?)
+* navigation
+* list (?)
+* images
+* maintenance
+* translation
+* disambig (?)
+* links (?)
+* references (?)
 
 From SD work:
 
