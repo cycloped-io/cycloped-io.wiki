@@ -1,7 +1,8 @@
 ### Blacklisted names
 
 ```ruby
-categories = Category.select{|c| c.name =~ /wiki/i }
+blacklist = /wiki|(\b(template|user|portal|navigation|maintenance|translation|disambig|article|redirect))|(\b(lists|categories|pages|sockpuppets|reviews|list|images|links|references)\b)/i
+categories = Category.select{|c| c.name =~ blacklist }
 categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.count == 1 ? 1 : 0 ) } }
 ```
 
