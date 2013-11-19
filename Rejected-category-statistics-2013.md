@@ -1,3 +1,55 @@
+### Blacklisted names
+
+```ruby
+categories = Category.select{|c| c.name =~ /wiki/i }
+categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.count == 1 ? 1 : 0 ) } }
+```
+
+| Name fragment | Count | Orphaned articles| Remarks |
+|---------------|------:|-----------------:|---------|
+| wiki          | 34093 | 57 | Universal match |
+| lists         | 8662  | 7315 | Probably list pages |
+| template      | 13612 | 2 | |
+| user          | 4308  | 31 | |
+| portal        | 2041  | 10 | |
+| categories    | 1125  | 22 | |
+| articles      | 65583 | 169 | |
+| pages         | 853 | 144 | |
+| sockpuppets   | 13262 |  0 | |
+| redirects     | 1766 | 1766 | 54 | |
+| reviews       | 101 | 1 | |
+| navigation    | 4637 | 29 | |
+| list          | 2618 | 55 | stric match |
+| images        | 2267 | 32 | |
+| maintenance   | 84 | 24 | |
+| translation   | 605 | 32 | |
+| disambig      | 1612 | 20 |
+| links (?)     |  | |
+| references (?)| | |
+
+### Wikipedia administration
+
+Main category: [Wikipedia administration](http://en.wikipedia.org/wiki/Category:Wikipedia_administration)
+
+| relationship | count | remarks |
+|--------------|------:|---------|
+| children | 85 | no false-positivies, almost all have wikipedia in name |
+| grand children | 1305 | no false-positives |
+| grand-grand children | 37576 | there are false positives (sample below) |
+
+Grand-grand children false positives (in 100 sample):
+* Manchester College
+* 21st-century Welsh writers
+* Fictional pimps
+* Albums by Pakistani artists by genre
+* People from Leigh
+* Italian pool players
+* Waikato
+
+**Remarks**:
+* most of grand-children and  grand-grand children categories are filtered out by 
+  stop-keywords (besides stubs) (need stats)
+
 ### Parents of categories with 0 articles and 0 children
 
 | Category | Number of child categories (0 art., 0 ch.) |
@@ -43,47 +95,3 @@
 | [User templates by location](http://en.wikiepdia.org/wiki/Category:User templates by location) | 401 |
 | [Album covers by recording artist](http://en.wikiepdia.org/wiki/Category:Album covers by recording artist) | 355 |
 | [Comics images by artist](http://en.wikiepdia.org/wiki/Category:Comics images by artist) | 351 |
-
-
-### Blacklisted names
-
-```ruby
-categories = Category.select{|c| c.name =~ /wiki/i }
-categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.count == 1 ? 1 : 0 ) } }
-```
-
-| Name fragment | Count | Orphaned articles| Remarks |
-|---------------|------:|-----------------:|---------|
-| wiki          | 34093 | 57 | Universal match |
-| lists         | 8662  | 7315 | Probably list pages |
-| template      | 13612 | 2 | |
-| user          | 4308  | 31 | |
-| portal        | 2041  | 10 | |
-| categories    | 1125  | 22 | |
-| articles      | 65583 | 169 | |
-| pages         | 853 | 144 | |
-| sockpuppets   | 13262 |  0 | |
-| redirects     | | |
-
-### Wikipedia administration
-
-Main category: [Wikipedia administration](http://en.wikipedia.org/wiki/Category:Wikipedia_administration)
-
-| relationship | count | remarks |
-|--------------|------:|---------|
-| children | 85 | no false-positivies, almost all have wikipedia in name |
-| grand children | 1305 | no false-positives |
-| grand-grand children | 37576 | there are false positives (sample below) |
-
-Grand-grand children false positives (in 100 sample):
-* Manchester College
-* 21st-century Welsh writers
-* Fictional pimps
-* Albums by Pakistani artists by genre
-* People from Leigh
-* Italian pool players
-* Waikato
-
-**Remarks**:
-* most of grand-children and  grand-grand children categories are filtered out by 
-  stop-keywords (besides stubs) (need stats)
