@@ -16,16 +16,17 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 | articles      | 65583 | 169 | |
 | pages         | 853 | 144 | |
 | sockpuppets   | 13262 |  0 | |
-| redirects     | 1766 | 1766 | 54 | |
+| redirects     | 1766 | 54 | |
 | reviews       | 101 | 1 | |
 | navigation    | 4637 | 29 | |
-| list          | 2618 | 55 | stric match |
+| list          | 2618 | 55 | strict match |
 | images        | 2267 | 32 | |
 | maintenance   | 84 | 24 | |
 | translation   | 605 | 32 | |
-| disambig      | 1612 | 20 |
-| links (?)     |  | |
-| references (?)| | |
+| disambig      | 1612 | 20 | |
+| links         | 568 | 7 | |
+| references    | 379 | 8 | |
+| **combined**  |  | | some black-listed words give overlapping category sets|
 
 ### Wikipedia administration
 
