@@ -17,6 +17,7 @@ plus:
 
 * sockpuppets
 * wiki - universal match
+* redirects
 
 From SD work:
 
