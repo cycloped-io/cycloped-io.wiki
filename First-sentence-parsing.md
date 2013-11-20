@@ -111,21 +111,20 @@ We used Stanford Tokenizer (http://nlp.stanford.edu/downloads/tokenizer.shtml) t
 | 7 | 44935 |
 | 8 | 54355 |
 
-The most common first sentences have words:
+The most common words in first sentences:
 
 | Word | Number of sentences | 
 |---|---|
-| is | 2803871 |
-| was | 855869 |
-| are | 98493 |
-| were | 49040 |
-| - | 63082 |
-| refer | 16053 |
-| refers | 15936 |
-| describe | 3133 |
-| describes | 3847 |
+| is | 2806141 |
+| was | 857207 |
+| are | 99017 |
+| were | 49205 |
+| refer | 16064 |
+| refers | 15973 |
+| describe | 3151 |
+| describes | 3866 |
 
-Number of sentences not having words mentioned above: 260501 (6.5%).
+Number of sentences not having words mentioned above: 261963 (6.5%).
 
 Tokenizer make errors while determining sentence boundaries. By merging first two sentences in case of not having above words we can reduce this amount to 152279 (3.8%). Other approach may be joining sentences while not having verb in first one.
 
