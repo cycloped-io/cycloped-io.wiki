@@ -138,3 +138,5 @@ Tokenizer make errors while determining sentence boundaries. By merging first tw
 * other definition formats:
   * using comma (,) without verb, e.g. 'Apple, fruit'
   * using dash (-), e.g. 'Apple - fruit'
+* remove brackets
+* Stanford-parser can't parse too long sentences
