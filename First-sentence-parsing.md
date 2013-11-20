@@ -128,3 +128,10 @@ The most common first sentences have words:
 Number of sentences not having words mentioned above: 260501 (6.5%).
 
 Tokenizer make errors while determining sentence boundaries. By merging first two sentences in case of not having above words we can reduce this amount to 152279 (3.8%). Other approach may be joining sentences while not having verb in first one.
+
+# Ideas
+
+* every sentence should end using dot
+* after 'to be' may be some verb ('was born')
+* minimal number of words is 2 (excluding title words and 'the')
+* every sentence should have verb
