@@ -139,3 +139,4 @@ Tokenizer make errors while determining sentence boundaries. By merging first tw
   * using dash (-), e.g. 'Apple - fruit'
 * remove brackets
 * Stanford-parser can't parse too long sentences
+* some of sentences starting form 'to be'
