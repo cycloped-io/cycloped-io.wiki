@@ -132,6 +132,9 @@ Tokenizer make errors while determining sentence boundaries. By merging first tw
 # Ideas
 
 * every sentence should end using dot
-* after 'to be' may be some verb ('was born')
+* after 'to be' may be some verb, e.g. 'was born'
 * minimal number of words is 2 (excluding title words and 'the')
 * every sentence should have verb
+* other definition formats:
+  * using comma (,) without verb, e.g. 'Apple, fruit'
+  * using dash (-), e.g. 'Apple - fruit'
