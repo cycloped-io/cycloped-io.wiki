@@ -1,7 +1,11 @@
 ### Blacklisted names
 
 ```ruby
-blacklist = /wiki|(\b(template|user|portal|navigation|maintenance|translation|disambig|ambig|article|redirect|infobox|dispute))|(\b(lists|categories|pages|sockpuppets|reviews|list|images|links|references|scope)\b)/i
+universal_match = %w{wiki}
+prefix_match = %w{template user portal navigation maintenance translation disambig ambig article 
+  redirect infobox dispute sockpuppet image link reference scope}
+strict_match = %w{list lists category categories page pages review reviews}
+blacklist = /#{universal_match * "|"}|(\b(prefix_match * "|"))|(\b(#{strict_match * "|"})\b)/i
 categories = Category.select{|c| c.name =~ blacklist }
 categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.count == 1 ? 1 : 0 ) } }
 ```
