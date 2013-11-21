@@ -98,21 +98,34 @@ Grand-grand children false positives (in 100 sample):
   * Musicians by city
   * Gatsibo District
 
-### Hidden categories 
+### Other administration category indicators
+
+#### Wikipedia cateogries
 
 ```ruby
-hidden = Category.find_by_name("Hidden categories")
-hidden.children.to_a
+wikipedia = Category.find_by_name("Wikipedia categories")
+wikipedia.children.each do |child|
+  puts "| #{child.name} | #{child.children.count} | " + 
+    "#{child.children.reject{|c| c.name =~ blacklist}.size} | |"
+end
 ```
 
-| hidden categories count | not blaclisted |
-|------------------------:|---------------:|
-| 11958 | 1438 |
+| category | children | not blacklisted children | remarks |
+|----------|---------:|------------------------:|---------|
+| Wikipedia categorization | 14 | 0 | should be blacklisted |
+| Hidden categories | 11958 | 1438 | should be blacklisted |
+| Disambiguation categories | 1027 | 1017 | should be blacklisted |
+| All redirect categories | 276 | 3 | doesn't contain anything |
+| Container categories | 4657 | 3752 | regular categories, should not be blacklisted |
+| Set categories | 39 | 37 | only regular categories, should not be blacklisted |
+| Categories by parameter | 14 | 0 | should be blacklisted |
+| Ultra-dense servers | 0 | 0 | invalid assignment, corrected after 1st October |
+| Tracking categories | 583 | 165 | should be blacklisted |
 
 ### TODO
 
 * administration template
-* Wikipedia categories (- set categories)
+
 
 ### Parents of categories with 0 articles and 0 children
 
