@@ -3,7 +3,7 @@
 ```ruby
 universal_match = %w{wiki}
 prefix_match = %w{template user portal navigation maintenance translation disambig ambig article 
-  redirect infobox dispute sockpuppet image link reference scope}
+  redirect infobox dispute sockpuppet image link reference scope proofreader collaboration}
 strict_match = %w{list lists category categories page pages review reviews}
 blacklist = /#{universal_match * "|"}|(\b(#{prefix_match * "|"}))|(\b(#{strict_match * "|"})\b)/i
 categories = Category.select{|c| c.name =~ blacklist }
@@ -32,7 +32,7 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 | links         | 568 | 7 | |
 | references    | 379 | 8 | |
 | infobox       | 1369 | 7 | |
-| **combined**  | **129 382** | 7904 | some black-listed words give overlapping category sets, computed for final black-list|
+| **combined**  | **129 382** | 8026 | some black-listed words give overlapping category sets, computed for final black-list|
 
 ### Wikipedia administration
 
@@ -40,16 +40,31 @@ Main category: [Wikipedia administration](http://en.wikipedia.org/wiki/Category:
 
 ```ruby
 admin = Category.find_by_name("Wikipedia administration")
-children = admin.children.to_a
-grand_children = children.inject([]){|s,c| s + c.children.to_a }
-grand_grand_children = grand_children.inject([]){|s,c| s + c.children.to_a }
+children = []
+children[0] = admin.children.to_a
+children[1] = children[0].inject([]){|s,c| s + c.children.to_a }
+children[2] = children[1].inject([]){|s,c| s + c.children.to_a }
+# include stub in blacklist!
+3.times do |index| 
+  puts "--- #{index} ---"
+  not_rejected = children[index].reject{|c| c.name =~ blacklist}
+  puts not_rejected.size
+  not_rejected.sample(30).each do |category| 
+    puts "#{category.name}"
+    category.parents.each do |parent| 
+      next if(admin == parent || children[0].include?(parent) || children[1].include?(parent))
+      next if(parent.name =~ blacklist)
+      puts " - #{parent.name}"
+    end
+  end
+end
 ```
 
-| relationship | count | remarks |
-|--------------|------:|---------|
-| children | 85 | no false-positivies, almost all have wikipedia in name |
-| grand children | 1305 | no false-positives |
-| grand-grand children | 37576 | there are false positives (sample below) |
+| relationship | count | not blacklisted | remarks |
+|--------------|------:|----------------:|---------|
+| children | 85 | 3 |no false-positivies, almost all have wikipedia in name |
+| grand children | 1305 | 126 | no false-positives |
+| grand-grand children | 37576 | 9131 | there are false positives (sample below) |
 
 Grand-grand children false positives (in 100 sample):
 * Manchester College
@@ -61,8 +76,6 @@ Grand-grand children false positives (in 100 sample):
 * Waikato
 
 **Remarks**:
-* most of grand-children and  grand-grand children categories are filtered out by 
-  stop-keywords (besides stubs) (need stats)
 * out of 37 thousand grand-grand children 9.5 thousand are **not** filtered-out by the blacklist 
   (extended with the **stub** keyword), most of the remaining categories seem to be valid, e.g.
   * Ruins albums
@@ -81,10 +94,25 @@ Grand-grand children false positives (in 100 sample):
   * Kilkenny hurlers by club
   * People of the Caucasian War
   * Seychellois democracy activists
-  * All NPOV disputes (this one is now filtered out by *dispute*)
   * 17th-century Chinese people
   * Musicians by city
   * Gatsibo District
+
+### Hidden categories 
+
+```ruby
+hidden = Category.find_by_name("Hidden categories")
+hidden.children.to_a
+```
+
+| hidden categories count | not blaclisted |
+|------------------------:|---------------:|
+| 11958 | 1438 |
+
+### TODO
+
+* administration template
+* Wikipedia categories (- set categories)
 
 ### Parents of categories with 0 articles and 0 children
 
