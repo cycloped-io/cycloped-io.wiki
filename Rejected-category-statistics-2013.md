@@ -98,9 +98,8 @@ Grand-grand children false positives (in 100 sample):
   * Musicians by city
   * Gatsibo District
 
-### Other administration category indicators
 
-#### Wikipedia cateogries
+### Wikipedia cateogries
 
 ```ruby
 wikipedia = Category.find_by_name("Wikipedia categories")
@@ -124,7 +123,7 @@ end
 
 ### TODO
 
-* administration template
+* administration template - 10636
 
 
 ### Parents of categories with 0 articles and 0 children
