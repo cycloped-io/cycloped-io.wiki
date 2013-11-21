@@ -32,7 +32,7 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 | links         | 568 | 7 | |
 | references    | 379 | 8 | |
 | infobox       | 1369 | 7 | |
-| **combined**  | **128 141** | 7904 | some black-listed words give overlapping category sets|
+| **combined**  | **129 382** | 7904 | some black-listed words give overlapping category sets, computed for final black-list|
 
 ### Wikipedia administration
 
