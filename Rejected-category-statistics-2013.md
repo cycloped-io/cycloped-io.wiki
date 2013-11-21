@@ -38,6 +38,13 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 
 Main category: [Wikipedia administration](http://en.wikipedia.org/wiki/Category:Wikipedia_administration)
 
+```ruby
+admin = Category.find_by_name("Wikipedia administration")
+children = admin.children.to_a
+grand_children = children.inject([]){|s,c| s + c.children.to_a }
+grand_grand_children = grand_children.inject([]){|s,c| s + c.children.to_a }
+```
+
 | relationship | count | remarks |
 |--------------|------:|---------|
 | children | 85 | no false-positivies, almost all have wikipedia in name |
