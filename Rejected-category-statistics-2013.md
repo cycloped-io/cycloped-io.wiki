@@ -32,7 +32,7 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 | links         | 568 | 7 | |
 | references    | 379 | 8 | |
 | infobox       | 1369 | 7 | |
-| **combined**  | **129 382** | 8026 | some black-listed words give overlapping category sets, computed for final black-list|
+| **combined**  | **129382** | 8026 | some black-listed words give overlapping category sets, computed for final black-list|
 
 ### Wikipedia administration
 
@@ -123,7 +123,9 @@ end
 
 ### TODO
 
-* administration template - 10636
+|  |  count | not blacklisted |
+|--|--------|-----------------|
+| administration template | 10636 | 901 |
 
 
 ### Parents of categories with 0 articles and 0 children
