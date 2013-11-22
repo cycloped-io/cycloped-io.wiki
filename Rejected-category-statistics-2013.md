@@ -121,11 +121,11 @@ end
 | Ultra-dense servers | 0 | 0 | invalid assignment, corrected after 1st October |
 | Tracking categories | 583 | 165 | should be blacklisted |
 
-### TODO
+### Wikipedia category template
 
-|  |  count | not blacklisted |
-|--|--------|-----------------|
-| administration template | 10636 | 901 |
+| template |  count | not blacklisted |
+|----------|--------|-----------------|
+| Wikipedia category | 10636 | 901 |
 
 
 ### Parents of categories with 0 articles and 0 children
