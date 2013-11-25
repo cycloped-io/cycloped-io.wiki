@@ -58,7 +58,7 @@ the administrative categories neither contain a suspected word.
 The results are as follows:
 
 * 132185 categories were marked as administrative
-* XXX concepts lost all their parent categories
+* 210825 concepts lost all their parent categories
 
 More detailed statistics are available on the [statistics page](Rejected-category-statistics-2013)
 
