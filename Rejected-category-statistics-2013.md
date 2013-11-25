@@ -99,7 +99,7 @@ Grand-grand children false positives (in 100 sample):
   * Gatsibo District
 
 
-### Wikipedia cateogries
+### Wikipedia categories
 
 ```ruby
 wikipedia = Category.find_by_name("Wikipedia categories")
