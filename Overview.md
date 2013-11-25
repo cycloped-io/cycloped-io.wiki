@@ -43,7 +43,7 @@ There are at least 3 tools in Wikipedia, that indicate administrative categories
 * [Wikipedia categories](http://en.wikipedia.org/wiki/Category:Wikipedia_categories) category
 * [Wikipedia category](http://en.wikipedia.org/wiki/Template:Wikipedia_category) teplate
 
-To filter out the administrative categories we [use 3 methods](structureddynamics/wikipedia-umbel/tree/master/rlp/utils/categories/mark_administrative.rb):
+To filter out the administrative categories we [use 3 methods](/structureddynamics/wikipedia-umbel/tree/master/rlp/utils/categories/mark_administrative.rb):
 
 * name pattern blacklist
 * removal of categories up-to grand-children of administrative/wikipedia categories
