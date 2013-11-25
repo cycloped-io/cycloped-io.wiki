@@ -10,7 +10,7 @@ Remarks:
 
 Sample of orphaned articles:
 
- * [Alexander IV](http://en.wikipedia.org/wiki/Alexander_IV)                                                                                                     [6/1963]
+ * [Alexander IV](http://en.wikipedia.org/wiki/Alexander_IV)
  * [Con](http://en.wikipedia.org/wiki/Con)
  * [Canton](http://en.wikipedia.org/wiki/Canton)
  * [Compressor](http://en.wikipedia.org/wiki/Compressor)
