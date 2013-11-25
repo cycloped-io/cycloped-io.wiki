@@ -55,6 +55,13 @@ However we have to stop the processing on grand-children, since the following le
 (semantic and topic) categories. The last method allows to remove some categories that don't belong to
 the administrative categories neither contain a suspected word.
 
+The results are as follows:
+
+* 132185 categories were marked as administrative
+* XXX concepts lost all their parent categories
+
+More detailed statistics are available on the [statistics page](Rejected-category-statistics-2013)
+
 #### Simplification of category names
 
 TODO
