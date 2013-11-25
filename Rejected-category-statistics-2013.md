@@ -1,3 +1,67 @@
+### Final results
+
+|                           | count  |
+|---------------------------|-------:|
+| administrative categories | 132185 |
+| orphaned articles         | 210825 | 
+
+Remarks:
+* here *orphaned articles* means articles that doesn't have any non-administrative parent
+
+Sample of orphaned articles:
+
+ * [Alexander IV](http://en.wikipedia.org/wiki/Alexander_IV)                                                                                                     [6/1963]
+ * [Con](http://en.wikipedia.org/wiki/Con)
+ * [Canton](http://en.wikipedia.org/wiki/Canton)
+ * [Compressor](http://en.wikipedia.org/wiki/Compressor)
+ * [Conjugation](http://en.wikipedia.org/wiki/Conjugation)
+ * [Common preference](http://en.wikipedia.org/wiki/Common_preference)
+ * [DMA](http://en.wikipedia.org/wiki/DMA)
+ * [Dark Star](http://en.wikipedia.org/wiki/Dark_Star)
+ * [Fission](http://en.wikipedia.org/wiki/Fission)
+ * [Floccinaucinihilipilification](http://en.wikipedia.org/wiki/Floccinaucinihilipilification)
+ * [Furry](http://en.wikipedia.org/wiki/Furry)
+ * [List of chess players](http://en.wikipedia.org/wiki/List_of_chess_players)
+ * [Garbage collection](http://en.wikipedia.org/wiki/Garbage_collection)
+ * [Gayo](http://en.wikipedia.org/wiki/Gayo)
+ * [IMO](http://en.wikipedia.org/wiki/IMO)
+ * [IRO](http://en.wikipedia.org/wiki/IRO)
+ * [Jehoram](http://en.wikipedia.org/wiki/Jehoram)
+ * [Jacobite](http://en.wikipedia.org/wiki/Jacobite)
+ * [K9](http://en.wikipedia.org/wiki/K9)
+ * [Liberal](http://en.wikipedia.org/wiki/Liberal)
+ * [MMU](http://en.wikipedia.org/wiki/MMU)
+ * [Pipeline](http://en.wikipedia.org/wiki/Pipeline)
+ * [Phantom](http://en.wikipedia.org/wiki/Phantom)
+ * [Polymorphism](http://en.wikipedia.org/wiki/Polymorphism)
+ * [Paul](http://en.wikipedia.org/wiki/Paul)
+ * [Profiler](http://en.wikipedia.org/wiki/Profiler)
+ * [Puck](http://en.wikipedia.org/wiki/Puck)
+ * [Quantization](http://en.wikipedia.org/wiki/Quantization)
+ * [RPG](http://en.wikipedia.org/wiki/RPG)
+ * [RUF](http://en.wikipedia.org/wiki/RUF)
+ * [RMS](http://en.wikipedia.org/wiki/RMS)
+ * [Social engineering](http://en.wikipedia.org/wiki/Social_engineering)
+ * [Specie](http://en.wikipedia.org/wiki/Specie)
+ * [Trenton](http://en.wikipedia.org/wiki/Trenton)
+ * [Colossus](http://en.wikipedia.org/wiki/Colossus)
+ * [Pike](http://en.wikipedia.org/wiki/Pike)
+ * [PCA](http://en.wikipedia.org/wiki/PCA)
+ * [Crack](http://en.wikipedia.org/wiki/Crack)
+ * [Franchise](http://en.wikipedia.org/wiki/Franchise)
+ * [Pilot](http://en.wikipedia.org/wiki/Pilot)
+ * [Storage](http://en.wikipedia.org/wiki/Storage)
+ * [Montgomery County](http://en.wikipedia.org/wiki/Montgomery_County)
+ * [Shijō](http://en.wikipedia.org/wiki/Shijō)
+ * [Breguet](http://en.wikipedia.org/wiki/Breguet)
+ * [CT](http://en.wikipedia.org/wiki/CT)
+ * [Montgomery](http://en.wikipedia.org/wiki/Montgomery)
+ * [Beat](http://en.wikipedia.org/wiki/Beat)
+ * [Transit](http://en.wikipedia.org/wiki/Transit)
+ * [Richmond](http://en.wikipedia.org/wiki/Richmond)
+ * [Reciprocal](http://en.wikipedia.org/wiki/Reciprocal)
+
+
 ### Blacklisted names
 
 ```ruby
@@ -33,6 +97,9 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 | references    | 379 | 8 | |
 | infobox       | 1369 | 7 | |
 | **combined**  | **129382** | 8026 | some black-listed words give overlapping category sets, computed for final black-list|
+
+Remarks:
+* here *orphaned articles* means articles that have only 1 parent, which is blacklisted
 
 ### Wikipedia administration
 
