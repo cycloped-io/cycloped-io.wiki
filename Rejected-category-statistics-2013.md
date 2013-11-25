@@ -6,7 +6,7 @@
 | orphaned articles         | 210825 | 
 
 Remarks:
-* here *orphaned articles* means articles that doesn't have any non-administrative parent
+* here *orphaned articles* mean articles that doesn't have any non-administrative parent
 
 Sample of orphaned articles:
 
@@ -99,7 +99,7 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 | **combined**  | **129382** | 8026 | some black-listed words give overlapping category sets, computed for final black-list|
 
 Remarks:
-* here *orphaned articles* means articles that have only 1 parent, which is blacklisted
+* here *orphaned articles* mean articles that have only 1 parent, which is blacklisted
 
 ### Wikipedia administration
 
