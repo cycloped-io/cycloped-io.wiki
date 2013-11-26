@@ -33,9 +33,9 @@ There are also categories that are only relevant for the Wikipedia maintenance p
 During the pre-processing of categories we:
 
 * [blacklist administrative categories](finding administrative categories)
-* simplify categories that contain prepositions and commas
+* [simplify categories that contain prepositions and commas](Category-name-simplification)
 
-The [results](Rejected-category-statistics-2013) are as follows:
+The [results](Rejected-category-statistics-2013) of blacklisting administrative categories are as follows:
 
 * 123723 categories were marked as administrative
 * 208717 concepts lost all their parent categories (but only 987 are regular articles, the other are
