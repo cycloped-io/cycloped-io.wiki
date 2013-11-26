@@ -21,7 +21,17 @@ The [rlp/utils/categories/mark_administrative.rb](/structureddynamics/wikipedia-
 
 ### Black-listed words
 
-From Ponzetto & Strube:
+The lists of blacklisted words are split into three groups:
+* [universal match](/structureddynamics/wikipedia-umbel/blob/master/rlp/data/categories/universal_match.txt)
+* [prefix match](/structureddynamics/wikipedia-umbel/blob/master/rlp/data/categories/prefix_match.txt)
+* [strict match](/structureddynamics/wikipedia-umbel/blob/master/rlp/data/categories/strict_match.txt)
+
+They are combined into one regular expression and all categories are marked in one pass. 
+The lists contain regular expressions which are the wrapped into appropriate markers (e.g. `\b`).
+
+These lists were produced using the following data
+
+#### From Ponzetto & Strube
 
 * wikipedia
 * wikiprojects
@@ -34,7 +44,7 @@ From Ponzetto & Strube:
 * articles
 * pages
 
-Our recent findings:
+#### Our recent findings
 
 * sockpuppets
 * wiki - universal match
@@ -48,17 +58,10 @@ Our recent findings:
 * disambig
 * links
 
-SD previous work:
+#### SD previous work
 
 * see [admin.csv file](/structureddynamics/wikipedia-umbel/blob/master/SD-UMBEL-Wikipedia-Mappings/2-Clean/Files/admin.txt) - manually produced file, not up-to-date
 
-The lists of blacklisted words are split into three groups:
-* [universal match](/structureddynamics/wikipedia-umbel/blob/master/rlp/data/categories/universal_match.txt)
-* [prefix match](/structureddynamics/wikipedia-umbel/blob/master/rlp/data/categories/prefix_match.txt)
-* [strict match](/structureddynamics/wikipedia-umbel/blob/master/rlp/data/categories/strict_match.txt)
-
-They are combined into one regular expression and all categories are marked in one pass. 
-The lists contain regular expressions which are the wrapped into appropriate markers (e.g. `\b`).
 
 ### Wikipedia administrative categories
 
