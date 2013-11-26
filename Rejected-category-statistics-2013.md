@@ -79,22 +79,22 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 | wiki          | 34093 | 57 | Universal match |
 | lists         | 8662  | 7315 | Probably list pages |
 | template      | 13612 | 2 | |
-| user          | 4308  | 31 | |
+| user          | 4308  | 31 | popular category: user interface!|
 | portal        | 2041  | 10 | |
 | categories    | 1125  | 22 | |
 | articles      | 65583 | 169 | |
 | pages         | 853 | 144 | |
 | sockpuppets   | 13262 |  0 | |
 | redirects     | 1766 | 54 | |
-| reviews       | 101 | 1 | |
-| navigation    | 4637 | 29 | |
+| reviews       | 101 | 1 | not blacklisted |
+| navigation    | 4637 | 29 | not blacklisted, many topic categories|
 | list          | 2618 | 55 | strict match |
 | images        | 2267 | 32 | |
-| maintenance   | 84 | 24 | |
-| translation   | 605 | 32 | |
+| maintenance   | 84 | 24 | not blacklisted, few categories |
+| translation   | 605 | 32 | not blacklisted, few categories |
 | disambig      | 1612 | 20 | |
-| links         | 568 | 7 | |
-| references    | 379 | 8 | |
+| links         | 568 | 7 | not blacklisted, few categories |
+| references    | 379 | 8 | not blacklisted, few categories |
 | infobox       | 1369 | 7 | |
 | **combined**  | **129382** | 8026 | some black-listed words give overlapping category sets|
 
