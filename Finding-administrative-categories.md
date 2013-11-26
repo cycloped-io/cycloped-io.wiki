@@ -18,6 +18,8 @@ However we have to stop the processing on grand-children, since the following le
 (semantic and topic) categories. The last method allows to remove some categories that don't belong to
 the administrative categories neither contain a suspected word.
 
+The [rlp/utils/categories/mark_administrative.rb](/structureddynamics/wikipedia-umbel/blob/master/rlp/utils/categories/mark_administrative.rb) script is used to find the administrative categories.
+
 
 #### Black-listed words
 
@@ -54,7 +56,24 @@ SD previous work:
 
 The lists of blacklisted words are split into three groups:
 * [universal match](/structureddynamics/wikipedia-umbel/blob/master/rlp/data/categories/universal_match.txt)
-* [prefix match]()
-* [strict match]()
+* [prefix match](/structureddynamics/wikipedia-umbel/blob/master/rlp/data/categories/prefix_match.txt)
+* [strict match](/structureddynamics/wikipedia-umbel/blob/master/rlp/data/categories/strict_match.txt)
 
-They are combined into one regular expression and all categories are marked in one pass.
+They are combined into one regular expression and all categories are marked in one pass. 
+The lists contain regular expressions which are the wrapped into appropriate markers (e.g. `\b`).
+
+#### Wikipedia administrative categories
+
+Children and grand-children (with some [exceptions](/structureddynamics/wikipedia-umbel/blob/master/rlp/data/categories/whitelist.txt)) of the following categories:
+* Wikipedia administration
+* Wikipedia categories 
+
+are marked as administrative. Grand-grand children are usually not administrative, so they are not
+marked. It is assumed that the grand-grand children will be rejected by the word blacklist.
+
+#### Wikipedia administrative template
+
+
+#### Results
+
+The [detailed results](rejected-categories-from-2013) are presented on a separate wiki page.
