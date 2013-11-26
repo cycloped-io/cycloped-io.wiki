@@ -2,16 +2,16 @@
 
 |                           | count  |
 |---------------------------|-------:|
-| administrative categories | 123729 |
+| administrative categories | 123723 |
 | stub categories           | 14668  |
-| **orphaned articles**     | 208755 | 
+| **orphaned articles**     | 208717 | 
 | including                 |        |
 | disambiguation pages      | 187697 |
 | lists                     | 17230  |
 | redirects                 | 1077   |
 | index pages (index of, set index) | 1596   |
 | data pages                | 130    |
-| **other**                 | 1025   |
+| **other**                 | 987    |
 
 Remarks:
 * here *orphaned articles* mean articles that doesn't have any non-administrative parent
@@ -131,7 +131,7 @@ end
 |--------------|------:|----------------:|---------|
 | children | 85 | 5 |no false-positivies, almost all have wikipedia in name |
 | grand children | 1305 | 203 | no false-positives |
-| grand-grand children | 37576 | 9549 | there are false positives (sample below) |
+| grand-grand children | 37576 | 9350 | there are false positives (sample below) |
 
 Grand-grand children false positives (in 100 sample):
 * Manchester College
@@ -145,37 +145,37 @@ Grand-grand children false positives (in 100 sample):
 **Remarks**:
 * out of 37 thousand grand-grand children 9.5 thousand are **not** filtered-out by the blacklist 
   (extended with the **stub** keyword), most of the remaining categories seem to be valid, e.g.
+ * Pumping stations
+ * Sportspeople from Split, Croatia
+ * Awards by type of recipient
+ * Topps Comics characters
+ * Musicians from Dublin
+ * People by city in Wisconsin
+ * GAR/36
+ * Belizean women by occupation
+ * Musicians from Cairo
+ * Criminals from Nebraska
+ * Culture by continent
+ * Leadership training
+ * Special-purpose aircraft 1990–1999
+ * Fictional pedophiles
+ * Thunder Bay Thunder Cats players
+ * Use Jamaican English
+ * AOL shared proxies
+ * Croatian female athletes
+ * Populated places in Zakarpattia Oblast
+ * Bangladeshi democracy activists
+ * LGBT-related media in Spain
+ * 12th-century novelists
+ * Robots by year
+ * Monthly clean up category counter
+ * Bilateral trading relationships
+ * Government of Texas
+ * Companies based in New Mexico by city
+ * Yoshinogawa, Tokushima
+ * Country music albums
+ * Albums by Algerian artists by genre
 
- * EPs by record label
- * Albums by Namibian artists by genre
- * Soviet child actresses
- * Olympic competitors for the Gambia
- * 17th-century Jewish physicians
- * Europe-centric
- * World War II ships of the Republic of Ireland
- * Apartment buildings in the United States
- * American state court judges
- * NPOV disputes from October 2009
- * Attempted de-orphan from August 2013
- * Romanian-Serbs
- * United States case law
- * Portuguese drama films
- * Swedish democracy activists
- * Down Gaelic footballers by club
- * Cuban educators
- * Pakistani nurses
- * Lviv Polytechnic
- * Battles of the Russo-Swedish War
- * Albums by Uruguayan artists by genre
- * Cities in Alaska by borough
- * Albums by artist nationality
- * People by city in Arizona
- * Economies by country and city
- * Accuracy disputes from August 2009
- * Olympic competitors for Germany
- * Futabasha manga
- * Observation towers in Sweden
- * By-elections to the Parliament of the United Kingdom
 
 ### Wikipedia categories
 
