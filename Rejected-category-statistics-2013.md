@@ -79,7 +79,7 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 | wiki          | 34093 | 57 | Universal match |
 | lists         | 8662  | 7315 | Probably list pages |
 | template      | 13612 | 2 | |
-| user          | 4308  | 31 | popular category: user interface!|
+| user          | 4308  | 31 | popular category: user interface is white-listed (via negative lookahead)|
 | portal        | 2041  | 10 | |
 | categories    | 1125  | 22 | |
 | articles      | 65583 | 169 | |
