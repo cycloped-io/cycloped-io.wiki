@@ -78,4 +78,4 @@ TODO
 
 ### Results
 
-The [detailed results](rejected-categories-from-2013) are presented on a separate wiki page.
+The [detailed results](rejected-category-statistics-2013) are presented on a separate wiki page.
