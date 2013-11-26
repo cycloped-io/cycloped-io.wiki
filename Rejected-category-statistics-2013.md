@@ -18,20 +18,17 @@ Remarks:
 
 Sample of **other** orphaned articles:
 
- * [Grammy Award for Best Performance by a Vocal Group or Chorus](http://en.wikipedia.org/wiki/Grammy_Award_for_Best_Performance_by_a_Vocal_Group_or_Chorus)     [6/1809]
+ * [Grammy Award for Best Performance by a Vocal Group or Chorus](http://en.wikipedia.org/wiki/Grammy_Award_for_Best_Performance_by_a_Vocal_Group_or_Chorus)     
  * [Grammy Award for Best Male Rap Solo Performance](http://en.wikipedia.org/wiki/Grammy_Award_for_Best_Male_Rap_Solo_Performance)
  * [Five Races Under One Union](http://en.wikipedia.org/wiki/Five_Races_Under_One_Union)
  * [Code page 862](http://en.wikipedia.org/wiki/Code_page_862)
  * [Todd Clark](http://en.wikipedia.org/wiki/Todd_Clark)
  * [EBCDIC 1047](http://en.wikipedia.org/wiki/EBCDIC_1047)
- * [VHD (file format)](http://en.wikipedia.org/wiki/VHD_(file_format))
  * [Yellow Pages Singapore](http://en.wikipedia.org/wiki/Yellow_Pages_Singapore)
  * [Post-traumatic embitterment disorder](http://en.wikipedia.org/wiki/Post-traumatic_embitterment_disorder)
  * [Forrester Creations](http://en.wikipedia.org/wiki/Forrester_Creations)
  * [Jippii](http://en.wikipedia.org/wiki/Jippii)
  * [China Railways CRH6](http://en.wikipedia.org/wiki/China_Railways_CRH6)
- * [23rd Field Artillery Regiment (United States)](http://en.wikipedia.org/wiki/23rd_Field_Artillery_Regiment_(United_States))
- * [188th Antiaircraft Artillery Battalion (United States)](http://en.wikipedia.org/wiki/188th_Antiaircraft_Artillery_Battalion_(United_States))
  * [Arlington P. Van Dyke](http://en.wikipedia.org/wiki/Arlington_P._Van_Dyke)
  * [Article 18 of the European Convention on Human Rights](http://en.wikipedia.org/wiki/Article_18_of_the_European_Convention_on_Human_Rights)
  * [Edinburgh College Students' Association](http://en.wikipedia.org/wiki/Edinburgh_College_Students'_Association)
@@ -39,7 +36,6 @@ Sample of **other** orphaned articles:
  * [Normalized Compression Distance](http://en.wikipedia.org/wiki/Normalized_Compression_Distance)
  * [American Corporate Partners](http://en.wikipedia.org/wiki/American_Corporate_Partners)
  * [Mangrove Capital Partners](http://en.wikipedia.org/wiki/Mangrove_Capital_Partners)
- * [Blitz (Alamo Comics)](http://en.wikipedia.org/wiki/Blitz_(Alamo_Comics))
  * [AtomPark](http://en.wikipedia.org/wiki/AtomPark)
  * [Generalized Epidemic Mean-Field Model](http://en.wikipedia.org/wiki/Generalized_Epidemic_Mean-Field_Model)
  * [Taxware](http://en.wikipedia.org/wiki/Taxware)
@@ -48,36 +44,29 @@ Sample of **other** orphaned articles:
  * [Tatva Kundalini](http://en.wikipedia.org/wiki/Tatva_Kundalini)
  * [Rumbai](http://en.wikipedia.org/wiki/Rumbai)
  * [Wendy Gaynor](http://en.wikipedia.org/wiki/Wendy_Gaynor)
- * [London Bread (album)](http://en.wikipedia.org/wiki/London_Bread_(album))
  * [List of Dragon Drive characters](http://en.wikipedia.org/wiki/List_of_Dragon_Drive_characters)
  * [Biathlon at the 1988 Winter Olympics – Relay](http://en.wikipedia.org/wiki/Biathlon_at_the_1988_Winter_Olympics_–_Relay)
- * [Jonas Olsson (music producer)](http://en.wikipedia.org/wiki/Jonas_Olsson_(music_producer))
  * [Ken Frieden](http://en.wikipedia.org/wiki/Ken_Frieden)
- * [Ron Burton(Dallas Cowboys)](http://en.wikipedia.org/wiki/Ron_Burton(Dallas_Cowboys))
- * [Fusion (ARCTIC components)](http://en.wikipedia.org/wiki/Fusion_(ARCTIC_comp 
  * [Jitu Shivhare](http://en.wikipedia.org/wiki/Jitu_Shivhare)
- * [Margarita (Master and Margarita)](http://en.wikipedia.org/wiki/Margarita_(Master_and_Margarita))
  * [HighestIncome](http://en.wikipedia.org/wiki/HighestIncome)
  * [Taste of the Kingsway](http://en.wikipedia.org/wiki/Taste_of_the_Kingsway)
  * [Michi Takahashi](http://en.wikipedia.org/wiki/Michi_Takahashi)
- * [Ramayya Vasthavayya (soundtrack)](http://en.wikipedia.org/wiki/Ramayya_Vasthavayya_(soundtrack))
-onents))
- * [WWE Survivor Series (2013)](http://en.wikipedia.org/wiki/WWE_Survivor_Series_(2013))
- * [Gonna Make It (TV series)](http://en.wikipedia.org/wiki/Gonna_Make_It_(TV_series))
  * [Vienna Film Commission](http://en.wikipedia.org/wiki/Vienna_Film_Commission)
  * [Brij Behari Lal Butail](http://en.wikipedia.org/wiki/Brij_Behari_Lal_Butail)
  * [Charles L. Glaser](http://en.wikipedia.org/wiki/Charles_L._Glaser)
  * [Mario telò](http://en.wikipedia.org/wiki/Mario_telò)
  * [Alexandra Madar](http://en.wikipedia.org/wiki/Alexandra_Madar)
 
+**Remarks**:
+
+* in most cases these are poorly developed articles, which were recently fixed/categorised
  
 ### Blacklisted names
 
 ```ruby
-universal_match = %w{wiki}
-prefix_match = %w{template user portal navigation maintenance translation disambig ambig article 
-  redirect infobox dispute sockpuppet image link reference scope proofreader collaboration}
-strict_match = %w{list lists category categories page pages review reviews}
+universal_match = File.readlines("data/categories/universal_match.txt").map(&:chomp)
+prefix_match = File.readlines("data/categories/prefix_match.txt").map(&:chomp)
+strict_match = prefix_match = File.readlines("data/categories/strict_match.txt").map(&:chomp)
 blacklist = /#{universal_match * "|"}|(\b(#{prefix_match * "|"}))|(\b(#{strict_match * "|"})\b)/i
 categories = Category.select{|c| c.name =~ blacklist }
 categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.count == 1 ? 1 : 0 ) } }
@@ -126,11 +115,11 @@ children[2] = children[1].inject([]){|s,c| s + c.children.to_a }
   not_rejected = children[index].reject{|c| c.name =~ blacklist}
   puts not_rejected.size
   not_rejected.sample(30).each do |category| 
-    puts "#{category.name}"
+    puts " * #{category.name}"
     category.parents.each do |parent| 
       next if(admin == parent || children[0].include?(parent) || children[1].include?(parent))
       next if(parent.name =~ blacklist)
-      puts " - #{parent.name}"
+      puts "  * #{parent.name}"
     end
   end
 end
@@ -138,9 +127,9 @@ end
 
 | relationship | count | not blacklisted | remarks |
 |--------------|------:|----------------:|---------|
-| children | 85 | 3 |no false-positivies, almost all have wikipedia in name |
-| grand children | 1305 | 126 | no false-positives |
-| grand-grand children | 37576 | 9131 | there are false positives (sample below) |
+| children | 85 | 5 |no false-positivies, almost all have wikipedia in name |
+| grand children | 1305 | 335 | no false-positives |
+| grand-grand children | 37576 | 11824 | there are false positives (sample below) |
 
 Grand-grand children false positives (in 100 sample):
 * Manchester College
@@ -154,26 +143,86 @@ Grand-grand children false positives (in 100 sample):
 **Remarks**:
 * out of 37 thousand grand-grand children 9.5 thousand are **not** filtered-out by the blacklist 
   (extended with the **stub** keyword), most of the remaining categories seem to be valid, e.g.
-  * Ruins albums
-  * 1940s American animated films
-  * Lincoln
-  * Spouses of politicians
-  * Works originally published in periodicals
-  * Populated places in Arkansas by county
-  * Anime television series by date
-  * Musicians from Sheffield
-  * Olympic competitors for Poland
-  * Limburg
-  * Soul-jazz drummers
-  * Constructed scripts
-  * People from Castlemaine, Victoria
-  * Kilkenny hurlers by club
-  * People of the Caucasian War
-  * Seychellois democracy activists
-  * 17th-century Chinese people
-  * Musicians by city
-  * Gatsibo District
 
+ * Templates for discussion
+ * User war
+ * Revolutionary movements
+  * Revolutions
+  * Social movements
+ * Albums by Slovenian artists by genre
+  * Albums by Slovenian artists
+  * Rock albums by artist nationality
+ * People of former countries
+  * Former countries
+  * People by country
+  * People by historical ethnicity
+  * People by nationality
+ * Translation Request/zh
+ * Wards of Shropshire
+  * Local government in Shropshire
+  * Politics of Shropshire
+  * Wards of England
+ * Musical groups from Helsingborg
+  * Musical groups by city in Sweden
+  * Musical groups from Skåne County
+ * Completed Translation/ja
+ * Bishops of Vercelli
+  * Italian bishops
+  * People from Vercelli
+ * Soundtracks by genre
+  * Albums by genre
+  * Soundtracks
+ * American magazines by state
+  * American magazines
+  * American media by state
+ * Kingdom of France
+  * Former countries in Europe
+  * Former kingdoms
+  * French monarchy
+ * Multi-engine aircraft
+  * Aircraft by propulsion
+ * Malawian lawyers
+  * Lawyers by nationality
+  * Malawian law
+  * Malawian people by occupation
+ * Warren County
+ * Russo-Swedish War
+ * Argentine television journalists
+  * Argentine journalists
+  * Argentine television personalities
+  * Television journalists by nationality
+ * Hungarian ballet dancers
+  * Ballet dancers by nationality
+  * Hungarian dancers
+  * Hungarian people by occupation
+ * User xmf
+ * Spotlighted
+ * Culture by nationality
+  * Culture by location
+  * Society by nationality
+ * 20th-century Anglicans
+  * 20th-century Christians
+  * 20th-century Protestants
+  * Anglicans by century
+ * Redirects from ISO 3166 codes
+  * ISO 3166
+  * Redirects from ISO codes
+  * Redirects from geocodes
+  * Redirects from systematic abbreviations
+ * Dutch queens consort
+  * Dutch royal consorts
+  * Queens consort
+ * Albion
+ * Robots by century
+  * Robotics by century
+  * Robots by date
+ * User srr
+ * Shueisha manga
+  * Manga by publisher
+  * Shueisha
+ * Films about poverty in India
+  * Films about social issues in India
+  * Poverty in India
 
 ### Wikipedia categories
 
