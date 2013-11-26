@@ -2,65 +2,60 @@
 
 |                           | count  |
 |---------------------------|-------:|
-| administrative categories | 132185 |
-| **orphaned articles**     | 210825 | 
+| administrative categories | 126994 |
+| **orphaned articles**     | 209093 | 
 | including                 |        |
-| disambiguation pages      | 187710 |
-| lists                     | 17407  |
+| disambiguation pages      | 187700 |
+| lists                     | 17243  |
 | redirects                 | 1077   |
-| **other**                 | 4631   |
+| index pages               | 1543   |
+| **other**                 | 1530   |
 
 Remarks:
 * here *orphaned articles* mean articles that doesn't have any non-administrative parent
 
 Sample of **other** orphaned articles:
 
- * [Modal window](http://en.wikipedia.org/wiki/Modal_window)
- * [Category of preordered sets](http://en.wikipedia.org/wiki/Category_of_preordered_sets)
- * [Tooltip](http://en.wikipedia.org/wiki/Tooltip)
- * [Octafluoropropane (data page)](http://en.wikipedia.org/wiki/Octafluoropropane_(data_page))
- * [Sodium chloride (data page)](http://en.wikipedia.org/wiki/Sodium_chloride_(data_page))
- * [C21H30O2](http://en.wikipedia.org/wiki/C21H30O2)
- * [Butyl bromide](http://en.wikipedia.org/wiki/Butyl_bromide)
- * [Index of Korea-related articles (V)](http://en.wikipedia.org/wiki/Index_of_Korea-related_articles_(V))
- * [WikipediaFS](http://en.wikipedia.org/wiki/WikipediaFS)
- * [Unlink](http://en.wikipedia.org/wiki/Unlink)
- * [Deoxycortisol](http://en.wikipedia.org/wiki/Deoxycortisol)
- * [Calcium chloride (data page)](http://en.wikipedia.org/wiki/Calcium_chloride_(data_page))
- * [C7H8N4O2](http://en.wikipedia.org/wiki/C7H8N4O2)
- * [Satellite knot](http://en.wikipedia.org/wiki/Satellite_knot)
- * [Aircraft on ground](http://en.wikipedia.org/wiki/Aircraft_on_ground)
- * [Auto maintenance](http://en.wikipedia.org/wiki/Auto_maintenance)
- * [Acetaldehyde (data page)](http://en.wikipedia.org/wiki/Acetaldehyde_(data_page))
- * [Brushed metal (interface)](http://en.wikipedia.org/wiki/Brushed_metal_(interface))
- * [C3H2ClF5O](http://en.wikipedia.org/wiki/C3H2ClF5O)
- * [C5H4O2](http://en.wikipedia.org/wiki/C5H4O2)
- * [C3H5](http://en.wikipedia.org/wiki/C3H5)
- * [Eilean Fraoch](http://en.wikipedia.org/wiki/Eilean_Fraoch)
- * [N2H2](http://en.wikipedia.org/wiki/N2H2)
- * [Part Eighteen of the Constitution of India](http://en.wikipedia.org/wiki/Part_Eighteen_of_the_Constitution_of_India)
- * [C8H6O](http://en.wikipedia.org/wiki/C8H6O)
- * [Trademark troll](http://en.wikipedia.org/wiki/Trademark_troll)
- * [Androstanediol](http://en.wikipedia.org/wiki/Androstanediol)
- * [C20H22O3](http://en.wikipedia.org/wiki/C20H22O3)
- * [C14H12O2](http://en.wikipedia.org/wiki/C14H12O2)
- * [C10H12N2O5](http://en.wikipedia.org/wiki/C10H12N2O5)
- * [C16H34](http://en.wikipedia.org/wiki/C16H34)
- * [C6H8O3](http://en.wikipedia.org/wiki/C6H8O3)
- * [C18H15N](http://en.wikipedia.org/wiki/C18H15N)
- * [C12H14N2O2](http://en.wikipedia.org/wiki/C12H14N2O2)
- * [C19H21NO3](http://en.wikipedia.org/wiki/C19H21NO3)
- * [C20H32O2](http://en.wikipedia.org/wiki/C20H32O2)
- * [C22H29NO2](http://en.wikipedia.org/wiki/C22H29NO2)
- * [C9H10O5](http://en.wikipedia.org/wiki/C9H10O5)
- * [C20H21NO3](http://en.wikipedia.org/wiki/C20H21NO3)
- * [C19H26O3](http://en.wikipedia.org/wiki/C19H26O3)
- * [C13H17NO](http://en.wikipedia.org/wiki/C13H17NO)
- * [C13H18N2](http://en.wikipedia.org/wiki/C13H18N2)
- * [C10H12O3](http://en.wikipedia.org/wiki/C10H12O3)
- * [C10H14N4O2](http://en.wikipedia.org/wiki/C10H14N4O2)
- * [C20H25NO](http://en.wikipedia.org/wiki/C20H25NO)
-
+ * [Wikimedia project](http://en.wikipedia.org/wiki/Wikimedia_project)
+ * [Alert dialog box](http://en.wikipedia.org/wiki/Alert_dialog_box)
+ * [Progressive disclosure](http://en.wikipedia.org/wiki/Progressive_disclosure)
+ * [Phosphoryl chloride (data page)](http://en.wikipedia.org/wiki/Phosphoryl_chloride_(data_page))
+ * [Index of Korea-related articles (I)](http://en.wikipedia.org/wiki/Index_of_Korea-related_articles_(I))
+ * [Dagger compact category](http://en.wikipedia.org/wiki/Dagger_compact_category)
+ * [List of research laboratories for machine translation](http://en.wikipedia.org/wiki/List_of_research_laboratories_for_machine_translation)
+ * [Tetrahydrofuran (data page)](http://en.wikipedia.org/wiki/Tetrahydrofuran_(data_page))
+ * [1-Hexene (data page)](http://en.wikipedia.org/wiki/1-Hexene_(data_page))
+ * [Shock Pulse Method](http://en.wikipedia.org/wiki/Shock_Pulse_Method)
+ * [Supersports](http://en.wikipedia.org/wiki/Supersports)
+ * [Code page 720](http://en.wikipedia.org/wiki/Code_page_720)
+ * [September 2009 in science](http://en.wikipedia.org/wiki/September_2009_in_science)
+ * [Family mediation](http://en.wikipedia.org/wiki/Family_mediation)
+ * [Value-driven maintenance](http://en.wikipedia.org/wiki/Value-driven_maintenance)
+ * [Asset integrity management systems](http://en.wikipedia.org/wiki/Asset_integrity_management_systems)
+ * [Wiki magic](http://en.wikipedia.org/wiki/Wiki_magic)
+ * [Annual Review of Chemical and Biomolecular Engineering](http://en.wikipedia.org/wiki/Annual_Review_of_Chemical_and_Biomolecular_Engineering)
+ * [Khatumo State](http://en.wikipedia.org/wiki/Khatumo_State)
+ * [John Ikuru](http://en.wikipedia.org/wiki/John_Ikuru)
+ * [List of Wikimedia chapters](http://en.wikipedia.org/wiki/List_of_Wikimedia_chapters)
+ * [Robert H. Goetz](http://en.wikipedia.org/wiki/Robert_H._Goetz)
+ * [Grant Road](http://en.wikipedia.org/wiki/Grant_Road)
+ * [Code page 872](http://en.wikipedia.org/wiki/Code_page_872)
+ * [WikiFactor](http://en.wikipedia.org/wiki/WikiFactor)
+ * [Pop-up notification](http://en.wikipedia.org/wiki/Pop-up_notification)
+ * [Spectrometric Oil Analysis Program](http://en.wikipedia.org/wiki/Spectrometric_Oil_Analysis_Program)
+ * [Lion Fight Promotions](http://en.wikipedia.org/wiki/Lion_Fight_Promotions)
+ * [MagellanMusic](http://en.wikipedia.org/wiki/MagellanMusic)
+ * [Broom & Groom](http://en.wikipedia.org/wiki/Broom_&_Groom)
+ * [Joy to the World (Lincoln Brewster album)](http://en.wikipedia.org/wiki/Joy_to_the_World_(Lincoln_Brewster_album))
+ * [Joan Murray (Journalist)](http://en.wikipedia.org/wiki/Joan_Murray_(Journalist))
+ * [Steve \"Lips\" Kudlow](http://en.wikipedia.org/wiki/Steve_\"Lips\"_Kudlow)
+ * [Cephalelini](http://en.wikipedia.org/wiki/Cephalelini)
+ * [Chris Guthrie (law school dean)](http://en.wikipedia.org/wiki/Chris_Guthrie_(law_school_dean))
+ * [VSK.Valasai](http://en.wikipedia.org/wiki/VSK.Valasai)
+ * [Scott Gaille](http://en.wikipedia.org/wiki/Scott_Gaille)
+ * [St. Thomas The Apostle Parish (Markham, Ontario)](http://en.wikipedia.org/wiki/St._Thomas_The_Apostle_Parish_(Markham,_Ontario))
+ * [Irinyi János Reformed School](http://en.wikipedia.org/wiki/Irinyi_János_Reformed_School)
+ 
 ### Blacklisted names
 
 ```ruby
