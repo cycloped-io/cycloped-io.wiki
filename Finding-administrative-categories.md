@@ -1,4 +1,25 @@
-## Black-listed categories
+### Blacklisting administrative categories
+
+There are at least 3 tools in Wikipedia, that indicate administrative categories:
+
+* [Wikipedia administration](http://en.wikipedia.org/wiki/Category:Wikipedia_administration) category
+* [Wikipedia categories](http://en.wikipedia.org/wiki/Category:Wikipedia_categories) category
+* [Wikipedia category](http://en.wikipedia.org/wiki/Template:Wikipedia_category) teplate
+
+To filter out the administrative categories we [use 3 methods](/structureddynamics/wikipedia-umbel/tree/master/rlp/utils/categories/mark_administrative.rb):
+
+* name pattern blacklist
+* removal of categories up-to grand-children of administrative/wikipedia categories
+* removal of categories including the "Wikipedia category" template
+
+The first stage allows for removing many categories that have only administrative function, e.g.
+containing "wiki" string. The second allows to directly get rid of contents of administrative categories.
+However we have to stop the processing on grand-children, since the following levels contain valid 
+(semantic and topic) categories. The last method allows to remove some categories that don't belong to
+the administrative categories neither contain a suspected word.
+
+
+#### Black-listed words
 
 From Ponzetto & Strube:
 
@@ -13,18 +34,7 @@ From Ponzetto & Strube:
 * articles
 * pages
 
-From SD work:
-
-* see [admin.csv file](structureddynamics/wikipedia-umbel/blob/master/SD-UMBEL-Wikipedia-Mappings/2-Clean/Files/admin.txt) - manually produced file, not up-to-date
-
-Administrative categories:
-
-* see [description](http://en.wikipedia.org/wiki/Wikipedia:PROJCATS#Non-article_and_maintenance_categories) on Wikipedia
-
-The *Wikipedia administration* category have only a small set of child categories (around 80) and only a bit
-larger set of grand-children (around 1000). On the other hand grand-grand children contain categories that
-should not be black listed (see [results](rejected-category-statistics-2013) for examples).
-Thus we used the *Wikipedia administration* category only to extend our list of black-listed words
+Our recent findings:
 
 * sockpuppets
 * wiki - universal match
@@ -37,4 +47,14 @@ Thus we used the *Wikipedia administration* category only to extend our list of 
 * translation
 * disambig
 * links
-* references
+
+SD previous work:
+
+* see [admin.csv file](structureddynamics/wikipedia-umbel/blob/master/SD-UMBEL-Wikipedia-Mappings/2-Clean/Files/admin.txt) - manually produced file, not up-to-date
+
+The lists of blacklisted words are split into three groups:
+* [universal match](/structureddynamics/wikipedia-umbel/rlp/data/categories/universal_match.txt)
+* [prefix match]()
+* [strict match]()
+
+They are combined into one regular expression and all categories are marked in one pass.
