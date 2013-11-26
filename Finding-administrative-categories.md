@@ -74,7 +74,7 @@ marked. It is assumed that the grand-grand children will be rejected by the word
 
 ### Wikipedia administrative template
 
-TODO
+All categories including template *Wikipedia administration* are marked as administrative categories.
 
 ### Results
 
