@@ -1,5 +1,3 @@
-### Blacklisting administrative categories
-
 There are at least 3 tools in Wikipedia, that indicate administrative categories:
 
 * [Wikipedia administration](http://en.wikipedia.org/wiki/Category:Wikipedia_administration) category
@@ -21,7 +19,7 @@ the administrative categories neither contain a suspected word.
 The [rlp/utils/categories/mark_administrative.rb](/structureddynamics/wikipedia-umbel/blob/master/rlp/utils/categories/mark_administrative.rb) script is used to find the administrative categories.
 
 
-#### Black-listed words
+### Black-listed words
 
 From Ponzetto & Strube:
 
@@ -62,7 +60,7 @@ The lists of blacklisted words are split into three groups:
 They are combined into one regular expression and all categories are marked in one pass. 
 The lists contain regular expressions which are the wrapped into appropriate markers (e.g. `\b`).
 
-#### Wikipedia administrative categories
+### Wikipedia administrative categories
 
 Children and grand-children (with some [exceptions](/structureddynamics/wikipedia-umbel/blob/master/rlp/data/categories/whitelist.txt)) of the following categories:
 * Wikipedia administration
@@ -71,9 +69,10 @@ Children and grand-children (with some [exceptions](/structureddynamics/wikipedi
 are marked as administrative. Grand-grand children are usually not administrative, so they are not
 marked. It is assumed that the grand-grand children will be rejected by the word blacklist.
 
-#### Wikipedia administrative template
+### Wikipedia administrative template
 
+TODO
 
-#### Results
+### Results
 
 The [detailed results](rejected-categories-from-2013) are presented on a separate wiki page.
