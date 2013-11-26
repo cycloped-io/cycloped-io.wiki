@@ -50,10 +50,10 @@ Our recent findings:
 
 SD previous work:
 
-* see [admin.csv file](structureddynamics/wikipedia-umbel/blob/master/SD-UMBEL-Wikipedia-Mappings/2-Clean/Files/admin.txt) - manually produced file, not up-to-date
+* see [admin.csv file](/structureddynamics/wikipedia-umbel/blob/master/SD-UMBEL-Wikipedia-Mappings/2-Clean/Files/admin.txt) - manually produced file, not up-to-date
 
 The lists of blacklisted words are split into three groups:
-* [universal match](/structureddynamics/wikipedia-umbel/rlp/data/categories/universal_match.txt)
+* [universal match](/structureddynamics/wikipedia-umbel/blob/master/rlp/data/categories/universal_match.txt)
 * [prefix match]()
 * [strict match]()
 
