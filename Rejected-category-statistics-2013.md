@@ -66,7 +66,7 @@ Sample of **other** orphaned articles:
 ```ruby
 universal_match = File.readlines("data/categories/universal_match.txt").map(&:chomp)
 prefix_match = File.readlines("data/categories/prefix_match.txt").map(&:chomp)
-strict_match = prefix_match = File.readlines("data/categories/strict_match.txt").map(&:chomp)
+strict_match = File.readlines("data/categories/strict_match.txt").map(&:chomp)
 blacklist = /#{universal_match * "|"}|(\b(#{prefix_match * "|"}))|(\b(#{strict_match * "|"})\b)/i
 categories = Category.select{|c| c.name =~ blacklist }
 categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.count == 1 ? 1 : 0 ) } }
@@ -116,11 +116,13 @@ children[2] = children[1].inject([]){|s,c| s + c.children.to_a }
   puts not_rejected.size
   not_rejected.sample(30).each do |category| 
     puts " * #{category.name}"
+=begin
     category.parents.each do |parent| 
       next if(admin == parent || children[0].include?(parent) || children[1].include?(parent))
       next if(parent.name =~ blacklist)
       puts "   * #{parent.name}"
     end
+=end
   end
 end
 ```
@@ -128,8 +130,8 @@ end
 | relationship | count | not blacklisted | remarks |
 |--------------|------:|----------------:|---------|
 | children | 85 | 5 |no false-positivies, almost all have wikipedia in name |
-| grand children | 1305 | 335 | no false-positives |
-| grand-grand children | 37576 | 11824 | there are false positives (sample below) |
+| grand children | 1305 | 203 | no false-positives |
+| grand-grand children | 37576 | 9549 | there are false positives (sample below) |
 
 Grand-grand children false positives (in 100 sample):
 * Manchester College
@@ -144,90 +146,36 @@ Grand-grand children false positives (in 100 sample):
 * out of 37 thousand grand-grand children 9.5 thousand are **not** filtered-out by the blacklist 
   (extended with the **stub** keyword), most of the remaining categories seem to be valid, e.g.
 
- * Soviet culture by 
-   * Soviet culture
- * Use mdy dates from January 2011
-   * Monthly clean up category (Use mdy dates) counter
-   * Monthly clean up category counter
- * Non-English user warning templates
- * Comics redirects
- * Libraries in the United States by county
-   * Buildings and structures in the United States by county
-   * Libraries in the United States
- * American Foursquare architecture by state
-   * American Foursquare architecture
-   * American architectural styles by state
- * Buddhism in the United States by state
-   * American culture by state
-   * Buddhism in the United States
-   * Religion in the United States by state
- * Populated places in Layyah District
-   * Layyah District
-   * Populated places in Punjab, Pakistan
- * Mammals of Hong Kong
-   * Fauna of Hong Kong
-   * Mammals by country
-   * Mammals of Asia
-   * Mammals of China
- * Austrian voice actresses
-   * Austrian actresses
-   * Austrian voice actors
-   * Voice actresses by nationality
- * Submissions by Doncram ready for review
- * Women writers
-   * Literature by women
-   * Women and the arts
-   * Women by occupation
-   * Writers
- * User gcf
- * Imperial Russian civil servants
-   * Imperial Russian people by occupation
-   * Russian civil servants
- * User sr
- * Olympic competitors for Uzbekistan
-   * Olympic competitors by country
-   * Uzbekistan at the Olympics
-   * Uzbekistani sportspeople
- * Bridges in Africa
-   * Bridges by continent
-   * Buildings and structures in Africa
-   * Transport in Africa
- * Military utility aircraft 1960–1969
-   * Military aircraft 1960–1969
-   * Military utility aircraft
- * Kamiyama, Tokushima
-   * Towns in Tokushima Prefecture
- * User bcl
- * Filipino nurses
-   * Filipino people by occupation
-   * Nurses by nationality
- * AfC submissions declined as non-notable web content
-   * Declined AfC submissions
- * Criminals from Connecticut
-   * American criminals by state
-   * Connecticut law
-   * Crime in Connecticut
-   * History of Connecticut
-   * People from Connecticut
-   * People from Connecticut by occupation
- * Experimental aircraft 1960–1969
-   * Aircraft 1960–1969
-   * Experimental aircraft by era
- * Space program templates
-   * Astronomy templates
-   * Space programs
-   * Spaceflight templates
-   * Technology and applied science templates
- * Bungalow architecture by state
-   * American architectural styles by state
-   * Bungalow architecture in the United States
- * Use dmy dates from November 2010
-   * Monthly clean up category (Use dmy dates) counter
-   * Monthly clean up category counter
- * Mountains by continent
-   * Geography by continent
-   * Mountain ranges by continent
-   * Mountains
+ * EPs by record label
+ * Albums by Namibian artists by genre
+ * Soviet child actresses
+ * Olympic competitors for the Gambia
+ * 17th-century Jewish physicians
+ * Europe-centric
+ * World War II ships of the Republic of Ireland
+ * Apartment buildings in the United States
+ * American state court judges
+ * NPOV disputes from October 2009
+ * Attempted de-orphan from August 2013
+ * Romanian-Serbs
+ * United States case law
+ * Portuguese drama films
+ * Swedish democracy activists
+ * Down Gaelic footballers by club
+ * Cuban educators
+ * Pakistani nurses
+ * Lviv Polytechnic
+ * Battles of the Russo-Swedish War
+ * Albums by Uruguayan artists by genre
+ * Cities in Alaska by borough
+ * Albums by artist nationality
+ * People by city in Arizona
+ * Economies by country and city
+ * Accuracy disputes from August 2009
+ * Olympic competitors for Germany
+ * Futabasha manga
+ * Observation towers in Sweden
+ * By-elections to the Parliament of the United Kingdom
 
 ### Wikipedia categories
 
