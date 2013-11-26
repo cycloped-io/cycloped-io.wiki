@@ -2,65 +2,74 @@
 
 |                           | count  |
 |---------------------------|-------:|
-| administrative categories | 126994 |
-| **orphaned articles**     | 209093 | 
+| administrative categories | 123729 |
+| stub categories           | 14668  |
+| **orphaned articles**     | 208755 | 
 | including                 |        |
-| disambiguation pages      | 187700 |
-| lists                     | 17243  |
+| disambiguation pages      | 187697 |
+| lists                     | 17230  |
 | redirects                 | 1077   |
 | index pages (index of, set index) | 1596   |
 | data pages                | 130    |
-| **other**                 | 1530   |
+| **other**                 | 1025   |
 
 Remarks:
 * here *orphaned articles* mean articles that doesn't have any non-administrative parent
 
 Sample of **other** orphaned articles:
 
- * [Code page 866](http://en.wikipedia.org/wiki/Code_page_866)
- * [List of user interface markup languages](http://en.wikipedia.org/wiki/List_of_user_interface_markup_languages)
- * [507th Maintenance Company](http://en.wikipedia.org/wiki/507th_Maintenance_Company)
- * [Isabel le Despenser](http://en.wikipedia.org/wiki/Isabel_le_Despenser)
- * [Voice user interface](http://en.wikipedia.org/wiki/Voice_user_interface)
- * [User interface management systems](http://en.wikipedia.org/wiki/User_interface_management_systems)
- * [Translational medicine](http://en.wikipedia.org/wiki/Translational_medicine)
- * [Small set (category theory)](http://en.wikipedia.org/wiki/Small_set_(category_theory))
- * [GUIdancer](http://en.wikipedia.org/wiki/GUIdancer)
- * [Complementizer](http://en.wikipedia.org/wiki/Complementizer)
- * [Crossing-based interface](http://en.wikipedia.org/wiki/Crossing-based_interface)
- * [Conflict management style](http://en.wikipedia.org/wiki/Conflict_management_style)
- * [RLUG](http://en.wikipedia.org/wiki/RLUG)
- * [Maintenance testing](http://en.wikipedia.org/wiki/Maintenance_testing)
- * [WikipediaFS](http://en.wikipedia.org/wiki/WikipediaFS)
- * [Table of keyboard shortcuts](http://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts)
- * [Minjur](http://en.wikipedia.org/wiki/Minjur)
- * [Unlink](http://en.wikipedia.org/wiki/Unlink)
- * [Graphical user interface elements](http://en.wikipedia.org/wiki/Graphical_user_interface_elements)
- * [Carreiras (Portalegre)](http://en.wikipedia.org/wiki/Carreiras_(Portalegre))
- * [Satellite knot](http://en.wikipedia.org/wiki/Satellite_knot)
- * [Fullo](http://en.wikipedia.org/wiki/Fullo)
- * [Pen computing](http://en.wikipedia.org/wiki/Pen_computing)
- * [CrossFit](http://en.wikipedia.org/wiki/CrossFit)
- * [Peninsula Conflict Resolution Center](http://en.wikipedia.org/wiki/Peninsula_Conflict_Resolution_Center)
- * [Heart Beat Rock](http://en.wikipedia.org/wiki/Heart_Beat_Rock)
- * [Ben Sira](http://en.wikipedia.org/wiki/Ben_Sira)
- * [Part Seventeen of the Constitution of India](http://en.wikipedia.org/wiki/Part_Seventeen_of_the_Constitution_of_India)
- * [Part Eighteen of the Constitution of India](http://en.wikipedia.org/wiki/Part_Eighteen_of_the_Constitution_of_India)
- * [List of superhero film and television series by lengths](http://en.wikipedia.org/wiki/List_of_superhero_film_and_television_series_by_lengths)
- * [Red5](http://en.wikipedia.org/wiki/Red5)
- * [Eurochicago.com](http://en.wikipedia.org/wiki/Eurochicago.com)
- * [Flagged revisions](http://en.wikipedia.org/wiki/Flagged_revisions)
- * [PHP Quebec](http://en.wikipedia.org/wiki/PHP_Quebec)
- * [April 2009 in science](http://en.wikipedia.org/wiki/April_2009_in_science)
- * [Group E Series Production Touring Cars](http://en.wikipedia.org/wiki/Group_E_Series_Production_Touring_Cars)
- * [Compare download](http://en.wikipedia.org/wiki/Compare_download)
- * [Community interpreting](http://en.wikipedia.org/wiki/Community_interpreting)
- * [Soundtrack for a Generation](http://en.wikipedia.org/wiki/Soundtrack_for_a_Generation)
- * [French bowline](http://en.wikipedia.org/wiki/French_bowline)
- * [Integrity Management Plan](http://en.wikipedia.org/wiki/Integrity_Management_Plan)
- * [TermWiki](http://en.wikipedia.org/wiki/TermWiki)
+ * [Grammy Award for Best Performance by a Vocal Group or Chorus](http://en.wikipedia.org/wiki/Grammy_Award_for_Best_Performance_by_a_Vocal_Group_or_Chorus)     [6/1809]
+ * [Grammy Award for Best Male Rap Solo Performance](http://en.wikipedia.org/wiki/Grammy_Award_for_Best_Male_Rap_Solo_Performance)
+ * [Five Races Under One Union](http://en.wikipedia.org/wiki/Five_Races_Under_One_Union)
+ * [Code page 862](http://en.wikipedia.org/wiki/Code_page_862)
+ * [Todd Clark](http://en.wikipedia.org/wiki/Todd_Clark)
+ * [EBCDIC 1047](http://en.wikipedia.org/wiki/EBCDIC_1047)
+ * [VHD (file format)](http://en.wikipedia.org/wiki/VHD_(file_format))
+ * [Yellow Pages Singapore](http://en.wikipedia.org/wiki/Yellow_Pages_Singapore)
+ * [Post-traumatic embitterment disorder](http://en.wikipedia.org/wiki/Post-traumatic_embitterment_disorder)
+ * [Forrester Creations](http://en.wikipedia.org/wiki/Forrester_Creations)
+ * [Jippii](http://en.wikipedia.org/wiki/Jippii)
  * [China Railways CRH6](http://en.wikipedia.org/wiki/China_Railways_CRH6)
- * [Domestication and foreignization](http://en.wikipedia.org/wiki/Domestication_and_foreignization)
+ * [23rd Field Artillery Regiment (United States)](http://en.wikipedia.org/wiki/23rd_Field_Artillery_Regiment_(United_States))
+ * [188th Antiaircraft Artillery Battalion (United States)](http://en.wikipedia.org/wiki/188th_Antiaircraft_Artillery_Battalion_(United_States))
+ * [Arlington P. Van Dyke](http://en.wikipedia.org/wiki/Arlington_P._Van_Dyke)
+ * [Article 18 of the European Convention on Human Rights](http://en.wikipedia.org/wiki/Article_18_of_the_European_Convention_on_Human_Rights)
+ * [Edinburgh College Students' Association](http://en.wikipedia.org/wiki/Edinburgh_College_Students'_Association)
+ * [Ajnuj](http://en.wikipedia.org/wiki/Ajnuj)
+ * [Normalized Compression Distance](http://en.wikipedia.org/wiki/Normalized_Compression_Distance)
+ * [American Corporate Partners](http://en.wikipedia.org/wiki/American_Corporate_Partners)
+ * [Mangrove Capital Partners](http://en.wikipedia.org/wiki/Mangrove_Capital_Partners)
+ * [Blitz (Alamo Comics)](http://en.wikipedia.org/wiki/Blitz_(Alamo_Comics))
+ * [AtomPark](http://en.wikipedia.org/wiki/AtomPark)
+ * [Generalized Epidemic Mean-Field Model](http://en.wikipedia.org/wiki/Generalized_Epidemic_Mean-Field_Model)
+ * [Taxware](http://en.wikipedia.org/wiki/Taxware)
+ * [Killing of Felani](http://en.wikipedia.org/wiki/Killing_of_Felani)
+ * [Nassau Royale](http://en.wikipedia.org/wiki/Nassau_Royale)
+ * [Tatva Kundalini](http://en.wikipedia.org/wiki/Tatva_Kundalini)
+ * [Rumbai](http://en.wikipedia.org/wiki/Rumbai)
+ * [Wendy Gaynor](http://en.wikipedia.org/wiki/Wendy_Gaynor)
+ * [London Bread (album)](http://en.wikipedia.org/wiki/London_Bread_(album))
+ * [List of Dragon Drive characters](http://en.wikipedia.org/wiki/List_of_Dragon_Drive_characters)
+ * [Biathlon at the 1988 Winter Olympics – Relay](http://en.wikipedia.org/wiki/Biathlon_at_the_1988_Winter_Olympics_–_Relay)
+ * [Jonas Olsson (music producer)](http://en.wikipedia.org/wiki/Jonas_Olsson_(music_producer))
+ * [Ken Frieden](http://en.wikipedia.org/wiki/Ken_Frieden)
+ * [Ron Burton(Dallas Cowboys)](http://en.wikipedia.org/wiki/Ron_Burton(Dallas_Cowboys))
+ * [Fusion (ARCTIC components)](http://en.wikipedia.org/wiki/Fusion_(ARCTIC_comp 
+ * [Jitu Shivhare](http://en.wikipedia.org/wiki/Jitu_Shivhare)
+ * [Margarita (Master and Margarita)](http://en.wikipedia.org/wiki/Margarita_(Master_and_Margarita))
+ * [HighestIncome](http://en.wikipedia.org/wiki/HighestIncome)
+ * [Taste of the Kingsway](http://en.wikipedia.org/wiki/Taste_of_the_Kingsway)
+ * [Michi Takahashi](http://en.wikipedia.org/wiki/Michi_Takahashi)
+ * [Ramayya Vasthavayya (soundtrack)](http://en.wikipedia.org/wiki/Ramayya_Vasthavayya_(soundtrack))
+onents))
+ * [WWE Survivor Series (2013)](http://en.wikipedia.org/wiki/WWE_Survivor_Series_(2013))
+ * [Gonna Make It (TV series)](http://en.wikipedia.org/wiki/Gonna_Make_It_(TV_series))
+ * [Vienna Film Commission](http://en.wikipedia.org/wiki/Vienna_Film_Commission)
+ * [Brij Behari Lal Butail](http://en.wikipedia.org/wiki/Brij_Behari_Lal_Butail)
+ * [Charles L. Glaser](http://en.wikipedia.org/wiki/Charles_L._Glaser)
+ * [Mario telò](http://en.wikipedia.org/wiki/Mario_telò)
+ * [Alexandra Madar](http://en.wikipedia.org/wiki/Alexandra_Madar)
+
  
 ### Blacklisted names
 
