@@ -254,3 +254,7 @@ end
 | [User templates by location](http://en.wikiepdia.org/wiki/Category:User templates by location) | 401 |
 | [Album covers by recording artist](http://en.wikiepdia.org/wiki/Category:Album covers by recording artist) | 355 |
 | [Comics images by artist](http://en.wikiepdia.org/wiki/Category:Comics images by artist) | 351 |
+
+**Remarks**: 
+* most of these categories are filtered out by blacklisted words (templates/articles/categories)
+
