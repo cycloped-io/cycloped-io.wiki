@@ -160,7 +160,7 @@ Grand-grand children false positives (in 100 sample):
  * Special-purpose aircraft 1990–1999
  * Fictional pedophiles
  * Thunder Bay Thunder Cats players
- * Use Jamaican English
+ * *Use Jamaican English*
  * AOL shared proxies
  * Croatian female athletes
  * Populated places in Zakarpattia Oblast
@@ -168,7 +168,7 @@ Grand-grand children false positives (in 100 sample):
  * LGBT-related media in Spain
  * 12th-century novelists
  * Robots by year
- * Monthly clean up category counter
+ * *Monthly clean up category counter*
  * Bilateral trading relationships
  * Government of Texas
  * Companies based in New Mexico by city
@@ -176,6 +176,9 @@ Grand-grand children false positives (in 100 sample):
  * Country music albums
  * Albums by Algerian artists by genre
 
+**Remarks**:
+* we leave *use* and *category* words - they are popular enough to appear in many regular
+  categories
 
 ### Wikipedia categories
 
