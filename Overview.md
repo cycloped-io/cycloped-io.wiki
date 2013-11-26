@@ -5,7 +5,7 @@ The aim of this project is providing classification for Wikipedia articles. This
 ## Data extraction
 
 In order to achieve the above goal, the Wikipedia data has to be properly processed. There are many sources of classification information in Wikipedia articles. But there are also many projects aimed at extraction of the relevant data:
-* [Wikipedia dumps]
+* [[Wikipedia dumps]]
 * [Wikipedia Miner](http://wikipedia-miner.cms.waikato.ac.nz)
 * [DBpedia extraction framework](/dbpedia/dbpedia)
 * [YAGO extraction framework] - probably not available for public
@@ -13,7 +13,7 @@ In order to achieve the above goal, the Wikipedia data has to be properly proces
 * [wmlib](https://pypi.python.org/pypi/mwlib)
 * [Wikidata](http://www.wikidata.org/wiki/Wikidata:Main_Page) (this does not allow for extraction, but stores the Wikipedia-relevant data in structured format)
 
-We use [Wikipedia dumps] as our primary data source. The data in Wikipedia SQL files is most up-to-data
+We use [[Wikipedia dumps]] as our primary data source. The data in Wikipedia SQL files is most up-to-data
 and some of the important links (e.g. between articles and categories) are only directly present in
 SQL dumps. We extract the data using our [own SQL parser](structureddynamics/wikipedia-umbel/tree/master/sql-parser) and then feed the results into Ruby Object Database.
 
@@ -22,7 +22,7 @@ as supplementary source of information, especially about stats concerning link u
 
 ## Wikipedia categories
 
-Wikipedia categories seem to be the most promising source for the semantic classification. The well known assumption about them (credits to Suchanek) is that if their head is in plural, they are **semantic categories**, i.e. they are good indicators of the type of entity, that is described in the Wikipedia article. So one of the task related to classification is detection of category heads, together with their modifiers, in order to identify the most important information that is carried by the category.
+[[Wikipedia categories]] seem to be the most promising source for the semantic classification. The well known assumption about them (credits to Suchanek) is that if their head is in plural, they are **semantic categories**, i.e. they are good indicators of the type of entity, that is described in the Wikipedia article. So one of the task related to classification is detection of category heads, together with their modifiers, in order to identify the most important information that is carried by the category.
 
 On the other hand, there are many categories, that do not provide information on the type of the entity. First of all, there are **topic categories**, which only indicate some semantic relation (but not isa, neither genls) that might exist between the entity and the category. They are valuable for finding relevant information in Wikipedia, but are not used to classify the article. 
 
