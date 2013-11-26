@@ -1,5 +1,6 @@
 Detailed information about Wikipedia categories processing
 
-* [[category pre-processing]]
+* [[finding administrative categories]]
+* [[category name simplification]]
 * [[category syntax]]
 * [[category parsing]]
