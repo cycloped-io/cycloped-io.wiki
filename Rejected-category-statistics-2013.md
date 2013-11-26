@@ -119,7 +119,7 @@ children[2] = children[1].inject([]){|s,c| s + c.children.to_a }
     category.parents.each do |parent| 
       next if(admin == parent || children[0].include?(parent) || children[1].include?(parent))
       next if(parent.name =~ blacklist)
-      puts "  * #{parent.name}"
+      puts "   * #{parent.name}"
     end
   end
 end
@@ -144,85 +144,90 @@ Grand-grand children false positives (in 100 sample):
 * out of 37 thousand grand-grand children 9.5 thousand are **not** filtered-out by the blacklist 
   (extended with the **stub** keyword), most of the remaining categories seem to be valid, e.g.
 
- * Templates for discussion
- * User war
- * Revolutionary movements
-  * Revolutions
-  * Social movements
- * Albums by Slovenian artists by genre
-  * Albums by Slovenian artists
-  * Rock albums by artist nationality
- * People of former countries
-  * Former countries
-  * People by country
-  * People by historical ethnicity
-  * People by nationality
- * Translation Request/zh
- * Wards of Shropshire
-  * Local government in Shropshire
-  * Politics of Shropshire
-  * Wards of England
- * Musical groups from Helsingborg
-  * Musical groups by city in Sweden
-  * Musical groups from Skåne County
- * Completed Translation/ja
- * Bishops of Vercelli
-  * Italian bishops
-  * People from Vercelli
- * Soundtracks by genre
-  * Albums by genre
-  * Soundtracks
- * American magazines by state
-  * American magazines
-  * American media by state
- * Kingdom of France
-  * Former countries in Europe
-  * Former kingdoms
-  * French monarchy
- * Multi-engine aircraft
-  * Aircraft by propulsion
- * Malawian lawyers
-  * Lawyers by nationality
-  * Malawian law
-  * Malawian people by occupation
- * Warren County
- * Russo-Swedish War
- * Argentine television journalists
-  * Argentine journalists
-  * Argentine television personalities
-  * Television journalists by nationality
- * Hungarian ballet dancers
-  * Ballet dancers by nationality
-  * Hungarian dancers
-  * Hungarian people by occupation
- * User xmf
- * Spotlighted
- * Culture by nationality
-  * Culture by location
-  * Society by nationality
- * 20th-century Anglicans
-  * 20th-century Christians
-  * 20th-century Protestants
-  * Anglicans by century
- * Redirects from ISO 3166 codes
-  * ISO 3166
-  * Redirects from ISO codes
-  * Redirects from geocodes
-  * Redirects from systematic abbreviations
- * Dutch queens consort
-  * Dutch royal consorts
-  * Queens consort
- * Albion
- * Robots by century
-  * Robotics by century
-  * Robots by date
- * User srr
- * Shueisha manga
-  * Manga by publisher
-  * Shueisha
- * Films about poverty in India
-  * Films about social issues in India
-  * Poverty in India
+ * Soviet culture by 
+   * Soviet culture
+ * Use mdy dates from January 2011
+   * Monthly clean up category (Use mdy dates) counter
+   * Monthly clean up category counter
+ * Non-English user warning templates
+ * Comics redirects
+ * Libraries in the United States by county
+   * Buildings and structures in the United States by county
+   * Libraries in the United States
+ * American Foursquare architecture by state
+   * American Foursquare architecture
+   * American architectural styles by state
+ * Buddhism in the United States by state
+   * American culture by state
+   * Buddhism in the United States
+   * Religion in the United States by state
+ * Populated places in Layyah District
+   * Layyah District
+   * Populated places in Punjab, Pakistan
+ * Mammals of Hong Kong
+   * Fauna of Hong Kong
+   * Mammals by country
+   * Mammals of Asia
+   * Mammals of China
+ * Austrian voice actresses
+   * Austrian actresses
+   * Austrian voice actors
+   * Voice actresses by nationality
+ * Submissions by Doncram ready for review
+ * Women writers
+   * Literature by women
+   * Women and the arts
+   * Women by occupation
+   * Writers
+ * User gcf
+ * Imperial Russian civil servants
+   * Imperial Russian people by occupation
+   * Russian civil servants
+ * User sr
+ * Olympic competitors for Uzbekistan
+   * Olympic competitors by country
+   * Uzbekistan at the Olympics
+   * Uzbekistani sportspeople
+ * Bridges in Africa
+   * Bridges by continent
+   * Buildings and structures in Africa
+   * Transport in Africa
+ * Military utility aircraft 1960–1969
+   * Military aircraft 1960–1969
+   * Military utility aircraft
+ * Kamiyama, Tokushima
+   * Towns in Tokushima Prefecture
+ * User bcl
+ * Filipino nurses
+   * Filipino people by occupation
+   * Nurses by nationality
+ * AfC submissions declined as non-notable web content
+   * Declined AfC submissions
+ * Criminals from Connecticut
+   * American criminals by state
+   * Connecticut law
+   * Crime in Connecticut
+   * History of Connecticut
+   * People from Connecticut
+   * People from Connecticut by occupation
+ * Experimental aircraft 1960–1969
+   * Aircraft 1960–1969
+   * Experimental aircraft by era
+ * Space program templates
+   * Astronomy templates
+   * Space programs
+   * Spaceflight templates
+   * Technology and applied science templates
+ * Bungalow architecture by state
+   * American architectural styles by state
+   * Bungalow architecture in the United States
+ * Use dmy dates from November 2010
+   * Monthly clean up category (Use dmy dates) counter
+   * Monthly clean up category counter
+ * Mountains by continent
+   * Geography by continent
+   * Mountain ranges by continent
+   * Mountains
 
 ### Wikipedia categories
 
