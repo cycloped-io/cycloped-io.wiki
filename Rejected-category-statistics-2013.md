@@ -101,7 +101,7 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 | links         | 568 | 7 | |
 | references    | 379 | 8 | |
 | infobox       | 1369 | 7 | |
-| **combined**  | **129382** | 8026 | some black-listed words give overlapping category sets, computed for final black-list|
+| **combined**  | **129382** | 8026 | some black-listed words give overlapping category sets|
 
 Remarks:
 * here *orphaned articles* mean articles that have only 1 parent, which is blacklisted
