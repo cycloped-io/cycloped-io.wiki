@@ -32,28 +32,8 @@ There are also categories that are only relevant for the Wikipedia maintenance p
 
 During the pre-processing of categories we:
 
-* blacklist administrative categories
+* [blacklist administrative categories](finding administrative categories)
 * simplify categories that contain prepositions and commas
-
-#### Blacklisting administrative categories
-
-There are at least 3 tools in Wikipedia, that indicate administrative categories:
-
-* [Wikipedia administration](http://en.wikipedia.org/wiki/Category:Wikipedia_administration) category
-* [Wikipedia categories](http://en.wikipedia.org/wiki/Category:Wikipedia_categories) category
-* [Wikipedia category](http://en.wikipedia.org/wiki/Template:Wikipedia_category) teplate
-
-To filter out the administrative categories we [use 3 methods](/structureddynamics/wikipedia-umbel/tree/master/rlp/utils/categories/mark_administrative.rb):
-
-* name pattern blacklist
-* removal of categories up-to grand-children of administrative/wikipedia categories
-* removal of categories including the "Wikipedia category" template
-
-The first stage allows for removing many categories that have only administrative function, e.g.
-containing "wiki" string. The second allows to directly get rid of contents of administrative categories.
-However we have to stop the processing on grand-children, since the following levels contain valid 
-(semantic and topic) categories. The last method allows to remove some categories that don't belong to
-the administrative categories neither contain a suspected word.
 
 The [results](Rejected-category-statistics-2013) are as follows:
 
