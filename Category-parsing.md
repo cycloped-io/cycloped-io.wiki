@@ -145,6 +145,6 @@ We performed statistics about all syntactic trees. Top 10:
 However there is 28426 different trees. First 100 covers 66% category names.
 
 Statistics in ODS format:
-* [All trees](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/tree_stats_all.ods?raw=true)
-* [Trees classified as postive](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/tree_stats_ok.ods?raw=true)
-* [Trees classified as negative](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/tree_stats_error.ods?raw=true)
+* [All trees](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/data/tree_stats_all.csv?raw=true)
+* [Trees classified as postive](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/data/tree_stats_ok.csv?raw=true)
+* [Trees classified as negative](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/data/tree_stats_error.csv?raw=true)
