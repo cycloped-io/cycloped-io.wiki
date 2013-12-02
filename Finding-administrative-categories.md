@@ -61,7 +61,7 @@ These lists were produced using the following data
 #### SD previous work
 
 * [admin.csv](/structureddynamics/wikipedia-umbel/blob/master/SD-UMBEL-Wikipedia-Mappings/2-Clean/Files/admin.txt) - manually produced black list of names
-* [cat_admin.csv](/structureddynamics/wikipedia-umbel/blob/master/SD-UMBEL-Wikipedia-Mappings/2-Clean/Files/cat_admin.txt) - list of detected admin categories
+* [cat_admin.csv](/structureddynamics/wikipedia-umbel/blob/master/SD-UMBEL-Wikipedia-Mappings/2-Clean/Files/cat_admin.csv) - list of detected admin categories
 
 ### Wikipedia administrative categories
 
