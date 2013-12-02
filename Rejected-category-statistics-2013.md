@@ -94,6 +94,8 @@ categories.inject(0){|s,c| s + c.concepts.inject(0){|s,a| s + (a.categories.coun
 | links         | 568 | 7 | not blacklisted, few categories |
 | references    | 379 | 8 | not blacklisted, few categories |
 | infobox       | 1369 | 7 | |
+| -Class        | 38101 | | filtered out by articles black-word |
+| -importance   | 15344 | |  filtered out by articles black-word |
 | **combined**  | **129382** | 8026 | some black-listed words give overlapping category sets|
 
 Remarks:
