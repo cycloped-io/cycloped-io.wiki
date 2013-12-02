@@ -78,4 +78,8 @@ All categories including template *Wikipedia administration* are marked as admin
 
 ### Results
 
-The [detailed results](rejected-category-statistics-2013) are presented on a separate wiki page.
+The [detailed statistics](rejected-category-statistics-2013) are presented on a separate wiki page.
+
+Files to download:
+* [administrative categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/administrative.csv.gz)
+* [stub categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/stubs.csv.gz)
