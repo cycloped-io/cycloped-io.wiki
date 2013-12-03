@@ -63,6 +63,13 @@ These lists were produced using the following data
 * [admin.csv](/structureddynamics/wikipedia-umbel/blob/master/SD-UMBEL-Wikipedia-Mappings/2-Clean/Files/admin.txt) - manually produced black list of names
 * [cat_admin.csv](/structureddynamics/wikipedia-umbel/blob/master/SD-UMBEL-Wikipedia-Mappings/2-Clean/Files/cat_admin.csv) - list of detected admin categories
 
+When confronted with our present approach, there were only **195 categories** that were **previously** 
+marked as administrative
+but not marked by our current algorithm. This number excludes **defunct** categories, since they
+convey meaning and many articles would be orphaned if that word was included. What is more
+some of the previously blacklisted categories (e.g. User interface builders, Translation associations)
+were valid categories.
+
 ### Wikipedia administrative categories
 
 Children and grand-children (with some [exceptions](/structureddynamics/wikipedia-umbel/blob/master/rlp/data/categories/whitelist.txt)) of the following categories:
