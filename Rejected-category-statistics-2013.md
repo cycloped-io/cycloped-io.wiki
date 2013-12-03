@@ -2,7 +2,7 @@
 
 |                           | count  |
 |---------------------------|-------:|
-| administrative categories | 123723 |
+| administrative categories | 128245 |
 | stub categories           | 14668  |
 | **orphaned articles**     | 208717 | 
 | including                 |        |
