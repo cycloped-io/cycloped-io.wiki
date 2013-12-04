@@ -78,10 +78,11 @@ marked. It is assumed that the grand-grand children will be rejected by the word
 
 All categories including template *Wikipedia administration* are marked as administrative categories.
 
-### Results
+### Statistics
 
 The [detailed statistics](rejected-category-statistics-2013) are presented on a separate wiki page.
 
-Files to download:
+### Download
+
 * [administrative categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/administrative.csv.gz)
 * [stub categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/stubs.csv.gz)
