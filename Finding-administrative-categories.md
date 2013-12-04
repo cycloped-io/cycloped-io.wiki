@@ -27,11 +27,11 @@ The lists of blacklisted words are split into three groups:
 * [strict match](/structureddynamics/wikipedia-umbel/blob/master/rlp/data/categories/strict_match.txt)
 
 They are combined into one regular expression and all categories are marked in one pass. 
-The lists contain regular expressions which are the wrapped into appropriate markers (e.g. `\b`).
+The lists contain regular expressions which are wrapped into appropriate markers (e.g. `\b`).
 
 These lists were produced using the following data
 
-#### From Ponzetto & Strube
+#### Ponzetto & Strube
 
 * wikipedia
 * wikiprojects
