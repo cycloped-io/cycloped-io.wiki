@@ -49,14 +49,9 @@ These lists were produced using the following data
 * sockpuppets
 * wiki - universal match
 * redirects
-* reviews
-* navigation
-* list
+* navigational boxes
 * images
-* maintenance
-* translation
 * disambig
-* links
 
 #### SD previous work
 
