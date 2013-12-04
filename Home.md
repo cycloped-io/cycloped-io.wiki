@@ -12,5 +12,6 @@
 * [[publication]]
 * [[resources]]
 * [[other knowledge bases]] (using Wikipedia)
+* [[downloads]]
 
 **Note**: use Markdown as markup language. The pages that are not using Markdown, will be converted.
