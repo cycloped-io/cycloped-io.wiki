@@ -2,7 +2,7 @@ There are at least 3 tools in Wikipedia, that indicate administrative categories
 
 * [Wikipedia administration](http://en.wikipedia.org/wiki/Category:Wikipedia_administration) category
 * [Wikipedia categories](http://en.wikipedia.org/wiki/Category:Wikipedia_categories) category
-* [Wikipedia category](http://en.wikipedia.org/wiki/Template:Wikipedia_category) teplate
+* [Wikipedia category](http://en.wikipedia.org/wiki/Template:Wikipedia_category) template
 
 To filter out the administrative categories we [use 3 methods](/structureddynamics/wikipedia-umbel/tree/master/rlp/utils/categories/mark_administrative.rb):
 
