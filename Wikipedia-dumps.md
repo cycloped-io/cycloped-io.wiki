@@ -1,6 +1,10 @@
+## Address
+
 http://dumps.wikimedia.org
 
 E.g. http://dumps.wikimedia.org/enwiki/20131001/
+
+## SQL-schema
 
 Important SQL files:
 
@@ -37,3 +41,15 @@ Important SQL files:
   * `cl_type` - type of link `enum('page','subcat','file')`
 * pagelinks.sql.gz - links between pages
 * sitestats.sql.gz - statistics
+
+## Extraction results
+
+The structure of these files are based on [Hadoop-CSV dumps](Wikipedia-miner-summary-files) 
+produced by Wikipedia miner, but converted to plain CSV format.
+
+* [articleParents.csv](klon.wzks.uj.edu.pl/wiki-types/dumps/articleParents.csv.gz)
+* [categoryParents.csv](klon.wzks.uj.edu.pl/wiki-types/dumps/categoryParents.csv.gz)
+* [childArticles.csv](klon.wzks.uj.edu.pl/wiki-types/dumps/childArticles.csv.gz)
+* [childCategories.csv](klon.wzks.uj.edu.pl/wiki-types/dumps/childCategories.csv.gz)
+* [templates.csv](klon.wzks.uj.edu.pl/wiki-types/dumps/templates.csv.gz)
+* [translations.csv](klon.wzks.uj.edu.pl/wiki-types/dumps/translations.csv.gz)
