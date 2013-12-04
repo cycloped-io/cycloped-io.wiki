@@ -15,7 +15,7 @@ Important SQL files:
   * `ll_lang` - the name of the  linked language `string`
   * `ll_title` - the name of the linked page `string`
 * redirect.sql.gz - redirect targets
-  * check issue #19
+  * check issue [19](/structureddynamics/wikipedia-umbel/issues/19)
 * page.sql.gz - articles
   * `page_id` - the id of the page `int`
   * `page_namespace` - the namespace of the page `int` - [list of Wikipedia namespaces](http://en.wikipedia.org/wiki/Wikipedia%3ANamespace)
@@ -29,7 +29,7 @@ Important SQL files:
   * `page_latest` - ? `int`
   * `page_len` - the length of the page `int`
 * category.sql.gz - categories
-  * check issue #16
+  * check issue [16](/structureddynamics/wikipedia-umbel/issues/16)
 * templatelinks.sql.gz - page template usage
   * `tl_from` - id of the described page `int`
   * `tl_namespace` - id of the page namespace `int`
@@ -43,5 +43,5 @@ Important SQL files:
   * `cl_collation` - ? `string`
   * `cl_type` - type of link `enum('page','subcat','file')`
 * pagelinks.sql.gz - links between pages
-  * compare with Wikipedia Miner results #18
+  * compare with Wikipedia Miner results [18](/structureddynamics/wikipedia-umbel/issues/18)
 * sitestats.sql.gz - statistics
