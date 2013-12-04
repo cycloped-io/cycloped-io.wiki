@@ -15,7 +15,7 @@ In order to achieve the above goal, the Wikipedia data has to be properly proces
 
 We use [[Wikipedia dumps]] as our primary data source. The data in Wikipedia SQL files is most up-to-data
 and some of the important links (e.g. between articles and categories) are only directly present in
-SQL dumps. We extract the data using our [own SQL parser](structureddynamics/wikipedia-umbel/tree/master/sql-parser) and then feed the results into Ruby Object Database.
+SQL dumps. We extract the data using our [own SQL parser](/structureddynamics/wikipedia-umbel/tree/master/sql-parser) and then feed the results into Ruby Object Database.
 
 We use [Wikipedia Miner](http://wikipedia-miner.cms.waikato.ac.nz/) (WM) as our secondary extraction framework. Although the program is no longer actively developed, it works quite good. It uses [Apache Hadoop](http://hadoop.apache.org/) to process the data in parallel. Although its [configuration](hadoop-configuration) is not as simple, the speed gains are worth that effort. On the other hand the configuration of WM is [rather simple](wikipedia-miner-configuration). The output of the extraction are [CSV files](wikipedia-miner-summary-files), which contain many useful informations. These data are used
 as supplementary source of information, especially about stats concerning link usage.
