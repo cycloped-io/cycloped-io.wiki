@@ -20,6 +20,40 @@ SQL dumps. We extract the data using our [own SQL parser](/structureddynamics/wi
 We use [Wikipedia Miner](http://wikipedia-miner.cms.waikato.ac.nz/) (WM) as our secondary extraction framework. Although the program is no longer actively developed, it works quite good. It uses [Apache Hadoop](http://hadoop.apache.org/) to process the data in parallel. Although its [configuration](hadoop-configuration) is not as simple, the speed gains are worth that effort. On the other hand the configuration of WM is [rather simple](wikipedia-miner-configuration). The [output](Download#wikipedia-miner-extraction-results) of the extraction are [CSV files](wikipedia-miner-summary-files), which contain many useful informations. These data are used
 as supplementary source of information, especially about stats concerning link usage.
 
+## Data storage
+
+We use two means for storing data processed during the mapping:
+
+* CSV files
+* Ruby Object Database
+
+CSV files have on several important features: they are easy to process with text-oriented tools, 
+easy to inspect manually, the format is simple and very well known. Thats why the results of intermediate
+steps are kept in CSV files.
+
+However CSV files are not suited for task which require inspection of related data, let alone tree-like
+structures which are ubiquitous in Wikipedia (e.g. category children-parents, article-category 
+assignments, etc.) The most popular way of storing such data is via relational database. However, if the
+data are much inter-related (fact very common in text processing), SQL DBs become too slow. 
+Also the overhead required for parsing SQL commands and transmission data via socket slows down the
+communication. From the other hand high-level access to the data greatly reduces the development time
+especially in research settings. Thus an ORM would highly desired in this research, but it introduces
+additional performance hit.
+
+To overcome these problems [Ruby Object Database](/apohllo/rod) (ROD) was developed. The database is not
+relational and is run in the same process as the script that processes the data. It provides
+very hight-level object-oriented interface to the data. It should be noted, however, that the
+data is not normalized, thus any bidirectional relation is loaded and stored twice in the DB.
+
+The database can be run within a Ruby console, thus it allows for SQL-client-like programming
+experience, e.g. to print the names of of first children of administrative categories we do as follows:
+
+```ruby
+Category.each{|c| c.children.first.name if c.administrative? && c.children.count > 0 }
+```
+
+This DB provides alternative means for storing and inspecting the Wikipedia data.
+
 ## Wikipedia categories
 
 [[Wikipedia categories]] seem to be the most promising source for the semantic classification. The well known assumption about them (credits to Suchanek) is that if their head is in plural, they are **semantic categories**, i.e. they are good indicators of the type of entity, that is described in the Wikipedia article. So one of the task related to classification is detection of category heads, together with their modifiers, in order to identify the most important information that is carried by the category.
