@@ -49,7 +49,7 @@ The database can be run within a Ruby console, thus it allows for SQL-client-lik
 experience, e.g. to print the names of of first children of administrative categories we do as follows:
 
 ```ruby
-Category.each{|c| c.children.first.name if c.administrative? && c.children.count > 0 }
+Category.each{|c| puts c.children.first.name if c.administrative? && c.children.count > 0 }
 ```
 
 This DB provides alternative means for storing and inspecting the Wikipedia data.
