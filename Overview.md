@@ -27,17 +27,17 @@ We use two means for storing data processed during the mapping:
 * CSV files
 * Ruby Object Database
 
-CSV files have on several important features: they are easy to process with text-oriented tools, 
-easy to inspect manually, the format is simple and very well known. Thats why the results of intermediate
+CSV files have several important features: they are easy to process with text-oriented tools, 
+easy to inspect manually, the format is simple and very well known. That's why the results of intermediate
 steps are kept in CSV files.
 
-However CSV files are not suited for task which require inspection of related data, let alone tree-like
+However CSV files are not suited for tasks which require inspection of related data, let alone tree-like
 structures which are ubiquitous in Wikipedia (e.g. category children-parents, article-category 
 assignments, etc.) The most popular way of storing such data is via relational database. However, if the
 data are much inter-related (fact very common in text processing), SQL DBs become too slow. 
 Also the overhead required for parsing SQL commands and transmission data via socket slows down the
-communication. From the other hand high-level access to the data greatly reduces the development time
-especially in research settings. Thus an ORM would highly desired in this research, but it introduces
+communication. From the other hand, high-level access to the data greatly reduces the development time
+especially in research settings. Thus an ORM would be highly desired in this research, but it introduces
 additional performance hit.
 
 To overcome these problems [Ruby Object Database](/apohllo/rod) (ROD) was developed. The database is not
@@ -46,13 +46,17 @@ very hight-level object-oriented interface to the data. It should be noted, howe
 data is not normalized, thus any bidirectional relation is loaded and stored twice in the DB.
 
 The database can be run within a Ruby console, thus it allows for SQL-client-like programming
-experience, e.g. to print the names of of first children of administrative categories we do as follows:
+experience, e.g. to print the names of the first child of administrative categories we do as follows:
 
 ```ruby
 Category.each{|c| puts c.children.first.name if c.administrative? && c.children.count > 0 }
 ```
 
-This DB provides alternative means for storing and inspecting the Wikipedia data.
+ROD provides alternative means for storing and inspecting the Wikipedia data and is preferred 
+if the data processing requires calls to related information (like child-parent relationships). 
+Due to historical reasons, the database namespace is `Rlp::Wiki` which will be eventually changed
+to `Wikipedia`. Check out [subproject description](/structureddynamics/wikipedia-umbel/tree/master/rlp)
+to find out how to load and manipulate the data.
 
 ## Wikipedia categories
 
