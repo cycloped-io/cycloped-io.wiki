@@ -1,4 +1,5 @@
-Work-in-progress check-out after several hours.
+**Note** so far this is the list of actions that we would like to perform. The ordering **does not** 
+reflect the priority of the tasks.
 
 * categories
   * clear category names (removal of parentheses, dashes, etc.)
