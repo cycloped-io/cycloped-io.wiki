@@ -2,6 +2,7 @@
 * [[goals]]
 * [[strategic plan]]
 * [[tactical plan (10.2013)]]
+* [[tactical plan (12.2013)]]
 * [[classification approaches]]
 * [[Wikipedia categories]]
 * [[new ideas]]
