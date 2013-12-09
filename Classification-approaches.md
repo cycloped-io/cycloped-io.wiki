@@ -21,3 +21,35 @@ There are several sources of candidate semantic categories:
 * Cyc-Wikipedia mapping - if both resources describe the same concept and they are matched, the category might be taken directly from Cyc, e.g. #$Autism:
  * #$AilmentCondition
  * #$ChronicCondition
+* list-pages - there are thousands of pages that are just lists of objects of a given type, e.g.
+ * [List of anthropologists](http://en.wikipedia.org/wiki/List_of_anthropologists)
+* disambiguation-pages - there are also many disambiguation pages that include hints on the category of
+  the objects, e.g.
+ * [Washington (disambiguation)](http://en.wikipedia.org/wiki/Washington_%28disambiguation%29)
+* indication of type in the name of an article - many ambiguous names have a type hind included in their 
+  canonical Wikipedia name, e.g.
+ * [Washington, D.C. (novel)](http://en.wikipedia.org/wiki/Washington,_D.C._%28novel%29)
+* article structure - concepts of same semantic type share similar category structure and have similar
+ words in the first paragraphs of the article, e.g.
+ * [Berlin](http://en.wikipedia.org/wiki/Berlin)
+    * etymology
+    * geography
+    * history
+    * politics
+    * economy
+    * infrastructure
+    * demographics
+    * education 
+    * culture
+    * notable people
+ * [Warsaw](http://en.wikipedia.org/wiki/Warsaw)
+    * etymology and names
+    * history
+    * geography
+    * demographics
+    * municipal government
+    * politics
+    * transport
+    * infrastructure
+    * religion
+    * leisure activities
