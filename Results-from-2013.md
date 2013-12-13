@@ -2,3 +2,4 @@
 * [[Wikipedia statistics 2013 SQL]] - statistics based on data extracted from [Wikipedia SQL dumps](Wikipedia dumps)
 * [[Wikipedia statistics 2013 Miner]] - statistics based on data extracted by [Wikipedia Miner](Wikipedia miner summary files)
 * [[Rejected category statistics 2013]] - statistics regarding the filtered Wikipedia categories
+* [[Coverage statistics 2013]] - statistics regarding the coverage of each classification method
