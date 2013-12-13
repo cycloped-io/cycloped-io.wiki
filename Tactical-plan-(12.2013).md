@@ -35,6 +35,8 @@ reflect the priority of the tasks.
   * review missing infobox mappings
   * review missing DBpedia ontology mapping
   * assign infobox and DBpedia based Umbel type
+* schema.org mapping
+  * review and expand mapping between Umbel types and schema.org types
 * type indication in name
   * compute stats regarding parentheses in names
   * map most frequent names to umbel types
