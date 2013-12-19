@@ -4,15 +4,15 @@
  * [[precision|error-analysis-precision]]
  * [[recall|error-analysis-recall]]
 * run Wikipedia Miner on [[largest Wikipedias|http://meta.wikimedia.org/wiki/List_of_Wikimedia_projects_by_size]]
- * English 
- * Dutch (this and the following are optional)
- * German
- * Swedish
- * French
- * Italian
- * Spanish
- * Russian
- * Polish (already started - some problems were encountered)
+ * English (en)
+ * Dutch (this and the following are optional) (nl)
+ * German (de)
+ * Swedish (sv)
+ * French (fr)
+ * Italian (it)
+ * Spanish (es)
+ * Russian (ru)
+ * Polish (pl) (already started - some problems were encountered)
 * test already mapped articles against:
  * classification from WoLE paper
  * classification form Tipolo paper
