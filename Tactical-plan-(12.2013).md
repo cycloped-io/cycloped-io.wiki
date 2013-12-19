@@ -16,6 +16,7 @@ reflect the priority of the tasks.
     against super-categories)
   * parse stub-like categories
   * assign category-based UMBEL Concepts
+  * post-process compound categories
 * first sentence parsing - *genus proximum* identification
   * extract *genus proximum*
   * disambiguate *genus proximum* vs. UMBEL type
