@@ -44,6 +44,7 @@ reflect the priority of the tasks.
   * assign name based UMBEL type
 * cross-validation 
   * review the existing algorithm
+  * investigate probabilistic soft logic http://videolectures.net/iswc2013_pujara_graph_identification/
   * cross-validate the assignments
   * compute statistics, regarding articles and categories
 * text-based classification
