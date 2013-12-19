@@ -7,5 +7,10 @@
 | with categories from SD [category white list](/structureddynamics/wikipedia-umbel/blob/master/SD-UMBEL-Wikipedia-Mappings/2-Clean/Files/) | 16.1 | 16.9 |
 
 
-**Note**: [[Rejected-category-statistics-2013]] contains stats regarding articles that are probably
-lists, disambiguation pages, redirects, etc. that were not filtered during the data import.
+**Notes**: 
+* [[Rejected category statistics 2013]] contains stats regarding articles that are probably
+  lists, disambiguation pages, redirects, etc. that were not filtered during the data import.
+* **administrative** adjective refers to the categories that were blacklisted using the
+  [administrative category filtering](finding-administrative-categories) methods
+* **stub** adjective refers to the categories that contain *stub* or *stubs* word in name
+  
