@@ -67,7 +67,7 @@ Sample of **other** orphaned articles:
 ### Blacklisted names
 
 This section contains data used during the research state, which means that there are names that
-were not blacklisted. To actual list of blacklisted names is in the [project repository](/structureddynamics/wikipedia-umbel/tree/master/rlp/data/categories): `prefix_match`, `strict_match`, `global_match`.
+were not blacklisted. The actual list of blacklisted names is in the [project repository](/structureddynamics/wikipedia-umbel/tree/master/rlp/data/categories): `prefix_match`, `strict_match`, `universal_match`.
 
 ```ruby
 universal_match = File.readlines("data/categories/universal_match.txt").map(&:chomp)
