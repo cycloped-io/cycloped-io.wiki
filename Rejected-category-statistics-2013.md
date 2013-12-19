@@ -1,5 +1,8 @@
 ### Final results
 
+These are final results of administrative category identification. The methods used to identify them
+are described in [[Finding administrative categories]].
+
 |                           | count  |
 |---------------------------|-------:|
 | administrative categories | 128245 |
@@ -14,7 +17,11 @@
 | **other**                 | 987    |
 
 Remarks:
-* here *orphaned articles* mean articles that doesn't have any non-administrative parent
+* Here *orphaned articles* mean articles that don't have any non-administrative parent
+* In most cases the following examlpes are poorly developed articles, 
+  which were recently fixed/categorised (check out the article modification date - if it was modified
+  after 1st of October 2013 it means that new categories could have been provided for it. You can also
+  consult the exact history of the article.)
 
 Sample of **other** orphaned articles:
 
@@ -56,12 +63,11 @@ Sample of **other** orphaned articles:
  * [Charles L. Glaser](http://en.wikipedia.org/wiki/Charles_L._Glaser)
  * [Mario telò](http://en.wikipedia.org/wiki/Mario_telò)
  * [Alexandra Madar](http://en.wikipedia.org/wiki/Alexandra_Madar)
-
-**Remarks**:
-
-* in most cases these are poorly developed articles, which were recently fixed/categorised
  
 ### Blacklisted names
+
+This section contains data used during the research state, which means that there are names that
+were not blacklisted. To actual list of blacklisted names is in the [project repository](/structureddynamics/wikipedia-umbel/tree/master/rlp/data/categories): `prefix_match`, `strict_match`, `global_match`.
 
 ```ruby
 universal_match = File.readlines("data/categories/universal_match.txt").map(&:chomp)
@@ -104,6 +110,10 @@ Remarks:
 * here *orphaned articles* mean articles that have only 1 parent, which is blacklisted
 
 ### Wikipedia administration
+
+`Wikipedia administration` category contains administrative categories. During the research
+the maximal depth of the category tree rooted in this category was determined to 2. Grand-grand children
+contained many false-positives. This stats include the detailed numbers.
 
 Main category: [Wikipedia administration](http://en.wikipedia.org/wiki/Category:Wikipedia_administration)
 
@@ -180,11 +190,11 @@ Grand-grand children false positives (in 100 sample):
  * Country music albums
  * Albums by Algerian artists by genre
 
-**Remarks**:
-* we leave *use* and *category* words - they are popular enough to appear in many regular
-  categories
 
 ### Wikipedia categories
+
+Similar approach as with `Wikipedia administration` category. But we have to white-list some children
+of the category, since they were regular categories.
 
 ```ruby
 wikipedia = Category.find_by_name("Wikipedia categories")
@@ -208,12 +218,18 @@ end
 
 ### Wikipedia category template
 
-| template |  count | not blacklisted |
+All categories with that template were blacklisted.
+
+| template |  count | not blacklisted by other methods |
 |----------|--------|-----------------|
 | Wikipedia category | 10636 | 901 |
 
 
 ### Parents of categories with 0 articles and 0 children
+
+These categories are parents of categories that don't contain any articles and child categories.
+This list was used in the preliminary stage of the research and there is no method that would be 
+based on the data.
 
 | Category | Number of child categories (0 art., 0 ch.) |
 |----|----|
