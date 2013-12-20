@@ -20,4 +20,7 @@
 | Category | coverage |
 |----------|----------|
 | with translations (excluding administrative and stubs)  | 27.7 |
-| with translations and plural head (excluding administrative and stubs | 17.0 |
+| with translations and plural head (excluding administrative and stubs) | 17.0 |
+
+**Notes**:
+* translations are restricted only to the 10 most popular languages
