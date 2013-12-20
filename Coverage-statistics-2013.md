@@ -14,3 +14,10 @@
   [administrative category filtering](finding-administrative-categories) methods
 * **stub** refers to the categories that contain *stub* or *stubs* word in their name
   
+
+## Category coverage
+
+| Category | coverage |
+|----------|----------|
+| with translations (excluding administrative and stubs)  | 27.7 |
+| with translations and plural head (excluding administrative and stubs | 17.0 |
