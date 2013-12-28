@@ -2,7 +2,9 @@
 
 | Code |  Description | Result |
 |------|--------------|--------|
-| `combine-mappings` | Combine Wikipeida category-to-Umbel concept mapping from SD and A. Pohl | category-to-concept mapping|
+| `combine-mappings` | Combine Wikipedia category-to-Umbel concept mapping from SD and A. Pohl | category-to-concept mapping|
+| `identify-parent` | Identify parent **semantic** Wikipedia categries | Too specific Wikipedia categories mapped to Umbel concepts|
+| `assign-categories` | Assign Umbel concept to Wikipedia article based on `combine-mappings` and `indentify-parent` | Wikipedia articles with assigned Umbel concepts | 
 
 ## Backlog
 
