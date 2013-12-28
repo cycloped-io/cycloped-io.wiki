@@ -2,7 +2,7 @@
 
 | Code |  Description | Result |
 |------|--------------|--------|
-|
+| `combine-mappings` | Combine Wikipeida category-to-Umbel concept mapping from SD and A. Pohl | category-to-concept mapping|
 
 ## Backlog
 
