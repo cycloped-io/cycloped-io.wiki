@@ -2,7 +2,7 @@
 
 | Code |  Description | Result |
 |------|--------------|--------|
-| `combine-category-mappings` | Combine Wikipedia category-to-Umbel concept mapping from SD and A. Pohl | category-to-concept mapping|
+| `combine-category-mappings` | [Combine Wikipedia category-to-Umbel concept mapping from SD and A. Pohl](/structureddynamics/wikipedia-umbel/issues/21) | category-to-concept mapping|
 | `identify-category-parent` | Identify parent **semantic** Wikipedia categries | Too specific Wikipedia categories mapped to Umbel concepts |
 | `assign-categories` | Assign Umbel concept to Wikipedia article based on `combine-mappings` and `indentify-parent` | Wikipedia articles with assigned Umbel concepts | 
 | `review-categories` | Inspect articles that lack Umbel concept assignment | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
