@@ -7,7 +7,7 @@
 | `identify-category-parent` | [Identify parent **semantic** Wikipedia categries](/structureddynamics/wikipedia-umbel/issues/24) | Too specific Wikipedia categories mapped to Umbel concepts |
 | `assign-categories` | [Assign Umbel concept to Wikipedia article based on `combine-mappings` and `indentify-parent`](/structureddynamics/wikipedia-umbel/issues/26) | Wikipedia articles with assigned Umbel concepts | 
 | `review-categories` | [Inspect articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
-| `map-missing-categories` | Manualy/semi-automatically map missing Wikipedia categories | Coverage of article mapping extended |
+| `map-missing-categories` | [Manualy/semi-automatically map missing Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
 
 ## Backlog
 
