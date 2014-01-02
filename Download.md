@@ -13,3 +13,12 @@ produced by Wikipedia miner, but converted to plain CSV format.
 ## Wikipedia Miner extraction results
 
 * [aggregated results from October 2013](http://klon.wzks.uj.edu.pl/wiki-types/wikipedia-20131019.tar.bz2)
+
+## Ruby object database
+
+* [en-wiki-2013](http://klon.wzks.uj.edu.pl/wiki-types/rlp/en-2013.tar.gz)
+
+## Wikipedia administrative categories
+
+* [administrative categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/administrative.csv.gz)
+* [stub categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/stubs.csv.gz)
