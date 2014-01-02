@@ -4,26 +4,26 @@ reflect the priority of the tasks.
 * categories
   * clear category names (removal of parentheses, dashes, etc.)
   * manual/semi-automatic mapping of Wikipedia categories to UMBEL types (reusing previous results)
-    * combine my mapping list (covert Cyc -> UMBEL) with SD mapping list
+    * ✓ combine my mapping list (covert Cyc -> UMBEL) with SD mapping list 
     * review missing names
        * indicate parent category if too-specific
        * create missing category in UMBEL if prominent (i.e. abstract-enough)
-  * identification of parent categories via matching name sub-expressions
+  * ✓ identification of parent categories via matching name sub-expressions
   * filter out pseudo-plural nouns (e.g. Mathematics)
   * include pseudo-singular nouns (e.g. Aircraft)
   * use cross-lingual data to identify prominent categories and mapping improvement
   * review eponymous categories (i.e. corresponding article has a classification that should be checked
     against super-categories)
   * parse stub-like categories
-  * assign category-based UMBEL Concepts
+  * ✓ assign category-based UMBEL Concepts
   * post-process compound categories
 * first sentence parsing - *genus proximum* identification
-  * extract *genus proximum*
-  * disambiguate *genus proximum* vs. UMBEL type
+  * ✓ extract *genus proximum*
+  * ✓ disambiguate *genus proximum* vs. UMBEL type
     * direct mapping
     * indirect mapping via Wikipedia
-  * assign *genus proximum* based UMBEL Concepts
-  * review articles that lack *genus proximum*
+  * ✓ assign *genus proximum* based UMBEL Concepts
+  * ✓ review articles that lack *genus proximum*
 * list pages
   * identify list pages
   * map list pages to UMBEL types 
