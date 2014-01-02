@@ -1,57 +1,58 @@
 ## Tasks for January 2014
 
-| Code |  Description | Result |
-|------|--------------|--------|
-| `combine-category-mappings` | [Combine Wikipedia category-to-Umbel concept mapping from SD and A. Pohl](/structureddynamics/wikipedia-umbel/issues/21) | category-to-concept mapping|
-| `review-cyc-umbel` | [Review missing concepts in Cyc that are present in Umbel](/structureddynamics/wikipedia-umbel/issues/22) | list of Umbel concepts that should be transfered to Cyc |
-| `identify-category-parent` | [Identify parent **semantic** Wikipedia categries](/structureddynamics/wikipedia-umbel/issues/24) | Too specific Wikipedia categories mapped to Umbel concepts |
-| `assign-categories` | [Assign Umbel concept to Wikipedia article based on `combine-mappings` and `indentify-parent`](/structureddynamics/wikipedia-umbel/issues/26) | Wikipedia articles with assigned Umbel concepts | 
-| `review-categories` | [Inspect articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
-| `map-missing-categories` | [Manualy/semi-automatically map missing Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
+| Task(s) | Code |  Description | Result |
+|---------|------|--------------|--------|
+| | `combine-category-mappings` | [Combine Wikipedia category-to-Umbel concept mapping from SD and A. Pohl](/structureddynamics/wikipedia-umbel/issues/21) | category-to-concept mapping|
+| | `review-cyc-umbel` | [Review missing concepts in Cyc that are present in Umbel](/structureddynamics/wikipedia-umbel/issues/22) | list of Umbel concepts that should be transfered to Cyc |
+| | `identify-category-parent` | [Identify parent **semantic** Wikipedia categries](/structureddynamics/wikipedia-umbel/issues/24) | Too specific Wikipedia categories mapped to Umbel concepts |
+| | `assign-categories` | [Assign Umbel concept to Wikipedia article based on `combine-mappings` and `indentify-parent`](/structureddynamics/wikipedia-umbel/issues/26) | Wikipedia articles with assigned Umbel concepts | 
+| | `review-categories` | [Inspect articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
+| | `map-missing-categories` | [Manualy/semi-automatically map missing Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
 
 ## Backlog
 
 [[Tactical plan overview (12.2013)]]
 
-| Code |  Description | Result |
-|------|--------------|--------|
-| **February** | | |
-| `clean-categories` | cleaning of category names | Extended coverage of the mapping | 
-| `fix-plural-singular` | fix plural/singular category name head assignment | Extended coverage of the mapping | 
-| `compound-categories` | Post-process compound categories | More specific classification for a large part of the articles | 
-| `sentence-disambiguate` | Disambiguation of expressions identified in `sentence-parse` against Umbel concepts | Wikipedia articles with assigned Umbel concepts (via first sent.) |
-| `review-sentence` | Review mapping of sentence heads to Umbel concepts | Identification of popular heads that were not mapped | 
-| `map-missing-sentence` | Map most popular sentence heads to Umbel types | Extend coverage of `sentence-disambiguate` | 
-| **March** | | |
-| `infobox-mapping` | Review and mapping of infoboxes to Umbel concepts | direct mapping of infoboxes that will be used in article classification |
-| `infobox-assign` | Assign infobox-based concepts to articles | Articles with Umbel concepts assigned (via infoboxes)
-| `dbpedia-mapping` | Review and mapping of DBpedia types to Umbel concepts | direct mapping of DBpedia types to Umbel concepts |
-| `dbpedia-assign` | Assign DBpedia types-based concepts to articles | Articles with Umbel concepts assigned (via DBpedia) |
-| `identify-lists` | Identify Wikipedia list pages | List of list pages in Wikiepdia |
-| `map-lists` | Map list pages to Umbel concepts | Wikipedia list page to concept mapping |
-| `assign-lists` | Assign list-based Umbel concept | Wikipedia articles with assigned concepts (via lists) |
-| `identify-disambig` | Identify Wikipedia disambiguation pages | List of disambiguation pages in Wikipedia |
-| **April** | | | 
-| `map-disambig` | Map disambiguation pages to Umbel concepts | Disambig pages to concept mapping |
-| `assign-disambig` | Assign disambig-based Umbel concepts | Wikipedia articles with assigned concepts (via disambig) |
-| `name-parentheses-stats` | Compute statistics regarding parentheses usage in article names | Support for decision regarding name mapping | 
-| `map-name` | Map types indicated in article names (in parentheses) to Umbel concepts | Mapping between name-types and concepts|
-| `assign-name` | Assign name-based Umbel concepts | Wikipedia articles with assigned concepts (via article name) |
-| `conflict-resolution` | [Resolution of conflicts generated by different mapping methods](/structureddynamics/wikipedia-umbel/issues/25) | final assignment of Umbel concepts to Wikipedia articles |
-| `semi-validation` | Validation of the results obtained in `conflict-resolution` | precision/recall metrics of the results |
-| `semi-final-stats` | Compute coverage and precision statistics and error analysis for the mapping effort | Progress report |
-| **May** | | |
-| `text-classifier` | Train a text classifier for SuperTypes | Text-only classification for articles | 
-| `assign-super-type` | Assign SuperType for poorly-developed articles | Extended coverage of classification |
-| `super-type-resolution` | Select specific reference concepts for poorly-developed articles | Improved depth of classification |
-| `final-validation` | Validation of final results, broken down into well and poorly-developed articles | precision/recall metrics |
-| `final-stats` | Compute final coverage and precision stats and error analysis for the mapping effort | Final progress report |
-| **Unassigned** | | |
-| | Investigate probabilistic-logic approach  | |
-| | Review and expand mapping between schema.org and Umbel | |
-| | Use cross-lingual data to identify prominent categories and mapping improvement | |
-| | Use cross-lingual data to extend mapping coverage | |
-| | review eponymous categories (i.e. categories with corresponding article) | |
-| | parse stub-like categories | |
+| Task(s) | Code |  Description | Result |
+|---------|------|--------------|--------|
+| **February** | | | |
+| | `clean-categories` | cleaning of category names | Extended coverage of the mapping | 
+| | `fix-plural-singular` | fix plural/singular category name head assignment | Extended coverage of the mapping | 
+| | `compound-categories` | Post-process compound categories | More specific classification for a large part of the articles | 
+| | `sentence-disambiguate` | Disambiguation of expressions identified in `sentence-parse` against Umbel concepts | Wikipedia articles with assigned Umbel concepts (via first sent.) |
+| | `review-sentence` | Review mapping of sentence heads to Umbel concepts | Identification of popular heads that were not mapped | 
+| | `map-missing-sentence` | Map most popular sentence heads to Umbel types | Extend coverage of `sentence-disambiguate` | 
+| **March** | | | | 
+| | `infobox-mapping` | Review and mapping of infoboxes to Umbel concepts | direct mapping of infoboxes that will be used in article classification |
+| | `infobox-assign` | Assign infobox-based concepts to articles | Articles with Umbel concepts assigned (via infoboxes)
+| | `dbpedia-mapping` | Review and mapping of DBpedia types to Umbel concepts | direct mapping of DBpedia types to Umbel concepts |
+| | `dbpedia-assign` | Assign DBpedia types-based concepts to articles | Articles with Umbel concepts assigned (via DBpedia) |
+| | `identify-lists` | Identify Wikipedia list pages | List of list pages in Wikiepdia |
+| | `map-lists` | Map list pages to Umbel concepts | Wikipedia list page to concept mapping |
+| | `assign-lists` | Assign list-based Umbel concept | Wikipedia articles with assigned concepts (via lists) |
+| | `identify-disambig` | Identify Wikipedia disambiguation pages | List of disambiguation pages in Wikipedia |
+| **April** | | | |
+| | `map-disambig` | Map disambiguation pages to Umbel concepts | Disambig pages to concept mapping |
+| | `assign-disambig` | Assign disambig-based Umbel concepts | Wikipedia articles with assigned concepts (via disambig) |
+| | `name-parentheses-stats` | Compute statistics regarding parentheses usage in article names | Support for decision regarding name mapping | 
+| | `map-name` | Map types indicated in article names (in parentheses) to Umbel concepts | Mapping between name-types and concepts|
+| | `assign-name` | Assign name-based Umbel concepts | Wikipedia articles with assigned concepts (via article name) |
+| | `conflict-resolution` | [Resolution of conflicts generated by different mapping methods](/structureddynamics/wikipedia-umbel/issues/25) | final assignment of Umbel concepts to Wikipedia articles |
+| | `semi-validation` | Validation of the results obtained in `conflict-resolution` | precision/recall metrics of the results |
+| | `semi-final-stats` | Compute coverage and precision statistics and error analysis for the mapping effort | Progress report |
+| **May** | | | |
+| | `text-classifier` | Train a text classifier for SuperTypes | Text-only classification for articles | 
+| | `assign-super-type` | Assign SuperType for poorly-developed articles | Extended coverage of classification |
+| | `super-type-resolution` | Select specific reference concepts for poorly-developed articles | Improved depth of classification |
+| | `final-validation` | Validation of final results, broken down into well and poorly-developed articles | precision/recall metrics |
+| | `final-stats` | Compute final coverage and precision stats and error analysis for the mapping effort | Final statistical report |
+| | `final-documentaton` | Consolidate methodology approaches and task documentation into a final documenation in sequence of all approaches and results from the effort | Final documentation report |
+| **Unassigned** | | | |
+| | | Investigate probabilistic-logic approach  | |
+| | | Review and expand mapping between schema.org and Umbel | |
+| | | Use cross-lingual data to identify prominent categories and mapping improvement | |
+| | | Use cross-lingual data to extend mapping coverage | |
+| | | review eponymous categories (i.e. categories with corresponding article) | |
+| | | parse stub-like categories | |
 
 
