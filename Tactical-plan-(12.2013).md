@@ -16,6 +16,9 @@
 | Code |  Description | Result |
 |------|--------------|--------|
 | **February** | | |
+| `clean-categories` | cleaning of category names | Extended coverage of the mapping | 
+| `fix-plural-singular` | fix plural/singular category name head assignment | Extended coverage of the mapping | 
+| `compound-categories` | Post-process compound categories | More specific classification for a large part of the articles | 
 | `sentence-disambiguate` | Disambiguation of expressions identified in `sentence-parse` against Umbel concepts | Wikipedia articles with assigned Umbel concepts (via first sent.) |
 | `review-sentence` | Review mapping of sentence heads to Umbel concepts | Identification of popular heads that were not mapped | 
 | `map-missing-sentence` | Map most popular sentence heads to Umbel types | Extend coverage of `sentence-disambiguate` | 
@@ -46,4 +49,9 @@
 | **Unassigned** | | |
 | | Investigate probabilistic-logic approach  | |
 | | Review and expand mapping between schema.org and Umbel | |
+| | Use cross-lingual data to identify prominent categories and mapping improvement | |
+| | Use cross-lingual data to extend mapping coverage | |
+| | review eponymous categories (i.e. categories with corresponding article) | |
+| | parse stub-like categories | |
+
 
