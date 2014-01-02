@@ -79,6 +79,4 @@ The [results](Rejected-category-statistics-2013) of blacklisting administrative 
 * 208717 concepts lost all their parent categories (but only 987 are regular articles, the other are
   redirects, lists, disambiguation, etc.)
 
-#### Simplification of category names
-
-TODO
+[Download the list of administrative categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/administrative.csv.gz)
