@@ -20,8 +20,8 @@
 | | `fix-plural-singular` | [Fix plural/singular category name head assignment](/structureddynamics/wikipedia-umbel/issues/29) | Extended coverage of the mapping | 
 | | `compound-categories` | [Post-process compound categories](/structureddynamics/wikipedia-umbel/issues/30) | More specific classification for a large part of the articles | 
 | | `sentence-disambiguate` | [Disambiguation of expressions identified in `sentence-parse` against Umbel concepts](/structureddynamics/wikipedia-umbel/issues/31) | Wikipedia articles with assigned Umbel concepts (via first sent.) |
-| | `review-sentence` | Review mapping of sentence heads to Umbel concepts | Identification of popular heads that were not mapped | 
-| | `map-missing-sentence` | Map most popular sentence heads to Umbel types | Extend coverage of `sentence-disambiguate` | 
+| | `review-sentence` | [Review mapping of sentence heads to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/32) | Identification of popular heads that were not mapped | 
+| | `map-missing-sentence` | [Map most popular sentence heads to Umbel types](/structureddynamics/wikipedia-umbel/issues/33) | Extend coverage of `sentence-disambiguate` | 
 | **March** | | | | 
 | | `infobox-mapping` | Review and mapping of infoboxes to Umbel concepts | direct mapping of infoboxes that will be used in article classification |
 | | `infobox-assign` | Assign infobox-based concepts to articles | Articles with Umbel concepts assigned (via infoboxes)
