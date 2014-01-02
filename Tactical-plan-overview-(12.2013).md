@@ -5,9 +5,9 @@ reflect the priority of the tasks.
   * clear category names (removal of parentheses, dashes, etc.)
   * manual/semi-automatic mapping of Wikipedia categories to UMBEL types (reusing previous results)
     * ✓ combine my mapping list (covert Cyc -> UMBEL) with SD mapping list 
-    * review missing names
-       * indicate parent category if too-specific
-       * create missing category in UMBEL if prominent (i.e. abstract-enough)
+    * ✓ review missing names
+       * ✓ indicate parent category if too-specific
+       * ✓ create missing category in UMBEL if prominent (i.e. abstract-enough)
   * ✓ identification of parent categories via matching name sub-expressions
   * filter out pseudo-plural nouns (e.g. Mathematics)
   * include pseudo-singular nouns (e.g. Aircraft)
