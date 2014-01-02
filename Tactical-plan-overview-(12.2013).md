@@ -28,7 +28,7 @@ reflect the priority of the tasks.
   * ✓ identify list pages
   * ✓ map list pages to UMBEL types 
   * ✓ assign list-page based UMBEL type
-* disambiguation pages
+* ✓ disambiguation pages
   * ✓ identify disambiguation pages
   * ✓ map parts of DP to UMBEL types
   * ✓ assign DP based UMBEL type
