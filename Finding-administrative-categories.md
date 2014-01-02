@@ -1,4 +1,4 @@
-### Approach
+### Approachs
 
 There are at least 3 means in Wikipedia, that indicate administrative categories:
 
