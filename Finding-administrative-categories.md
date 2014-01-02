@@ -1,8 +1,3 @@
-### Download results
-
-* [administrative categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/administrative.csv.gz)
-* [stub categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/stubs.csv.gz)
-
 ### Approach
 
 There are at least 3 means in Wikipedia, that indicate administrative categories:
@@ -88,3 +83,8 @@ All categories including template *Wikipedia administration* are marked as admin
 ### Statistics
 
 The [detailed statistics](rejected-category-statistics-2013) are presented on a separate wiki page.
+
+### Download results
+
+* [administrative categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/administrative.csv.gz)
+* [stub categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/stubs.csv.gz)
