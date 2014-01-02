@@ -36,23 +36,23 @@ reflect the priority of the tasks.
   * ✓ review missing infobox mappings
   * ✓ review missing DBpedia ontology mapping
   * ✓ assign infobox and DBpedia based UMBEL type
-* schema.org mapping
-  * review and expand mapping between UMBEL types and schema.org types
+* ✓ schema.org mapping
+  * ✓ review and expand mapping between UMBEL types and schema.org types
 * ✓ type indication in name
   * ✓ compute stats regarding parentheses in names
   * ✓ map most frequent names to UMBEL types
   * ✓ assign name based UMBEL type
-* cross-validation 
+* ✓ cross-validation 
   * review the existing algorithm
-  * investigate probabilistic soft logic approach 
+  * ✓ investigate probabilistic soft logic approach 
      http://videolectures.net/iswc2013_pujara_graph_identification/
   * ✓ cross-validate type assignments
   * ✓ compute statistics, regarding articles and categories
-* text-based classification
-  * for each UMBEL Super Type train a classifier based on articles that are classified using the best 
+* ✓ text-based classification
+  * ✓ for each UMBEL Super Type train a classifier based on articles that are classified using the best 
     classification methods
-  * assign SuperType based on the classifier
-* for articles lacking two or more classification sources assign SuperType and cross-validate with 
+  * ✓ assign SuperType based on the classifier
+* ✓ for articles lacking two or more classification sources assign SuperType and cross-validate with 
   the existing classification source (probably a category)
 * ✓ validate the results using previous validation data
 * use cross-lingual data where applicable and repeat the relevant steps
