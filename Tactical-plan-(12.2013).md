@@ -16,10 +16,10 @@
 | Task(s) | Code |  Description | Result |
 |---------|------|--------------|--------|
 | **February** | | | |
-| | `clean-categories` | cleaning of category names | Extended coverage of the mapping | 
-| | `fix-plural-singular` | fix plural/singular category name head assignment | Extended coverage of the mapping | 
-| | `compound-categories` | Post-process compound categories | More specific classification for a large part of the articles | 
-| | `sentence-disambiguate` | Disambiguation of expressions identified in `sentence-parse` against Umbel concepts | Wikipedia articles with assigned Umbel concepts (via first sent.) |
+| | `clean-categories` | [Cleaning of category names](/structureddynamics/wikipedia-umbel/issues/28) | Extended coverage of the mapping | 
+| | `fix-plural-singular` | [Fix plural/singular category name head assignment](/structureddynamics/wikipedia-umbel/issues/29) | Extended coverage of the mapping | 
+| | `compound-categories` | [Post-process compound categories](/structureddynamics/wikipedia-umbel/issues/30) | More specific classification for a large part of the articles | 
+| | `sentence-disambiguate` | [Disambiguation of expressions identified in `sentence-parse` against Umbel concepts](/structureddynamics/wikipedia-umbel/issues/31) | Wikipedia articles with assigned Umbel concepts (via first sent.) |
 | | `review-sentence` | Review mapping of sentence heads to Umbel concepts | Identification of popular heads that were not mapped | 
 | | `map-missing-sentence` | Map most popular sentence heads to Umbel types | Extend coverage of `sentence-disambiguate` | 
 | **March** | | | | 
