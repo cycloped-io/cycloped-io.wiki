@@ -17,36 +17,36 @@ reflect the priority of the tasks.
   * parse stub-like categories
   * ✓ assign category-based UMBEL Concepts
   * post-process compound categories
-* first sentence parsing - *genus proximum* identification
+* ✓ first sentence parsing - *genus proximum* identification
   * ✓ extract *genus proximum*
   * ✓ disambiguate *genus proximum* vs. UMBEL type
     * direct mapping
     * indirect mapping via Wikipedia
   * ✓ assign *genus proximum* based UMBEL Concepts
   * ✓ review articles that lack *genus proximum*
-* list pages
-  * identify list pages
-  * map list pages to UMBEL types 
-  * assign list-page based UMBEL type
+* ✓ list pages
+  * ✓ identify list pages
+  * ✓ map list pages to UMBEL types 
+  * ✓ assign list-page based UMBEL type
 * disambiguation pages
-  * identify disambiguation pages
-  * map parts of DP to UMBEL types
-  * assign DP based UMBEL type
-* infoboxes + DBpedia categories
-  * review missing infobox mappings
-  * review missing DBpedia ontology mapping
-  * assign infobox and DBpedia based UMBEL type
+  * ✓ identify disambiguation pages
+  * ✓ map parts of DP to UMBEL types
+  * ✓ assign DP based UMBEL type
+* ✓ infoboxes + DBpedia categories
+  * ✓ review missing infobox mappings
+  * ✓ review missing DBpedia ontology mapping
+  * ✓ assign infobox and DBpedia based UMBEL type
 * schema.org mapping
   * review and expand mapping between UMBEL types and schema.org types
 * type indication in name
   * compute stats regarding parentheses in names
-  * map most frequent names to UMBEL types
-  * assign name based UMBEL type
+  * ✓ map most frequent names to UMBEL types
+  * ✓ assign name based UMBEL type
 * cross-validation 
   * review the existing algorithm
   * investigate probabilistic soft logic approach 
      http://videolectures.net/iswc2013_pujara_graph_identification/
-  * cross-validate the assignments
+  * ✓ cross-validate the assignments
   * compute statistics, regarding articles and categories
 * text-based classification
   * for each UMBEL Super Type train a classifier based on articles that are classified using the best 
