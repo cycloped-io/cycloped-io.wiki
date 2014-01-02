@@ -5,7 +5,7 @@
 
 ### Approach
 
-There are at least 3 tools in Wikipedia, that indicate administrative categories:
+There are at least 3 means in Wikipedia, that indicate administrative categories:
 
 * [Wikipedia administration](http://en.wikipedia.org/wiki/Category:Wikipedia_administration) category
 * [Wikipedia categories](http://en.wikipedia.org/wiki/Category:Wikipedia_categories) category
