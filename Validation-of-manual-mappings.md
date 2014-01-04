@@ -2,6 +2,8 @@
 
 http://sw.opencyc.org/downloads/opencyc_owl_downloads_v4/opencyc-latest.owl.gz
 
+Some Cyc mappings to Umbel ending with '_' (e.g. http://sw.opencyc.org/concept/Mx8Ngh4rwBtg95wpEbGdrcN5Y29ycB4rwUOJDJwpEbGdrcN5Y29ycA).
+
 ## Errors
 
 | Cyc | Umbel | ? |
