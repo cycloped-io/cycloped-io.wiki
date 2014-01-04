@@ -1,6 +1,6 @@
 # OpenCyc
 
-http://sw.opencyc.org/concept/Mx4rMZF1vrKQEd2AAAAhm0jtOQ
+http://sw.opencyc.org/downloads/opencyc_owl_downloads_v4/opencyc-latest.owl.gz
 
 ## Errors
 
