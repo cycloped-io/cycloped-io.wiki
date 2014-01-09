@@ -16,6 +16,12 @@ Important SQL files:
   * `ll_title` - the name of the linked page `string`
 * redirect.sql.gz - redirect targets
   * check issue [19](/structureddynamics/wikipedia-umbel/issues/19)
+  * `rd_from` - the id of the redirect page `int`* 
+  * `rd_namespace` - the namespace of the redirect `int`
+  * `rd_title` - the title of the redirect `string`
+  * `rd_interwiki` - ? `string`
+  * `rd_fragment` - ? `string`
+
 * page.sql.gz - articles
   * `page_id` - the id of the page `int`
   * `page_namespace` - the namespace of the page `int` - [list of Wikipedia namespaces](http://en.wikipedia.org/wiki/Wikipedia%3ANamespace)
