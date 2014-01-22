@@ -41,3 +41,23 @@ equivalent to 0-6-0 in Whyte notation.
 County, Hawaii"]
 ["Marius songs", "Songs written by Marius"]
 ```
+
+Can't make table with lists.
+
+We present category with parents, parent causing cycle with parents and decision.
+
+**Non-profit organizations**
+- Categories requiring diffusion
+- Categories which are included in the JEL classification codes
+- Commons category with local link same as on Wikidata
+- Community-building organizations
+- Organizations by legal status
+- Social economy
+
+**Community-building organizations**
+- Community-based organizations
+- Community building
+- Community organizing
+- Non-profit organizations
+
+**Decision:** Non-profit organization is subcategory to Community-building organizations.
