@@ -4,3 +4,4 @@ Detailed information about Wikipedia categories processing
 * [[category name simplification]]
 * [[category syntax]]
 * [[category parsing]]
+* [[category mapping]]
