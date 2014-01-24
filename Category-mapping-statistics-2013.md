@@ -1,4 +1,4 @@
-== Automatic mapping with local heuristics
+## Automatic mapping with local heuristics
 
 | Categories         |  count |
 |--------------------|-------:|
@@ -12,7 +12,7 @@
 | Unique disambiguated cyc terms                          |  3362 |
 | All matched unique cyc terms                            |  8664 |
 
-=== Unique Cyc terms
+### Unique Cyc terms
 
 | Cyc terms (unique)                       | Code  | count |
 |------------------------------------------|-------|------:|
