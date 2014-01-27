@@ -25,3 +25,12 @@
 
 **Notes**:
 * translations are restricted only to the 10 most popular languages
+
+## Manual category mapping articles coverage
+
+| Articles | Count |
+| -------- | ----- |
+| having semantic category | 3 706 266 |
+| coveraged by SD mapping | 2 004 073 |
+| coveraged by A.Pohl mapping | 2 947 212 |
+| intersection of SD and A.Pohl | 1 995 006 |
