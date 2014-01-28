@@ -16,7 +16,6 @@
 | Task(s) | Code |  Description | Result |
 |---------|------|--------------|--------|
 | **February** | | | |
-
 | | `review-categories` | [Inspect categories and articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
 | | `map-missing-categories` | [Manualy/semi-automatically map missing Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
 | | `clean-categories` | [Cleaning of category names](/structureddynamics/wikipedia-umbel/issues/28) | Extended coverage of the mapping | 
