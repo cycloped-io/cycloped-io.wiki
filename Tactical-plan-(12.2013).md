@@ -6,8 +6,8 @@
 | | `review-cyc-umbel` | [Review missing concepts in Cyc that are present in Umbel](/structureddynamics/wikipedia-umbel/issues/22) | list of Umbel concepts that should be transfered to Cyc |
 | | `identify-category-parent` | [Identify parent **semantic** Wikipedia categries](/structureddynamics/wikipedia-umbel/issues/24) | Too specific Wikipedia categories mapped to Umbel concepts |
 | | `assign-categories` | [Assign Umbel concept to Wikipedia article based on `combine-mappings` and `indentify-parent`](/structureddynamics/wikipedia-umbel/issues/26) | Wikipedia articles with assigned Umbel concepts | 
-| | `review-categories` | [Inspect articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
-| | `map-missing-categories` | [Manualy/semi-automatically map missing Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
+| | `review-eponymous` | [Identify eponymous categories (i.e. categories with corresponding article)]() | Auxiliary data that are used during the mapping of the categories |
+| | `local-mapping` | [Automatically assign Wikipedia categories to Umbel concepts with local heuristics]() | Extend coveraget of manual mapping |
 
 ## Backlog
 
@@ -16,6 +16,9 @@
 | Task(s) | Code |  Description | Result |
 |---------|------|--------------|--------|
 | **February** | | | |
+
+| | `review-categories` | [Inspect categories and articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
+| | `map-missing-categories` | [Manualy/semi-automatically map missing Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
 | | `clean-categories` | [Cleaning of category names](/structureddynamics/wikipedia-umbel/issues/28) | Extended coverage of the mapping | 
 | | `fix-plural-singular` | [Fix plural/singular category name head assignment](/structureddynamics/wikipedia-umbel/issues/29) | Extended coverage of the mapping | 
 | | `compound-categories` | [Post-process compound categories](/structureddynamics/wikipedia-umbel/issues/30) | More specific classification for a large part of the articles | 
@@ -52,7 +55,6 @@
 | | | Review and expand mapping between schema.org and Umbel | |
 | | | Use cross-lingual data to identify prominent categories and mapping improvement | |
 | | | Use cross-lingual data to extend mapping coverage | |
-| | | review eponymous categories (i.e. categories with corresponding article) | |
 | | | parse stub-like categories | |
 
 
