@@ -114,3 +114,115 @@ We present category with parents, parent causing cycle with parents and decision
 **Decision:** Both have parent Politics by issue, so we delete relation in both directions.
 
 ---
+
+**Tropical flora**
+- Pantropical flora
+- Plants by habitat
+- Tropics
+
+**Pantropical flora**
+- Flora by region
+- Plants
+- Tropical flora
+
+**Decision:** Both removed.
+
+---
+
+**Bangladeshi Nobel laureates**
+- Bangladeshi people
+- Bengali Nobel laureates
+- Nobel laureates by nationality
+
+**Bengali Nobel laureates**
+- Bangladeshi Nobel laureates
+- Indian Nobel laureates
+
+**Decision:** Both removed.
+
+---
+
+**Arcade Comics**
+- Awesome Comics
+- Comic book publishing companies of the United States
+- Wikipedia categories named after media companies of the United States
+
+**Awesome Comics**
+- Arcade Comics
+- Comic book publishing companies of the United States
+- Defunct comics and manga publishing companies
+- Wikipedia categories named after media companies of the United States
+
+**Decision:** Both have parent Comic book publishing companies of the United States, so we delete relation in both directions.
+
+---
+
+**15th-century Byzantine people**
+- 15th-century Christians
+- 15th-century Greek people
+- 15th-century people by nationality
+- 15th century in the Byzantine Empire
+- Byzantine people by century
+- Roman people by century
+
+**15th-century Greek people**
+- 15th-century Byzantine people
+- 15th-century people by nationality
+- 15th century in Greece
+- Greek people by century
+- Underpopulated year categories
+
+**Decision:** Both have parent 15th-century people by nationality, so we delete relation in both directions.
+
+---
+
+**Catalans Dragons players**
+- AS Saint Estève players
+- Catalans Dragons
+- Rugby league players in France by club
+- XIII Catalan players
+
+**AS Saint Estève players**
+- Catalans Dragons players
+- Rugby league players in France by club
+
+**Decision:** Both have parent Rugby league players in France by club, so we delete relation in both directions.
+
+---
+
+**Musician video games**
+- Band-centric video games
+- Video game music
+- Video games by genre
+
+**Band-centric video games**
+- Musician video games
+- Video game music
+
+**Decision:**  Band-centric video games remains child of Musician video games.
+
+---
+
+**Protected areas of Hawaii (island)**
+- Geography of Hawaii (island)
+- Protected areas of Hawaii County, Hawaii
+- Protected areas of Hawaii by island
+
+
+**Protected areas of Hawaii County, Hawaii**
+- Geography of Hawaii (island)
+- Protected areas of Hawaii (island)
+- Protected areas of Hawaii by county
+- Visitor attractions in Hawaii County, Hawaii
+
+**Decision:** Both removed.
+
+---
+
+**Marius songs**
+- Songs written by Marius
+
+**Songs written by Marius**
+- Marius songs
+
+**Decision:** Both removed and added bot categories as child of Song writers by artist.
