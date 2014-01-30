@@ -80,3 +80,16 @@ The [results](Rejected-category-statistics-2013) of blacklisting administrative 
   redirects, lists, disambiguation, etc.)
 
 [Download the list of administrative categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/administrative.csv.gz)
+
+### Category names parsing
+
+We parsed category names using Stanford Parser to obtain noun phrase with head noun.
+
+### Category mapping
+
+First of all we marked [semantic category parents](Semantic-parents-in-Wikipedia-category-graph) using Cyc generalization realtion applied on head nouns of category names. Then found cycles (about 30) and resolved them manually.
+
+Current articles coverage going by semantic children is:
+* 78% using manual APohl mapping
+* 81% using automatic mapping
+* 89% using both
