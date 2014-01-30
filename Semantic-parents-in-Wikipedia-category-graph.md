@@ -226,3 +226,369 @@ We present category with parents, parent causing cycle with parents and decision
 - Marius songs
 
 **Decision:** Both removed and added bot categories as child of Song writers by artist.
+
+---
+
+**Scholars by subject**
+- Scholars
+- Scholars and academics by subject
+
+**Scholars and academics by subject**
+- Scholars by subject
+- Scholars and academics
+
+
+**Decision:** We remove (Scholars and academics by subject, Scholars
+by subject)  because of specialization.
+
+---
+
+**Footballers in England**
+- Footballers in England by club
+- Association footballers by country
+
+**Footballers in England by club**
+- Footballers in the United Kingdom by club
+- Footballers who have played in England
+
+**Footballers who have played in England**
+- Footballers who have played in the United Kingdom
+- Association footballers by country
+- Footballers in England
+
+
+**Decision:** We remove (Footballers in England, Footballers in
+England by club) because of specialization.
+
+---
+
+**People from Rhode Island**
+- People by state in the United States
+- People from the Providence metropolitan area
+
+**People from the Providence metropolitan area**
+- People from Greater Boston
+- People by metropolitan area in the United States
+- People by populated place in Rhode Island
+
+**People from Greater Boston**
+- People by metropolitan area in the United States
+- People by populated place in Rhode Island
+- People by populated place in Massachusetts
+- People by populated place in New Hampshire
+
+**People by populated place in Rhode Island**
+- People from Rhode Island
+- People by populated place in the United States by state
+
+
+**Decision:** Delete (People from the Providence metropolitan area,People from Greater Boston) and (People from Rhode Island,People from the Providence metropolitan area).
+
+---
+
+**Identity politics**
+- Politics and race
+- Cultural politics
+
+**Politics and race**
+- Politics by issue
+- Identity politics
+
+
+**Decision:** Both removed.
+
+---
+
+**Folk museums**
+- History museums
+- Ethnographic museums
+- Museums by type
+- Society museums
+
+**Ethnographic museums**
+- Anthropology museums
+- Folk art museums and galleries
+- Museums by type
+- Society museums
+
+**Folk art museums and galleries**
+- Art museums and galleries
+- Folk museums
+
+
+**Decision:** We remove (Ethnographic museums, Folk art museums and
+galleries) because is wrong
+
+---
+
+**People in English history**
+- English people
+- English people by period
+
+**English people by period**
+- English people
+- People in English history
+- British people by period
+- People by nationality and period
+
+
+**Decision:** Both removed.
+
+---
+
+**People from Sicily**
+- People of Sicilian descent
+- People by region in Italy
+- People by island in Italy
+
+**People of Sicilian descent**
+- Italian people
+- People of Italian descent
+- People from Sicily
+
+
+**Decision:** Both removed.
+
+---
+
+**Talent agents**
+- Sports agents
+- Literary agents
+- Music people
+
+**Literary agents**
+- Talent agents
+- People in literature
+- People associated with books
+
+
+**Decision:** Removed (Literary agents,Talent agents).
+
+---
+
+**House styles**
+- Architectural styles
+- American architectural styles
+
+**American architectural styles**
+- Architectural styles
+- House styles
+
+
+**Decision:** We remove (House styles, American architectural styles)
+because of specialization.
+
+---
+
+**Office buildings in Washington, D.C.**
+- Office buildings in the United States by city
+- Office buildings in the United States by state
+- Commercial buildings in Washington, D.C.
+
+**Commercial buildings in Washington, D.C.**
+- Office buildings in Washington, D.C.
+- Commercial buildings in the United States by state
+
+
+**Decision:** Both removed.
+
+---
+
+**Optical materials**
+- Materials
+- Transparent materials
+
+**Transparent materials**
+- Optical materials
+
+
+**Decision:** We remove (Optical materials,Transparent materials)
+
+---
+
+**Polish symbols**
+- National symbols of Poland
+
+**National symbols of Poland**
+- National symbols by nation
+- Polish symbols
+
+
+**Decision:** We remove (National symbols of Poland,Polish symbols)
+
+---
+
+**American people of Middle Eastern descent**
+- American people by ethnic or national origin
+- American people of Southwest Asian descent
+- People of Middle Eastern descent
+
+**American people of Southwest Asian descent**
+- American people of Middle Eastern descent
+- American people of Asian descent
+- People of Southwest Asian descent
+
+
+**Decision:** Both removed.
+
+---
+
+**People of Armenian descent**
+- People by ethnic or national descent
+- Ethnic Armenian people
+- People of Southwest Asian descent
+- People of Caucasian descent
+
+**Ethnic Armenian people**
+- People of Armenian descent
+- People by ethnicity
+
+
+**Decision:** We remove (Ethnic Armenian people,People of Armenian descent)
+
+---
+
+**People of the Tudor period**
+- People in Welsh history
+- 15th-century English people
+- 16th-century English people
+- 17th-century English people
+- 15th-century Irish people
+- 16th-century Irish people
+- 17th-century Irish people
+- 17th-century Welsh people
+- 16th-century Welsh people
+- 15th-century Welsh people
+- English people by period
+
+**16th-century English people**
+- English people by century
+- 16th-century people by nationality
+- People of the Tudor period
+- 16th-century European people
+
+
+**Decision:** We remove (16th-century English people,People of the Tudor period)
+
+---
+
+**People of the Tudor period**
+- People in Welsh history
+- 15th-century English people
+- 16th-century English people
+- 17th-century English people
+- 15th-century Irish people
+- 16th-century Irish people
+- 17th-century Irish people
+- 17th-century Welsh people
+- 16th-century Welsh people
+- 15th-century Welsh people
+- English people by period
+
+**16th-century Welsh people**
+- Welsh people by century
+- People of the Tudor period
+- 16th-century European people
+
+
+**Decision:** We remove (16th-century Welsh people,People of the Tudor period)
+
+---
+
+**People from Wolverhampton**
+- People by city or town in England
+- People from Staffordshire (before 1974)
+- People from Wolverhampton (district)
+- People from the Black Country
+- People educated at Wolverhampton Grammar School
+
+**People educated at Wolverhampton Grammar School**
+- People from Wolverhampton
+- People educated by school in the West Midlands (county)
+
+
+**Decision:** We remove (People from Wolverhampton,People educated at Wolverhampton Grammar School)
+
+---
+
+**High Holy Days**
+- Jewish holy days
+- Ten Days of Repentance
+
+**Ten Days of Repentance**
+- High Holy Days
+
+
+**Decision:** We remove (High Holy Days,Ten Days of Repentance)
+
+---
+
+**Minangkabau people**
+- Indonesian people by ethnic or national origin
+- People of Minangkabau descent
+- Malaysian Minangkabau people
+
+**People of Minangkabau descent**
+- People by ethnic or national descent
+- Minangkabau people
+
+
+**Decision:** Both removed.
+
+---
+
+**Minangkabau people**
+- Indonesian people by ethnic or national origin
+- People of Minangkabau descent
+- Malaysian Minangkabau people
+
+**Malaysian Minangkabau people**
+- Malaysian people by ethnic or national origin
+- Minangkabau people
+- Malaysian people of Indonesian descent
+
+
+**Decision:** We remove (Minangkabau people,Malaysian Minangkabau people) because of specialization.
+
+---
+
+**People of Swiss-German descent**
+- People by ethnic or national descent
+- People of Swiss descent
+- Swiss-German people
+
+**Swiss-German people**
+- Swiss people by ethnic or national origin
+- People of Swiss-German descent
+
+
+**Decision:** Both removed.
+
+---
+
+**English people of Ugandan descent**
+- People of Ugandan descent
+- English people by ethnic or national origin
+- English people of African descent
+- British people of Ugandan descent
+
+**British people of Ugandan descent**
+- British people by ethnic or national origin
+- People of Ugandan descent
+- English people of Ugandan descent
+
+
+**Decision:** Both have same parent People of Ugandan descent
+
+---
+
+**Catalans Dragons players**
+- Rugby league players in France by club
+- XIII Catalan players
+
+**XIII Catalan players**
+- Catalans Dragons players
+- Rugby league players in France by club
+
+
+**Decision:** Both have same parent Rugby league players in France by club
