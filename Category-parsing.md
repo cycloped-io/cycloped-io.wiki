@@ -2,7 +2,7 @@ By parsing the category names, we will be able to precisely identify the syntact
 
 ## Approach
 
-Stanford parser is a statistical parser. To create sentences from category names we add verb phrase "is/are good". Test 300 category names showed no difference in output between forms "is" and "are".
+Stanford parser is a statistical parser. To create sentences from category names we add verb phrase "is/are good". Test 300 category names showed no difference in output between forms "is" and "are". Also we removed part after comma, that precise place (e.g. People from Chicago, Illinois), because Stanford Parser do not handle it appropriately.  
 
 ## Tools and links
 
