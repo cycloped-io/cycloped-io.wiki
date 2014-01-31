@@ -4,3 +4,4 @@
 * [[Rejected category statistics 2013]] - statistics regarding the filtered Wikipedia categories
 * [[Coverage statistics 2013]] - statistics regarding the coverage of each classification method
 * [[Category mapping statistics 2013]] - statistics for Wikipedia category to Cyc/Umbel concept mapping
+* [[Category parsing statistics 2013]] - statistics for Wikipedia category names parsing
