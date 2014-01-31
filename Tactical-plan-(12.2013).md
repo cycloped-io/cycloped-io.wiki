@@ -6,8 +6,8 @@
 | | `review-cyc-umbel` | [Review missing concepts in Cyc that are present in Umbel](/structureddynamics/wikipedia-umbel/issues/22) | list of Umbel concepts that should be transfered to Cyc |
 | | `identify-category-parent` | [Identify parent **semantic** Wikipedia categries](/structureddynamics/wikipedia-umbel/issues/24) | Too specific Wikipedia categories mapped to Umbel concepts |
 | | `assign-categories` | [Assign Umbel concept to Wikipedia article based on `combine-mappings` and `indentify-parent`](/structureddynamics/wikipedia-umbel/issues/26) | Wikipedia articles with assigned Umbel concepts | 
-| | `review-eponymous` | [Identify eponymous categories (i.e. categories with corresponding article)]() | Auxiliary data that are used during the mapping of the categories |
-| | `local-mapping` | [Automatically assign Wikipedia categories to Umbel concepts with local heuristics]() | Extend coveraget of manual mapping |
+| | `review-eponymous` | [Identify eponymous categories (i.e. categories with corresponding article)](/structureddynamics/wikipedia-umbel/issues/36) | Auxiliary data that are used during the mapping of the categories |
+| | `local-mapping` | [Automatically assign Wikipedia categories to Umbel concepts with local heuristics](/structureddynamics/wikipedia-umbel/issues/20) | Extend coverage of manual mapping |
 
 ## Backlog
 
@@ -48,7 +48,7 @@
 | | `super-type-resolution` | Select specific reference concepts for poorly-developed articles | Improved depth of classification |
 | | `final-validation` | Validation of final results, broken down into well and poorly-developed articles | precision/recall metrics |
 | | `final-stats` | Compute final coverage and precision stats and error analysis for the mapping effort | Final statistical report |
-| | `final-documentaton` | Consolidate methodology approaches and task documentation into a final documenation in sequence of all approaches and results from the effort | Final documentation report |
+| | `final-documentation` | Consolidate methodology approaches and task documentation into a final documentation in sequence of all approaches and results from the effort | Final documentation report |
 | **Unassigned** | | | |
 | | | Investigate probabilistic-logic approach  | |
 | | | Review and expand mapping between schema.org and Umbel | |
