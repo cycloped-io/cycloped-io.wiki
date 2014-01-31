@@ -1,16 +1,8 @@
 By parsing the category names, we will be able to precisely identify the syntactic heads of the names, thus properly indicate the word or expression that describes the category the best. This will allow to identify the semantic parent of the category or will be the basis for mapping the category names to Umbel types.
 
-## Statistics
+## Approach
 
-* number of categories: 1 845 823
-* number of categories with 0 pages and 0 subcategories: 769 453
-* number of categories with >0 pages or >0 subcategories: 1 076 297
- * LIKE % stubs : 12 001
- * LIKE % articles : 37 832
- * LIKE % by % : 67 246
- * LIKE % in % : 33 9905
- * LIKE % of % : 170 827
- * REGEXP ^[0-9]{4}[^0-9] : 166 795
+Stanford parser is a statistical parser. To create sentences from category names we add verb phrase "is/are good". Test 300 category names showed no difference in output between forms "is" and "are".
 
 ## Tools and links
 
@@ -83,9 +75,6 @@ cop(good-7, are-6)
 root(ROOT-0, good-7)
 ```
 
-## Approach
-
-Stanford parser is a statistical parser. To create sentences from category names we add verb phrase "is/are good". Test 300 category names showed no difference in output between forms "is" and "are".
 
 Running time for 300 sentences:
 ```
@@ -125,26 +114,3 @@ We wrote some methods findoong head nouns:
 
 If all results was the same, it is believed to be correct. There is about [980k such category names](http://klon.wzks.uj.edu.pl/wiki-types/categories/sentences_agreed.gz). However there are false classified.
  
-## Syntactic trees
-
-We performed statistics about all syntactic trees. Top 10:
-
-| Tree (NP-only) | Count |
-| --- | --- |
-|(NP (NP=H (NNS=H )) (PP (IN=H ) (NP (NNP=H ))))| 44925|
-|(NP (JJ ) (NNS=H ))| 39851|
-|(NP (NNP ) (NNP ) (NNS=H ))| 33771|
-|(NP (NNP ) (NNP=H ))| 33019|
-|(NP (NP=H (CD=H )) (PP (IN=H ) (NP (NNP=H ))))| 26686|
-|(NP (NP=H (JJ ) (NNS=H )) (PP (IN=H ) (NP (NNP=H ))))| 25541|
-|(NP (NP=H (NNP=H )) (PP (IN=H ) (NP (NNP=H ))))| 25101|
-|(NP (NNP=H ))| 22086|
-|(NP (NP=H (CD ) (NNS=H )) (PP (IN=H ) (NP (NNP=H )))) | 20833|
-|(NP (JJ ) (NN ) (NNS=H ))| 19723|
-
-However there is 28426 different trees. First 100 covers 66% category names.
-
-Statistics in ODS format:
-* [All trees](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/data/tree_stats_all.csv?raw=true)
-* [Trees classified as postive](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/data/tree_stats_ok.csv?raw=true)
-* [Trees classified as negative](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/data/tree_stats_error.csv?raw=true)
