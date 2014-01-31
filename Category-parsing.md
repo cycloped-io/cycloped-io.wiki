@@ -1,5 +1,9 @@
 By parsing the category names, we will be able to precisely identify the syntactic heads of the names, thus properly indicate the word or expression that describes the category the best. This will allow to identify the semantic parent of the category or will be the basis for mapping the category names to Umbel types.
 
+## Tasks
+
+[Parsing of Wikipedia category names with full English parser](/structureddynamics/wikipedia-umbel/issues/4)
+
 ## Approach
 
 Stanford parser is a statistical parser. To create sentences from category names we add verb phrase "is/are good". Test 300 category names showed no difference in output between forms "is" and "are". Also we removed part after comma, that precise place (e.g. People from Chicago, Illinois), because Stanford Parser do not handle it appropriately.  
