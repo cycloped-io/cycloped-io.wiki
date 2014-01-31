@@ -1,4 +1,8 @@
-### Approachs
+### Tasks
+
+* [Filter out administrative categories](/structureddynamics/wikipedia-umbel/issues/15)
+
+### Approaches
 
 There are at least 3 means in Wikipedia, that indicate administrative categories:
 
