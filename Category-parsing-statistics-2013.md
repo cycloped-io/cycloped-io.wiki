@@ -10,6 +10,15 @@
  * LIKE % of % : 170 827
  * REGEXP ^[0-9]{4}[^0-9] : 166 795
 
+| Category names having | Count |
+| --- | --- |
+| preposition phrase | 617085 |
+| "," | 74565 |
+| ":" | 1845 |
+| "--" | 17595 |
+| brackets | 22767 |
+| all | 1076297 |
+
 ## Syntactic trees
 
 We performed statistics about all syntactic trees of category names. Top 10:
