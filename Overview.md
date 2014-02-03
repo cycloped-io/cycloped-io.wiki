@@ -74,14 +74,32 @@ So the first goal of category processing is their division into three groups:
 
 ### Administrative categories removal
 
-The first step TBC
+The first step in category processing is the removal of administrative categories. They don't 
+provide any classification related information, but pose serious problems for parsers, so they
+are removed.
+
+The identification of administrative categories is not straightforward. They can belong
+to some specific Wikipedia categories or include special templates, that indicate their
+administrative role. Also we use a set of words (such as 'articles', 'categories' etc.)
+that indicate with high probability that a given category is administrative. 
+The details of [administrative category identification](finding administrative categories) is
+provided on a separate wiki page.
+
+The [results](Rejected-category-statistics-2013) of blacklisting administrative categories are as follows:
+
+* 128245 categories were marked as administrative
+* 208717 concepts lost all their parent categories (but only 987 are regular articles, the other are
+  redirects, lists, disambiguation, etc.)
+
+[Download the list of administrative categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/administrative.csv.gz)
+
 
 ### Category name simplification
 
-Before this goal is achieved, the categories are preprocessed in order to simplify names that are 
-problematic for the parsers. E.g. names such as "Politicians from X, Y" pose to problems for the parser.
+Before the remaining categories are parsed they are preprocessed in order to simplify names that are 
+problematic for the parsers. E.g. names such as "Politicians from X, Y" pose two problems for the parser.
 First of all, the comma (and other punctuation marks) confuse the parser so it is removed. Still the
-processing cannot be straight forward, since comma also indicates linear constructions such as "Citis, 
+processing cannot be straightforward, since comma also indicates linear constructions such as "Citis, 
 towns and townships". This problem is not yet solved completely and is captured by [the relevant issue](/structureddynamics/wikipedia-umbel/issues/28).
 
 The second problem posed by theses categories is the prepositional expression that is a part of the 
@@ -91,18 +109,7 @@ are clustered into one name. Such name can be mapped at once making the process 
 It should be noted, however, that in future we [will exploit that 
 information](/structureddynamics/wikipedia-umbel/issues/28), in order to provide
 more specific classification for categories with such prepositional expressions.
-The simplifiaction process is described in detail on [a separate wiki page](Category-name-simplification).
-
-* [blacklist administrative categories](finding administrative categories)
-
-
-The [results](Rejected-category-statistics-2013) of blacklisting administrative categories are as follows:
-
-* 128245 categories were marked as administrative
-* 208717 concepts lost all their parent categories (but only 987 are regular articles, the other are
-  redirects, lists, disambiguation, etc.)
-
-[Download the list of administrative categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/administrative.csv.gz)
+The [simplifiaction process](Category-name-simplification) is described in detail on a separate wiki page.
 
 ### Category names parsing
 
