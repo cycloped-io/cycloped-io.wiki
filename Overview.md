@@ -87,7 +87,7 @@ provided on a separate wiki page.
 
 The [results](Rejected-category-statistics-2013) of blacklisting administrative categories are as follows:
 
-* 128245 categories were marked as administrative
+* 128245 categories were marked as administrative (of about 1 million categories)
 * 208717 concepts lost all their parent categories (but only 987 are regular articles, the other are
   redirects, lists, disambiguation, etc.)
 
@@ -113,7 +113,34 @@ The [simplifiaction process](Category-name-simplification) is described in detai
 
 ### Category names parsing
 
-We parsed category names using Stanford Parser to obtain noun phrase with head noun.
+After the categories are pre-processed, they are parsed using Stanford Parser. The primary
+goal is to identify the syntactic head of the category name. This is done in order to extract the 
+expressions that most precisely indicates the concept (e.g. Cyc term or Umbel concept) that
+catches the category meaning. If that expression is in plural, it has a good chance to
+be a general concept (such as dog) as contrasted with a proper name, that usually is in singular.
+
+In our previous research we used only POS tagger to identify the words that were in plural. 
+However this strategy was to simplistic and caused major errors (e.g. when two plural words were present
+in the name). A full parser has a better chance to identify the correct head and as a result
+provide identify the core expression that could be mapped to the concept.
+
+Still there are problems. First of all Stanford parser does not have any concept of valid/invalid
+sentence. So parsing sentences "Dogs are good" and "Dogs is good" gives exactly the same results,
+while such expressions could be used to separate plural from singular expressions in one sweep.
+Moreover its noun dictionary is pretty small (if any), so words that only look like plurals (e.g. 
+mathematics) are recognized as plurals and words that have the same singular and plural form
+(such as aircraft) are recognized as singulars. The last problem is connected with the fact that some
+proper names are in plural, e.g. United States. So in the last case even though the parser does
+good job in indicating the plural head the category might be mapped to "states" which is wrong.
+
+To overcome the first problem we plan to use a supplementary parser, e.g. a link-grammar parser.
+It allows for telling apart valid expressions from invalid, thus recognizing "semantic" categories
+in one step. Alternatively we can provide [lists of irregular nouns] (e.g. taken from wikidict) to
+recognize the heads that are in plural. To recognize the names that are not general concepts, we
+could use mechanism for distinguishing individuals from concepts, e.g. by checking links of
+their articles (if linked by eponymous category link). 
+
+More detailed description of [category parsing](/structureddynamics/wikipedia-umbel/wiki/Category-parsing).
 
 ### Category mapping
 
