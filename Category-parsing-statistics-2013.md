@@ -10,6 +10,8 @@
  * LIKE % of % : 170 827
  * REGEXP ^[0-9]{4}[^0-9] : 166 795
 
+### Parsed with Stanford Parser
+
 | Category names having | Count |
 | --- | --- |
 | preposition phrase | 617085 |
