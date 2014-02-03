@@ -109,6 +109,7 @@ are clustered into one name. Such name can be mapped at once making the process 
 It should be noted, however, that in future we [will exploit that 
 information](/structureddynamics/wikipedia-umbel/issues/28), in order to provide
 more specific classification for categories with such prepositional expressions.
+
 The [simplifiaction process](Category-name-simplification) is described in detail on a separate wiki page.
 
 ### Category names parsing
@@ -140,7 +141,7 @@ recognize the heads that are in plural. To recognize the names that are not gene
 could use mechanism for distinguishing individuals from concepts, e.g. by checking links of
 their articles (if linked by eponymous category link). 
 
-More detailed description of [category parsing](/structureddynamics/wikipedia-umbel/wiki/Category-parsing).
+The [category parsing](Category-parsing) is described in detail on a separate wiki page.
 
 ### Category mapping
 
