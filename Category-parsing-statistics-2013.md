@@ -17,6 +17,7 @@
 | ":" | 1845 |
 | "--" | 17595 |
 | brackets | 22767 |
+| recognized word as VBZ (e.g. matches, shows) | 3624 |
 | all | 1076297 |
 
 ## Syntactic trees
