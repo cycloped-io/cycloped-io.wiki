@@ -66,12 +66,35 @@ On the other hand, there are many categories, that do not provide information on
 
 There are also categories that are only relevant for the Wikipedia maintenance procedures. These are **administrative categories** and in most of the cases they lack information that could be used during the classification. However, there are important exceptions, e.g. **stubs**, that might indicate the entity type. So at least some of the administrative categories should be treated with care.
 
-### Category pre-processing
+So the first goal of category processing is their division into three groups:
 
-During the pre-processing of categories we:
+* semantic categories (with plural heads)
+* topic categories (with singular heads)
+* administrative categories (not concerned in classification)
+
+### Administrative categories removal
+
+The first step TBC
+
+### Category name simplification
+
+Before this goal is achieved, the categories are preprocessed in order to simplify names that are 
+problematic for the parsers. E.g. names such as "Politicians from X, Y" pose to problems for the parser.
+First of all, the comma (and other punctuation marks) confuse the parser so it is removed. Still the
+processing cannot be straight forward, since comma also indicates linear constructions such as "Citis, 
+towns and townships". This problem is not yet solved completely and is captured by [the relevant issue](/structureddynamics/wikipedia-umbel/issues/28).
+
+The second problem posed by theses categories is the prepositional expression that is a part of the 
+category name. Although it is usually well processed by the parser, it complicates the processing
+of the name of the category. When the prepositional expression is removed, much of the categories
+are clustered into one name. Such name can be mapped at once making the process more robust. 
+It should be noted, however, that in future we [will exploit that 
+information](/structureddynamics/wikipedia-umbel/issues/28), in order to provide
+more specific classification for categories with such prepositional expressions.
+The simplifiaction process is described in detail on [a separate wiki page](Category-name-simplification).
 
 * [blacklist administrative categories](finding administrative categories)
-* [simplify categories that contain prepositions and commas](Category-name-simplification)
+
 
 The [results](Rejected-category-statistics-2013) of blacklisting administrative categories are as follows:
 
