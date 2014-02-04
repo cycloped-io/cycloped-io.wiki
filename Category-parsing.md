@@ -6,7 +6,15 @@ By parsing the category names, we will be able to precisely identify the syntact
 
 ## Approach
 
-Stanford parser is a statistical parser. To create sentences from category names we add verb phrase "is/are good". Test 300 category names showed no difference in output between forms "is" and "are". Also we removed part after comma, that precise place (e.g. People from Chicago, Illinois), because Stanford Parser do not handle it appropriately.  
+We use Stanford parser to parse names of categories in English Wikipedia.
+Stanford parser is a statistical parser. To create sentences from category names we added a verb phrase "are good", e.g. "American politicians are good", assuming that the relevant category names should be
+in plural. Tests preformed on 300 category names showed no difference in output between forms "is" and "are". It shows that, unlike link-grammar parsers, Stanford parser has no meaning of well-formedness of 
+a sentence. 
+
+Some of the names of categories include punctuation marks, commas in particular that pose serious 
+problems for the Stanford Parse. Thus we removed the part after comma, in cases where the word
+after the comma was used to disambiguate places (e.g. People from Chicago, Illinois). The problem 
+of [category name preprocessing](category-name-simplification) is described on a separate wiki page.
 
 ## Tools and links
 
