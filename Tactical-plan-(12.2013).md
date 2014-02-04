@@ -27,6 +27,8 @@
 
 [[Tactical plan overview (12.2013)]]
 
+| Task(s) | Code |  Description | Result |
+|---------|------|--------------|--------|
 | **March** | | | | 
 | | `infobox-mapping` | Review and mapping of infoboxes to Umbel concepts | direct mapping of infoboxes that will be used in article classification |
 | | `infobox-assign` | Assign infobox-based concepts to articles | Articles with Umbel concepts assigned (via infoboxes)
