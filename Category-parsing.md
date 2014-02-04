@@ -20,14 +20,16 @@ of [category name preprocessing](category-name-simplification) is described on a
 
 [Links to Stanford parser and documentation](Tools#stanford-parser)
 
-Command and arguments used to parse category names:
+The parser is distributed as a Java .jar so it requires Java Runtime Environment. To parse 
+a file containing names of categories in following lines, we used the following command:
 ```bash
 java -Xmx4g -cp stanford-parser.jar:stanford-parser-3.2.0-models.jar 
 edu.stanford.nlp.parser.lexparser.LexicalizedParser -outputFormat "oneline, typedDependenciesCollapsed" 
 -outputFormatOptions "markHeadNodes" -sentences newline -retainTmpSubcategories 
 edu/stanford/nlp/models/lexparser/englishPCFG.ser.gz [FILE]
 ```
-Example output for one line FILE:
+
+Example output for one category name looks as follows:
 ```
 (ROOT 
   (S=H 
@@ -43,12 +45,17 @@ prep_in(disasters-2, Verde-5)
 cop(good-7, are-6)
 root(ROOT-0, good-7)
 ```
+The description of the grammatical categories and relations is provided in a [PDF parser 
+manual](http://nlp.stanford.edu/software/dependencies_manual.pdf).
 
 ### Argument -retainTmpSubcategories
 
+We have also experimented with the swithc -retainTmpSubactegories. According to the documentation:
+
 > Note that using the -retainTmpSubcategories option is necessary to get the best results in the typed dependencies output recognizing temporal noun phrases ("last week", "next February").
 
-In the test 300 category names this argument influenced one:
+In the test with 300 category names this argument influenced only one example. The results **with**
+-retainTmpSubcategories:
 ```
 (ROOT 
   (S=H 
@@ -66,7 +73,7 @@ cop(good-7, are-6)
 root(ROOT-0, good-7)
 ```
 
-Without -retainTmpSubcategories:
+The result **without** -retainTmpSubcategories:
 ```
 (ROOT 
   (S=H 
@@ -82,9 +89,9 @@ nsubj(good-7, season-5)
 cop(good-7, are-6)
 root(ROOT-0, good-7)
 ```
+Thus we didn't apply this option when parsing the remaining categories.
 
-
-Running time for 300 sentences:
+The running time for 300 sentences was as follows:
 ```
 Parsed 2188 words in 300 sentences (371.98 wds/sec; 51.00 sents/sec).
 
@@ -93,9 +100,16 @@ user	0m12.841s
 sys	0m0.187s
 ```
 
-## Results
+It should be noted that in some cases, when the parser was running for a longer period of time it
+crashed, due to memory problems. It is better to split the task into smaller tasks that run 
+in parallel.
+
+It should be also noted, that the parsing is influenced by some env-variables. According
+to the documentation:
 
 > Watch out about encoding. Despite of information in documentation of Stanford Parser and setting argument `-encoding utf-8`, encoding depends on system locale.
+
+We solved this problem by modifying the environment as follows:
 
 ```
 export LC_ALL=pl_PL.UTF-8
@@ -103,22 +117,35 @@ export LANG=pl_PL.UTF-8
 export LANGUAGE=pl_PL.UTF-8
 ```
 
+
+## Results
 ```
 Parsed file: all_sentences [1076297 sentences].
 Parsed 7745332 words in 1076297 sentences (342,05 wds/sec; 47,53 sents/sec).
 ```
 
-* all categories having pages or subcategories - http://klon.wzks.uj.edu.pl/wiki-types/categories/categories.gz
-* categories parsed by Stanford Parser - http://klon.wzks.uj.edu.pl/wiki-types/categories/parsed_categories.gz
+* categories with at least one page or subcategory - http://klon.wzks.uj.edu.pl/wiki-types/categories/categories.gz
+* all categories - http://klon.wzks.uj.edu.pl/wiki-types/categories/parsed_categories.gz
 
-# Analysis
+## Head nouns
 
-## Searching head nouns
+Although the parser constructs a full parse-tree, the identification of the head noun is not
+straightforward. We applied several methods for finding the head noun: 
 
-We wrote some methods findoong head nouns:
 * using dependency to word good: nsubj(good, HEAD_NOUN)
 * first noun phrase (NP) marked as head using BFS and DFS
 * first noun phrase in plural using BFS and DFS
 
-If all results was the same, it is believed to be correct. There is about [980k such category names](http://klon.wzks.uj.edu.pl/wiki-types/categories/sentences_agreed.gz). However there are false classified.
+If results of all the methods were the same, it was assumed that the head is identified correctly, which
+applies to the majority of categories, i.e. [980k](http://klon.wzks.uj.edu.pl/wiki-types/categories/sentences_agreed.gz).
  
+## Final notes
+
+Stanford Parser does not seem to be best suited for the task of finding the (plural) head none of 
+the category names. As it was stated, it does not have a notion of a valid/invalid sentence, thus
+"is/are good" expression is not exploited. What is more some singular nones (such as mathematics)
+are recognized as plurals and some plurals (such as aircraft) as singulars.
+
+We experimented with a [link-parser]() and the results were more promising, especially with respect
+to the identification of plural head nouns. We plan to use this kind of parser to process compound
+categories. This will probably simplify the name deconstruction process.
