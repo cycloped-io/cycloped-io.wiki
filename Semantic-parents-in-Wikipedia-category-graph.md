@@ -26,4 +26,4 @@ There are 39 cycles analyzing only semantic parents.
 
 # Removing cycles
 
-[Cycles-in-Wikipedia-taxonomy]
+[[Cycles in Wikipedia taxonomy]]
