@@ -177,11 +177,48 @@ semantic category. As a result even articles belonging to categories whose heads
 to Cyc/Umbel may be covered by the classification, assuming the proper semantic parent relationship
 was established (e.g. *humorists* -(child of)- *people* -(mapped to Umbel)- *Person*). 
 
-
 ### Category mapping
 
+The mapping of categories to Cyc/Umbel concept can be done by:
+* manually or semi-automatically mapping Wikipedia categories to Umbel concepts
+* automatically mapping these categories to Umbel concepts
 
-Current articles coverage going by semantic children is:
-* 78% using manual APohl mapping
-* 81% using automatic mapping
+In previous approaches the first strategy was used. As a result we have two files
+* A. Pohl mapping between Wikipedia categories and Cyc concepts
+* SD mapping between Wikipedia Categories and Umbel concepts
+
+These mappings partly overlap, but there are also some differences. The primary
+being the fact, that neither Cyc nor Umbel has a full mapping to the other.
+So the we had to [rebuild the mapping between Cyc and Umbel](TODO) and 
+[review the differences](/structureddynamics/wikipedia-umbel/issues/22).
+
+The problem with the manual mapping is that it's not scalable. It requires substantial amount
+of work, still only several thousands of distinct concepts (approx. 2-3) were mapped to Wikipedia
+categories. We find this approach is suboptimal.
+
+That's why we devised a fully automatic approach towards mapping. It assumes that the 
+mapping is done is two steps:
+* using local heuristics
+* using global (taxonomy-wide) heuristics
+
+The first step is targeted at individual categories - we generate the list of candidate mappings,
+then we filter out the concepts that don't fulfill certain requirements (e.g. are not Cyc collections
+or are not mapped to nouns) and then try to disambiguate the mapping, by computing the match
+between *local* neighborhood of the Wikipedia category and the corresponding Cyc concept. 
+
+Then we apply the global (taxonomy-wide) heuristic (this is work-in-progress). The algorithm tries
+to disambiguate and map the Wikipedia categories taking into account each Wikipedia taxonomy 
+(established via semantic parents). In that case, the score for the whole set of categories in one
+taxonomy is more relevant that the scores assigned to each of the categories using local heuristic.
+It also allows for establishing mapping for categories, that have zero score according to local 
+heuristic. So far this procedure was not applied.
+
+Current articles coverage (using semantic parent relationships; articles lacking categories that
+are not administrative or lack plural head are excluded) is as follows:
+* 78% using manual A. Pohl mapping
+* 81% using automatic mapping with local heuristic
 * 89% using both
+
+SD mapping turned out to be largely a subset of A. Pohl mapping.
+
+TODO download results of the mapping
