@@ -14,11 +14,19 @@ For every relation category-parent:
 
 Use another taxonomy, e.g. WordNet.
 
+# Cycles
+
+Cycles detection algorithm is trivial DFS remembering visited nodes. It is going up, by parents, because semantic children have not representation in database and need to be calculated.
+
+1. For every globally not visited category run cycle detection procedure:
+   * mark visited category as locally and globally
+   * run procedure for every semantic parent with copy of locally visited categories as argument
+
+There are 39 cycles analyzing only semantic parents.
+
 # Removing cycles
 
-Analyzing only semantic parents there are 39 cycles, that was resolved manually.
-
-We present category with parents, parent causing cycle with parents and decision.
+We present category with parents, parent causing cycle with parents and decision how we resolved cycle.
 
 **Non-profit organizations**
 - Categories requiring diffusion
