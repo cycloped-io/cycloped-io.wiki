@@ -12,3 +12,4 @@ Conferences:
 * [IJCAI](http://ijcai.org/)
 * [KR](http://www.kr.org/)
 * [ECAI](http://www.eccai.org/ecai.shtml)
+* [WikiSym, OpenSym?](http://wikisym.org/os2014/submission/)
