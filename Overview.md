@@ -137,7 +137,8 @@ good job in indicating the plural head the category might be mapped to "states" 
 
 To overcome the first problem we plan to use a supplementary parser, e.g. a link-grammar parser.
 It allows for telling apart valid expressions from invalid, thus recognizing "semantic" categories
-in one step. Alternatively we can provide [lists of irregular nouns] (e.g. taken from wikidict) to
+in one step. Alternatively we can provide [lists of irregular 
+nouns](/structureddynamics/wikipedia-umbel/issues/29) (e.g. taken from wikidict) to
 recognize the heads that are in plural. To recognize the names that are not general concepts, we
 could use mechanism for distinguishing individuals from concepts, e.g. by checking links of
 their articles (if linked by eponymous category link). 
