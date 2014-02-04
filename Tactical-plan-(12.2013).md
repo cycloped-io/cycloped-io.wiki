@@ -11,8 +11,13 @@
 | | `review-sentence` | [Review mapping of sentence heads to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/32) | Identification of popular heads that were not mapped | 
 | | `map-missing-sentence` | [Map most popular sentence heads to Umbel types](/structureddynamics/wikipedia-umbel/issues/33) | Extend coverage of `sentence-disambiguate` | 
 
-
 ## In review
+
+| Issues | Code |  Description | Result |
+|---------|------|--------------|--------|
+| | `category-filter` | [Filter administrative categories](/structureddynamics/wikipedia-umbel/issues/15) |  non-semantic categories are filtered out |
+
+## In progress
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
@@ -26,7 +31,6 @@
 | | `wm-load` | [Loading of extracted Wikipedia data to specialized database (ROD)](/structureddynamics/wikipedia-umbel/issues/2) | fast and flexible access to Wikipedia data|
 | | `dbpedia-load` | [Loading of auxiliary DBpedia data to ROD](/structureddynamics/wikipedia-umbel/issues/3) | some important data that are not extracted by WM (see below) |
 | | `dump-parse` | [Parse Wikipedia SQL dumps](/structureddynamics/wikipedia-umbel/issues/6) | most accurate category-article links |
-| | `category-filter` | [Filter administrative categories](/structureddynamics/wikipedia-umbel/issues/15) |  non-semantic categories are filtered out |
 | | `category-parse` | [Parsing of Wikipedia category names with full English parser](/structureddynamics/wikipedia-umbel/issues/4) | category names with proper syntactic heads |
 | | `sentence-parse` | [Parsing of first sentences in Wikipedia articles](/structureddynamics/wikipedia-umbel/issues/5) | first sentences with most probable category names identified |
 
