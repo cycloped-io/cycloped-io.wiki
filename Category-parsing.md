@@ -16,13 +16,9 @@ problems for the Stanford Parse. Thus we removed the part after comma, in cases 
 after the comma was used to disambiguate places (e.g. People from Chicago, Illinois). The problem 
 of [category name preprocessing](category-name-simplification) is described on a separate wiki page.
 
-## Tools and links
-
-* Stanford Parser - http://nlp.stanford.edu/software/lex-parser.shtml
-* Penn Treebank II Tags - http://bulba.sdsu.edu/jeanette/thesis/PennTags.html
-* Stanford typed dependencies manual - http://nlp.stanford.edu/software/dependencies_manual.pdf
-
 ## Usage
+
+[Links to Stanford parser and documentation](Tools#Stanford-parser)
 
 Command and arguments used to parse category names:
 ```bash
