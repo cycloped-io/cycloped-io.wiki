@@ -17,7 +17,7 @@
 |---------|------|--------------|--------|
 | [15](/structureddynamics/wikipedia-umbel/issues/15) | `category-filter` | [Filter administrative categories](/structureddynamics/wikipedia-umbel/issues/15) |  non-semantic categories are filtered out |
 
-## In progress
+## For review
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
