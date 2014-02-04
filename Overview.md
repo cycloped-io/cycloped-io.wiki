@@ -114,7 +114,8 @@ The [simplifiaction process](Category-name-simplification) is described in detai
 
 ### Category names parsing
 
-After the categories are pre-processed, they are parsed using Stanford Parser. The primary
+After the categories are pre-processed, they are [parsed using Stanford Parser](Category-parsing).
+The primary
 goal is to identify the syntactic head of the category name. This is done in order to extract the 
 expressions that most precisely indicates the concept (e.g. Cyc term or Umbel concept) that
 catches the category meaning. If that expression is in plural, it has a good chance to
@@ -141,7 +142,8 @@ recognize the heads that are in plural. To recognize the names that are not gene
 could use mechanism for distinguishing individuals from concepts, e.g. by checking links of
 their articles (if linked by eponymous category link). 
 
-The [category parsing](Category-parsing) is described in detail on a separate wiki page.
+The [results of category parsing](Category-parsing-statistics-2013) are described
+in detail on a separate wiki page.
 
 ### Semantic parent identification
 
