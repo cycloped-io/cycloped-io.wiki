@@ -34,9 +34,9 @@
 | | `infobox-assign` | [Assign infobox-based concepts to articles](/structureddynamics/wikipedia-umbel/issues/44) | Articles with Umbel concepts assigned (via infoboxes)
 | | `dbpedia-mapping` | [Review and mapping of DBpedia types to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/45) | direct mapping of DBpedia types to Umbel concepts |
 | | `identify-lists` | [Identify Wikipedia list pages](/structureddynamics/wikipedia-umbel/issues/46) | List of list pages in Wikiepdia |
-| | `map-lists` | Map list pages to Umbel concepts | Wikipedia list page to concept mapping |
-| | `assign-lists` | Assign list-based Umbel concept | Wikipedia articles with assigned concepts (via lists) |
-| | `identify-disambig` | Identify Wikipedia disambiguation pages | List of disambiguation pages in Wikipedia |
+| | `map-lists` | [Map list pages to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/47) | Wikipedia list page to concept mapping |
+| | `assign-lists` | [Assign list-based Umbel concept](/structureddynamics/wikipedia-umbel/issues/48) | Wikipedia articles with assigned concepts (via lists) |
+| | `identify-disambig` | [Identify Wikipedia disambiguation pages](/structureddynamics/wikipedia-umbel/issues/49) | List of disambiguation pages in Wikipedia |
 | **April** | | | |
 | | `map-disambig` | Map disambiguation pages to Umbel concepts | Disambig pages to concept mapping |
 | | `assign-disambig` | Assign disambig-based Umbel concepts | Wikipedia articles with assigned concepts (via disambig) |
