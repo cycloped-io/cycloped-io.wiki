@@ -1,6 +1,6 @@
 ## Current tasks - February
 
-| Task(s) | Code |  Description | Result |
+| Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
 | | `review-categories` | [Inspect categories and articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
 | | `map-missing-categories` | [Manualy/semi-automatically map missing Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
@@ -14,7 +14,7 @@
 
 ## In review - January
 
-| Task(s) | Code |  Description | Result |
+| Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
 | | `combine-category-mappings` | [Combine Wikipedia category-to-Umbel concept mapping from SD and A. Pohl](/structureddynamics/wikipedia-umbel/issues/21) | category-to-concept mapping|
 | | `review-cyc-umbel` | [Review missing concepts in Cyc that are present in Umbel](/structureddynamics/wikipedia-umbel/issues/22) | list of Umbel concepts that should be transfered to Cyc |
@@ -27,14 +27,13 @@
 
 [[Tactical plan overview (12.2013)]]
 
-| Task(s) | Code |  Description | Result |
+| Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
 | **March** | | | | 
-| | `infobox-mapping` | Review and mapping of infoboxes to Umbel concepts | direct mapping of infoboxes that will be used in article classification |
-| | `infobox-assign` | Assign infobox-based concepts to articles | Articles with Umbel concepts assigned (via infoboxes)
-| | `dbpedia-mapping` | Review and mapping of DBpedia types to Umbel concepts | direct mapping of DBpedia types to Umbel concepts |
-| | `dbpedia-assign` | Assign DBpedia types-based concepts to articles | Articles with Umbel concepts assigned (via DBpedia) |
-| | `identify-lists` | Identify Wikipedia list pages | List of list pages in Wikiepdia |
+| | `infobox-mapping` | [Review and mapping of infoboxes to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/43) | direct mapping of infoboxes that will be used in article classification |
+| | `infobox-assign` | [Assign infobox-based concepts to articles](/structureddynamics/wikipedia-umbel/issues/44) | Articles with Umbel concepts assigned (via infoboxes)
+| | `dbpedia-mapping` | [Review and mapping of DBpedia types to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/45) | direct mapping of DBpedia types to Umbel concepts |
+| | `identify-lists` | [Identify Wikipedia list pages](/structureddynamics/wikipedia-umbel/issues/46) | List of list pages in Wikiepdia |
 | | `map-lists` | Map list pages to Umbel concepts | Wikipedia list page to concept mapping |
 | | `assign-lists` | Assign list-based Umbel concept | Wikipedia articles with assigned concepts (via lists) |
 | | `identify-disambig` | Identify Wikipedia disambiguation pages | List of disambiguation pages in Wikipedia |
@@ -60,5 +59,7 @@
 | | | Use cross-lingual data to identify prominent categories and mapping improvement | |
 | | | Use cross-lingual data to extend mapping coverage | |
 | | | parse stub-like categories | |
+| | `dbpedia-assign` | Assign DBpedia types-based concepts to articles | Articles with Umbel concepts assigned (via DBpedia) |
+
 
 
