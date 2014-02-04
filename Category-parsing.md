@@ -1,8 +1,10 @@
-By parsing the category names, we will be able to precisely identify the syntactic heads of the names, thus properly indicate the word or expression that describes the category the best. This will allow to identify the semantic parent of the category or will be the basis for mapping the category names to Umbel types.
-
 ## Tasks
 
-[Parsing of Wikipedia category names with full English parser](/structureddynamics/wikipedia-umbel/issues/4)
+* [Parsing of Wikipedia category names with full English parser](/structureddynamics/wikipedia-umbel/issues/4)
+
+## Overview
+
+By parsing the category names, we will be able to precisely identify the syntactic heads of the names, thus properly indicate the word or expression that describes the category the best. This will allow to identify the semantic parent of the category or will be the basis for mapping the category names to Umbel types.
 
 ## Approach
 
