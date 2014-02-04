@@ -123,7 +123,7 @@ be a general concept (such as dog) as contrasted with a proper name, that usuall
 In our previous research we used only POS tagger to identify the words that were in plural. 
 However this strategy was to simplistic and caused major errors (e.g. when two plural words were present
 in the name). A full parser has a better chance to identify the correct head and as a result
-provide identify the core expression that could be mapped to the concept.
+correctly identify the core expression that could be mapped to the concept.
 
 Still there are problems. First of all Stanford parser does not have any concept of valid/invalid
 sentence. So parsing sentences "Dogs are good" and "Dogs is good" gives exactly the same results,
@@ -143,9 +143,34 @@ their articles (if linked by eponymous category link).
 
 The [category parsing](Category-parsing) is described in detail on a separate wiki page.
 
+### Semantic parent identification
+
+The classification of articles into Umbel taxonomy using Wikipedia categories is based on the 
+fact, that the articles belong to the respective categories and the categories are mapped to
+the respective Cyc/Umbel concepts. However, since the categories are preprocessed, simplified
+and not all categories have their counterparts in Umbel (Wikipedia contains approx. 1 million
+categories, while Umbel only 26 concepts), not all of them will be directly mapped. But the 
+articles that belong to these categories has to be classified. This is why we try to extract
+a taxonomy of categories from the Wikipedia category system. 
+
+Each Wikipedia category belongs to at least one other Wikipedia category, but although in many
+cases this links indicates generalization relation (e.g. "Soviet and Russian bomber aircraft" 
+belongs to "Soviet and Russian military aircraft" category; we call such categories *semantic
+parents* of the category in question) there are many, that indicate only
+some relationship, but not (semantic) generalization. This is why the taxonomy cannot be 
+taken as-is from Wikipedia. What is more there are cycles in the category graph, that has to
+be removed.
+
+To solve the first problem we marked [semantic category parents](Semantic-parents-in-Wikipedia-category-graph) using Cyc generalization realtion applied on plural head nouns of category names. Still since
+Wikipedia category system is much more developed, there are category heads, that doesn't have their 
+counterparts in Cyc (e.g. Humorists). In future we plan to use [Wordnet to solve the problem
+of missing semantic category parents](/structureddynamics/wikipedia-umbel/issues/42). 
+
+When the semantic-parent relationships were established we used [graph-walking algorithm] to identify
+the cycles in the taxonomy. The identified cycles (around 30) were removed manually.
+
 ### Category mapping
 
-First of all we marked [semantic category parents](Semantic-parents-in-Wikipedia-category-graph) using Cyc generalization realtion applied on head nouns of category names. Then found cycles (about 30) and resolved them manually.
 
 Current articles coverage going by semantic children is:
 * 78% using manual APohl mapping
