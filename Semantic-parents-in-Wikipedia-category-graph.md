@@ -1,29 +1,46 @@
-# Approach
+## Tasks
 
-Decision, if parent relation is semantic, is made on existence genls relation between theirs noun heads.
+* [Identify parent semantic Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/24)
 
-## Algorithm:
+## Approach
 
-For every relation category-parent:
+The Wikipedia category system indicates that categories belong to other super-categories. This is 
+the bases for the algorithm. Still not all super-categories are **semantic parents** of a given
+category. Only if they are supertypes of the category, they are considered their semantic parents.
+To recognize the semantic parents we use Cyc @genls@ relation. So far we apply this relation
+only to head nouns of the categories, without any pre- or post-processing. So there might be 
+false positives, especially since the name is not disambiguated. Still we don't expect many such
+problems, since we only categorize the relationship for immediate parents of a given Wikipedia
+category.
 
-1. Find possible Cyc terms for category.
-2. Find possible Cyc terms for parent category.
-3. If any Cyc terms for category is in relation of generalization (genls) to Cyc term for parent category, then it is semantic relation. 
+In future we plan to expand this approach by taking into account [Wordnet hyperonymy 
+relations](/structureddynamics/wikipedia-umbel/issues/42). 
+It will be probably restricted only to the categories that are orphaned according to the
+previous approach.
 
-# Future
+## Algorithm
+
+For every Wikipedia category-parent relationship:
+
+1. Find candidate Cyc terms for the child category.
+2. Find candidate Cyc terms for the parent category.
+3. If any Cyc candidate term of the child category is in relation of generalization (genls) to 
+   a Cyc candidate term for the parent category, then it is a semantic relationship. 
+
+## Future
 
 Use another taxonomy, e.g. WordNet.
 
-# Cycles
+## Cycles
 
-Cycles detection algorithm is trivial DFS remembering visited nodes. It is going up, by parents, because semantic children have not representation in database and need to be calculated.
+Cycles detection algorithm is trivial DFS remembering visited nodes. It is going up, by following 
+semantic parent relationship, because that relation is not stored in the database, before the
+cycles are removed.
 
 1. For every globally not visited category run cycle detection procedure:
-   * mark visited category as locally and globally
+   * mark category as visited locally and globally
    * run procedure for every semantic parent with copy of locally visited categories as argument
 
-There are 39 cycles analyzing only semantic parents.
+There were 39 cycles detected withing the semantic taxonomy of Wikipedia.
 
-# Removing cycles
-
-[[Cycles in Wikipedia taxonomy]]
+These categories with the decisions are documented on [[Cycles in Wikipedia taxonomy]] wiki page.
