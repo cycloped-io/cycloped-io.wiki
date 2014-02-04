@@ -1,4 +1,4 @@
-## Current tasks - february
+## Current tasks - February
 
 | Task(s) | Code |  Description | Result |
 |---------|------|--------------|--------|
@@ -12,7 +12,7 @@
 | | `map-missing-sentence` | [Map most popular sentence heads to Umbel types](/structureddynamics/wikipedia-umbel/issues/33) | Extend coverage of `sentence-disambiguate` | 
 
 
-## In review
+## In review - January
 
 | Task(s) | Code |  Description | Result |
 |---------|------|--------------|--------|
