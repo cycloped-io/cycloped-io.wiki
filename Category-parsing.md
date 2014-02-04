@@ -146,6 +146,7 @@ the category names. As it was stated, it does not have a notion of a valid/inval
 "is/are good" expression is not exploited. What is more some singular nones (such as mathematics)
 are recognized as plurals and some plurals (such as aircraft) as singulars.
 
-We experimented with a [link-parser]() and the results were more promising, especially with respect
+We experimented with a [link-parser](http://www.abisource.com/projects/link-grammar/) 
+and the results were more promising, especially with respect
 to the identification of plural head nouns. We plan to use this kind of parser to process compound
 categories. This will probably simplify the name deconstruction process.
