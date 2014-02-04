@@ -169,6 +169,15 @@ of missing semantic category parents](/structureddynamics/wikipedia-umbel/issues
 When the semantic-parent relationships were established we used [graph-walking algorithm] to identify
 the cycles in the taxonomy. The identified cycles (around 30) were removed manually.
 
+As a result a bunch of taxonomies (where each category may have more than one semantic parent)
+is created. Each separate taxonomy covers a subset of Wikipedia categories and is/should be rooted
+in a category or a set of categories that are mapped to Cyc/Umbel concepts. This way the categories
+that are not mapped directly to Umbel, inherit their classification from the most specific (grand-)parent
+semantic category. As a result even articles belonging to categories whose heads are not mappable
+to Cyc/Umbel may be covered by the classification, assuming the proper semantic parent relationship
+was established (e.g. *humorists* -(child of)- *people* -(mapped to Umbel)- *Person*). 
+
+
 ### Category mapping
 
 
