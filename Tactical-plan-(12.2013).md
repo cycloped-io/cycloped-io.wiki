@@ -1,4 +1,18 @@
-## Tasks for January 2014
+## Current tasks - february
+
+| Task(s) | Code |  Description | Result |
+|---------|------|--------------|--------|
+| | `review-categories` | [Inspect categories and articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
+| | `map-missing-categories` | [Manualy/semi-automatically map missing Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
+| | `clean-categories` | [Cleaning of category names](/structureddynamics/wikipedia-umbel/issues/28) | Extended coverage of the mapping | 
+| | `fix-plural-singular` | [Fix plural/singular category name head assignment](/structureddynamics/wikipedia-umbel/issues/29) | Extended coverage of the mapping | 
+| | `compound-categories` | [Post-process compound categories](/structureddynamics/wikipedia-umbel/issues/30) | More specific classification for a large part of the articles | 
+| | `sentence-disambiguate` | [Disambiguation of expressions identified in `sentence-parse` against Umbel concepts](/structureddynamics/wikipedia-umbel/issues/31) | Wikipedia articles with assigned Umbel concepts (via first sent.) |
+| | `review-sentence` | [Review mapping of sentence heads to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/32) | Identification of popular heads that were not mapped | 
+| | `map-missing-sentence` | [Map most popular sentence heads to Umbel types](/structureddynamics/wikipedia-umbel/issues/33) | Extend coverage of `sentence-disambiguate` | 
+
+
+## In review
 
 | Task(s) | Code |  Description | Result |
 |---------|------|--------------|--------|
@@ -13,17 +27,6 @@
 
 [[Tactical plan overview (12.2013)]]
 
-| Task(s) | Code |  Description | Result |
-|---------|------|--------------|--------|
-| **February** | | | |
-| | `review-categories` | [Inspect categories and articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
-| | `map-missing-categories` | [Manualy/semi-automatically map missing Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
-| | `clean-categories` | [Cleaning of category names](/structureddynamics/wikipedia-umbel/issues/28) | Extended coverage of the mapping | 
-| | `fix-plural-singular` | [Fix plural/singular category name head assignment](/structureddynamics/wikipedia-umbel/issues/29) | Extended coverage of the mapping | 
-| | `compound-categories` | [Post-process compound categories](/structureddynamics/wikipedia-umbel/issues/30) | More specific classification for a large part of the articles | 
-| | `sentence-disambiguate` | [Disambiguation of expressions identified in `sentence-parse` against Umbel concepts](/structureddynamics/wikipedia-umbel/issues/31) | Wikipedia articles with assigned Umbel concepts (via first sent.) |
-| | `review-sentence` | [Review mapping of sentence heads to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/32) | Identification of popular heads that were not mapped | 
-| | `map-missing-sentence` | [Map most popular sentence heads to Umbel types](/structureddynamics/wikipedia-umbel/issues/33) | Extend coverage of `sentence-disambiguate` | 
 | **March** | | | | 
 | | `infobox-mapping` | Review and mapping of infoboxes to Umbel concepts | direct mapping of infoboxes that will be used in article classification |
 | | `infobox-assign` | Assign infobox-based concepts to articles | Articles with Umbel concepts assigned (via infoboxes)
