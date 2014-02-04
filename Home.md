@@ -12,7 +12,8 @@
 * [[results from 2013]]
 * [[papers]]
 * [[publication]]
-* [[resources]]
+* [external resources](resources)
+* [external tools](tools)
 * [[download]]
 * [[other knowledge bases]] (using Wikipedia)
 
