@@ -18,7 +18,7 @@ of [category name preprocessing](category-name-simplification) is described on a
 
 ## Usage
 
-[Links to Stanford parser and documentation](Tools#Stanford-parser)
+[Links to Stanford parser and documentation](Tools#stanford-parser)
 
 Command and arguments used to parse category names:
 ```bash
