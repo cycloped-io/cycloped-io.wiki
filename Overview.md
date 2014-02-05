@@ -82,7 +82,7 @@ include any articles, but only subcategories.
 So the first goal of category processing is their division into three, mutually-disjoint groups:
 
 * semantic categories (with plural heads)
-* topic categories (with singular heads)
+* topical categories (with singular heads)
 * administrative categories (not concerned in classification)
 
 There are also two types of categories that are important from the point of view of the classification.
