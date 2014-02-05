@@ -66,9 +66,9 @@ An example of a semantic category is [Ships](http://en.wikipedia.org/wiki/Catego
 This category contains an article about a [powershipt](http://en.wikipedia.org/wiki/Powership). 
 So we can conclude that a *powership* is a kind of *ship*.
 
-On the other hand, there are many categories, that do not provide information on the type of the entity. First of all, there are **topic categories**, which only indicate some semantic relation (but not isa, neither genls) that might exist between the entity and the category. They are valuable for finding relevant information in Wikipedia, but are not used to classify the article. 
+On the other hand, there are many categories, that do not provide information on the type of the entity. First of all, there are **topical categories**, which only indicate some semantic relation (but not isa, neither genls) that might exist between the entity and the category. They are valuable for finding relevant information in Wikipedia, but are not used to classify the article. 
 
-An example of a topic category is [Shipbuilding](http://en.wikipedia.org/wiki/Category:Shipbuilding).
+An example of a topical category is [Shipbuilding](http://en.wikipedia.org/wiki/Category:Shipbuilding).
 It contains an article [Hawsehole](http://en.wikipedia.org/wiki/Hawsehole), but definitely a *hawsehole*
 is not kind of *shipbuilding*, it's only related to shipbuilding - it is a part that is used when building
 a ship.
