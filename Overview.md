@@ -145,7 +145,8 @@ processing cannot be straightforward, since comma also indicates linear construc
 towns and townships". This problem is not yet solved completely and is captured by [the relevant issue](/structureddynamics/wikipedia-umbel/issues/28).
 
 The second problem posed by theses categories is the prepositional expression that is a part of the 
-category name. Although it is usually well processed by the parser, it complicates the processing
+category name (cf. *prepositional categories* above). 
+Although it is usually well processed by the parser, it complicates the processing
 of the name of the category. When the prepositional expression is removed, much of the categories
 are clustered into one name. Such name can be mapped at once making the process more robust. 
 It should be noted, however, that in future we [will exploit that 
