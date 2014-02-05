@@ -242,8 +242,8 @@ categories. We find this approach is suboptimal.
 
 That's why we devised a fully automatic approach towards mapping. It assumes that the 
 mapping is done is two steps:
-* using local heuristics
-* using global (taxonomy-wide) heuristics
+* using [local heuristics](/structureddynamics/wikipedia-umbel/wiki/Category-mapping#wiki-local-heuristics)
+* using [global (taxonomy-wide) heuristics](/structureddynamics/wikipedia-umbel/wiki/Category-mapping#wiki-global-heuristics]
 
 The first step is targeted at individual categories - we generate the list of candidate mappings,
 then we filter out the concepts that don't fulfill certain requirements (e.g. are not Cyc collections
