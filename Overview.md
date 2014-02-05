@@ -137,7 +137,8 @@ The [results](Rejected-category-statistics-2013) of blacklisting administrative 
 
 ### Category name simplification
 
-Before the remaining categories are parsed they are preprocessed in order to simplify names that are 
+Before the remaining categories are parsed they are [preprocessed in order to simplify
+names](Category-name-simplification) that are 
 problematic for the parsers. E.g. names such as "Politicians from X, Y" pose two problems for the parser.
 First of all, the comma (and other punctuation marks) confuse the parser so it is removed. Still the
 processing cannot be straightforward, since comma also indicates linear constructions such as "Citis, 
@@ -150,8 +151,6 @@ are clustered into one name. Such name can be mapped at once making the process 
 It should be noted, however, that in future we [will exploit that 
 information](/structureddynamics/wikipedia-umbel/issues/28), in order to provide
 more specific classification for categories with such prepositional expressions.
-
-The [simplifiaction process](Category-name-simplification) is described in detail on a separate wiki page.
 
 ### Category names parsing
 
