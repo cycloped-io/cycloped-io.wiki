@@ -62,15 +62,55 @@ to find out how to load and manipulate the data.
 
 [[Wikipedia categories]] seem to be the most promising source for the semantic classification. The well known assumption about them (credits to Suchanek) is that if their head is in plural, they are **semantic categories**, i.e. they are good indicators of the type of entity, that is described in the Wikipedia article. So one of the task related to classification is detection of category heads, together with their modifiers, in order to identify the most important information that is carried by the category.
 
+An example of a semantic category is [Ships](http://en.wikipedia.org/wiki/Category:Ships). 
+This category contains an article about a [powershipt](http://en.wikipedia.org/wiki/Powership). 
+So we can conclude that a *powership* is a kind of *ship*.
+
 On the other hand, there are many categories, that do not provide information on the type of the entity. First of all, there are **topic categories**, which only indicate some semantic relation (but not isa, neither genls) that might exist between the entity and the category. They are valuable for finding relevant information in Wikipedia, but are not used to classify the article. 
+
+An example of a topic category is [Shipbuilding](http://en.wikipedia.org/wiki/Category:Shipbuilding).
+It contains an article [Hawsehole](http://en.wikipedia.org/wiki/Hawsehole), but definitely a *hawsehole*
+is not kind of *shipbuilding*, it's only related to shipbuilding - it is a part that is used when building
+a ship.
 
 There are also categories that are only relevant for the Wikipedia maintenance procedures. These are **administrative categories** and in most of the cases they lack information that could be used during the classification. However, there are important exceptions, e.g. **stubs**, that might indicate the entity type. So at least some of the administrative categories should be treated with care.
 
-So the first goal of category processing is their division into three groups:
+An example of an administrative category is [Wikipedia categories named after 
+ships‎](http://en.wikipedia.org/wiki/Category:Wikipedia_categories_named_after_ships). It does not 
+include any articles, but only subcategories.
+
+So the first goal of category processing is their division into three, mutually-disjoint groups:
 
 * semantic categories (with plural heads)
 * topic categories (with singular heads)
 * administrative categories (not concerned in classification)
+
+There are also two types of categories that are important from the point of view of the classification.
+**Prepositional** categories are categories that include propositional part in their names. 
+This prepositional part carries supplementary information that is useful for more specific 
+classification of the articles. 
+
+An example of a prepositional category is [Ships of the Royal Swedish Navy](http://en.wikipedia.org/wiki/Category:Ships_of_the_Royal_Swedish_Navy). The articles that belong to that category describe
+ships. But we also know that these ships are properties of the Royal Swish Navy, so we could 
+provide some additional information for them, e.g. in a form of a non-classificational assertion. 
+Still there is no simple way of converting such categories into such assertions.
+
+**Eponymous** categories are categories that have their corresponding Wikipedia article.
+As such, the information about the category (i.e. its supercategories, subcategories and articles)
+can be expanded with the information about the article (i.e. its categories, alternative names,
+links, etc.). This link also indicates that such category is an important one, since it has its
+own article.
+
+An example of an eponymous category is [Baritones](http://en.wikipedia.org/wiki/Category:Baritones). It 
+is linked with [Baritone](http://en.wikipedia.org/wiki/Baritone). As a result, besides its own categories,
+"Singers" and "Men by occupation", it can be also classified to "Voice types", "Opera terminology"
+and "Pitch (music)".
+
+It should be noted, that not all categories, that have their respective articles are linked
+the same way. The canonical way is via "Cat_main" template. But many categories only indicate
+the link via some introductory text in the category description (e.g. [Ship 
+classes](http://en.wikipedia.org/wiki/Category:Ship_classes)) or via sorting position of the 
+covered articles (e.g. [Powerships](http://en.wikipedia.org/wiki/Category:Ship_classes)).
 
 ### Administrative categories removal
 
