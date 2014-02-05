@@ -25,7 +25,7 @@ First of all the head of the name is converted to a singular form and then the m
 applied in sequence. Moreover if these methods yield empty set of candidates, 
 the name is simplified (so far only to its head) and then the methods are applied once again. 
 
-# Candidate terms filtering
+### Candidate terms filtering
 
 The candidate Cyc terms are filtered in order to remove:
 * terms that are not Cyc's collections
