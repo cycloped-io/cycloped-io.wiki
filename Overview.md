@@ -86,6 +86,7 @@ So the first goal of category processing is their division into three, mutually-
 * administrative categories (not concerned in classification)
 
 There are also two types of categories that are important from the point of view of the classification.
+
 **Prepositional** categories are categories that include propositional part in their names. 
 This prepositional part carries supplementary information that is useful for more specific 
 classification of the articles. 
