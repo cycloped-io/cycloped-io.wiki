@@ -90,6 +90,8 @@ the global mapping heuristics.
 
 ### Results
 
+TODO
+
 ## Global heuristics
 
 We consider several strategies for the mapping using global heuristics. The primary goal is to assign
