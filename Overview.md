@@ -87,7 +87,7 @@ So the first goal of category processing is their division into three, mutually-
 
 There are also two types of categories that are important from the point of view of the classification.
 
-**Prepositional** categories are categories that include propositional part in their names. 
+**Prepositional categories** are categories that include propositional part in their names. 
 This prepositional part carries supplementary information that is useful for more specific 
 classification of the articles. 
 
@@ -96,7 +96,7 @@ ships. But we also know that these ships are properties of the Royal Swish Navy,
 provide some additional information for them, e.g. in a form of a non-classificational assertion. 
 Still there is no simple way of converting such categories into such assertions.
 
-**Eponymous** categories are categories that have their corresponding Wikipedia article.
+**Eponymous categories** are categories that have their corresponding Wikipedia article.
 As such, the information about the category (i.e. its supercategories, subcategories and articles)
 can be expanded with the information about the article (i.e. its categories, alternative names,
 links, etc.). This link also indicates that such category is an important one, since it has its
