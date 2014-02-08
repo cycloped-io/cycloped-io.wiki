@@ -1,4 +1,4 @@
-## Administrative categories
+### Administrative categories
 
 * [overview](/structureddynamics/wikipedia-umbel/wiki/Overview#wikipedia-categories) - the rationale for the administrative categories cleaning + results
 * [details](/structureddynamics/wikipedia-umbel/wiki/finding administrative categories) - detailed description of the approach
