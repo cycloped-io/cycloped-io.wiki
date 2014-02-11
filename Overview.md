@@ -210,7 +210,7 @@ Wikipedia category system is much more developed, there are category heads, that
 counterparts in Cyc (e.g. Humorists). In future we plan to use [Wordnet to solve the problem
 of missing semantic category parents](/structureddynamics/wikipedia-umbel/issues/42). 
 
-When the semantic-parent relationships were established we used [graph-walking algorithm](https://github.com/structureddynamics/wikipedia-umbel/wiki/Semantic-parents-in-Wikipedia-category-graph#wiki-cycles) to identify the cycles in the taxonomy. The identified cycles (around 30) were removed manually.
+When the semantic-parent relationships were established we used [graph-walking algorithm](/structureddynamics/wikipedia-umbel/wiki/Semantic-parents-in-Wikipedia-category-graph#wiki-cycles) to identify the cycles in the taxonomy. The identified cycles (around 40) were [removed manually](/structureddynamics/wikipedia-umbel/wiki/Cycles-in-Wikipedia-taxonomy).
 
 As a result a bunch of taxonomies (where each category may have more than one semantic parent)
 is created. Each separate taxonomy covers a subset of Wikipedia categories and is/should be rooted
