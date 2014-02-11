@@ -193,7 +193,7 @@ The classification of articles into Umbel taxonomy using Wikipedia categories is
 fact, that the articles belong to the respective categories and the categories are mapped to
 the respective Cyc/Umbel concepts. However, since the categories are preprocessed, simplified
 and not all categories have their counterparts in Umbel (Wikipedia contains approx. 1 million
-categories, while Umbel only 26 concepts), not all of them will be directly mapped. But the 
+categories, while Umbel only 26 thousand concepts), not all of them will be directly mapped. But the 
 articles that belong to these categories has to be classified. This is why we try to extract
 a taxonomy of categories from the Wikipedia category system. 
 
@@ -205,13 +205,12 @@ some relationship, but not (semantic) generalization. This is why the taxonomy c
 taken as-is from Wikipedia. What is more there are cycles in the category graph, that has to
 be removed.
 
-To solve the first problem we marked [semantic category parents](Semantic-parents-in-Wikipedia-category-graph) using Cyc generalization realtion applied on plural head nouns of category names. Still since
+To solve the first problem we marked [semantic category parents](Semantic-parents-in-Wikipedia-category-graph) using Cyc generalization relation applied on plural head nouns of category names. Still since
 Wikipedia category system is much more developed, there are category heads, that doesn't have their 
 counterparts in Cyc (e.g. Humorists). In future we plan to use [Wordnet to solve the problem
 of missing semantic category parents](/structureddynamics/wikipedia-umbel/issues/42). 
 
-When the semantic-parent relationships were established we used [graph-walking algorithm](https://github.com/structureddynamics/wikipedia-umbel/wiki/Semantic-parents-in-Wikipedia-category-graph#wiki-cycles) to identify
-the cycles in the taxonomy. The identified cycles (around 30) were removed manually.
+When the semantic-parent relationships were established we used [graph-walking algorithm](https://github.com/structureddynamics/wikipedia-umbel/wiki/Semantic-parents-in-Wikipedia-category-graph#wiki-cycles) to identify the cycles in the taxonomy. The identified cycles (around 30) were removed manually.
 
 As a result a bunch of taxonomies (where each category may have more than one semantic parent)
 is created. Each separate taxonomy covers a subset of Wikipedia categories and is/should be rooted
@@ -241,7 +240,7 @@ of work, still only several thousands of distinct concepts (approx. 2-3) were ma
 categories. We find this approach is suboptimal.
 
 That's why we devised a fully automatic approach towards mapping. It assumes that the 
-mapping is done is two steps:
+mapping is done in two steps:
 * using [local heuristics](/structureddynamics/wikipedia-umbel/wiki/Category-mapping#wiki-local-heuristics)
 * using [global (taxonomy-wide) heuristics](/structureddynamics/wikipedia-umbel/wiki/Category-mapping#wiki-global-heuristics)
 
