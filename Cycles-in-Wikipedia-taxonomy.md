@@ -2,23 +2,6 @@ We present category with parents, parent causing cycle with parents and decision
 * if both categories have the same parent they are disconnected
 * we do not want to make orphans 
 
-**Non-profit organizations**
-- Categories requiring diffusion
-- Categories which are included in the JEL classification codes
-- Commons category with local link same as on Wikidata
-- Community-building organizations
-- Organizations by legal status
-- Social economy
-
-**Community-building organizations**
-- Community-based organizations
-- Community building
-- Community organizing
-- Non-profit organizations
-
-**Decision:** Non-profit organization is subcategory to Community-building organizations, because the second is subcategory of Community-based organizations (which is subcategory of Organizations). So we delete relation: ("Community-based organizations", "Non-profit organizations by type").
-
----
 
 ## The same parent - delete relation in both directions
 
@@ -158,10 +141,10 @@ We present category with parents, parent causing cycle with parents and decision
 - English people
 - People in English history
 - British people by period
-- People by nationality and period English people.
+- People by nationality and period
 
 
-**Decision:** Both have parent 
+**Decision:** Both have parent English people.
 
 ---
 
@@ -254,7 +237,104 @@ because of specialization.
 **Decision:** We remove (Minangkabau people,Malaysian Minangkabau people) because of specialization.
 
 
+## Joint semantic intersection - delete relation in both directions
+
+**Bangladeshi Nobel laureates**
+- Bangladeshi people
+- Bengali Nobel laureates
+- Nobel laureates by nationality
+
+**Bengali Nobel laureates**
+- Bangladeshi Nobel laureates
+- Indian Nobel laureates
+
+**Decision:** Both removed.
+
+---
+
+**Marius songs**
+- Songs written by Marius
+
+**Songs written by Marius**
+- Marius songs
+
+**Decision:** Both removed and added both categories as child of Song writers by artist.
+
+---
+
+**People from Sicily**
+- People of Sicilian descent
+- People by region in Italy
+- People by island in Italy
+
+**People of Sicilian descent**
+- Italian people
+- People of Italian descent
+- People from Sicily
+
+
+**Decision:** Both removed.
+
+---
+
+**Office buildings in Washington, D.C.**
+- Office buildings in the United States by city
+- Office buildings in the United States by state
+- Commercial buildings in Washington, D.C.
+
+**Commercial buildings in Washington, D.C.**
+- Office buildings in Washington, D.C.
+- Commercial buildings in the United States by state
+
+
+**Decision:** Both removed.
+
+---
+
+**Minangkabau people**
+- Indonesian people by ethnic or national origin
+- People of Minangkabau descent
+- Malaysian Minangkabau people
+
+**People of Minangkabau descent**
+- People by ethnic or national descent
+- Minangkabau people
+
+
+**Decision:** Both removed.
+
+---
+
+**People of Swiss-German descent**
+- People by ethnic or national descent
+- People of Swiss descent
+- Swiss-German people
+
+**Swiss-German people**
+- Swiss people by ethnic or national origin
+- People of Swiss-German descent
+
+
+**Decision:** Both removed.
+
+
 ## Rest
+
+**Non-profit organizations**
+- Categories requiring diffusion
+- Categories which are included in the JEL classification codes
+- Commons category with local link same as on Wikidata
+- Community-building organizations
+- Organizations by legal status
+- Social economy
+
+**Community-building organizations**
+- Community-based organizations
+- Community building
+- Community organizing
+- Non-profit organizations
+
+**Decision:** Non-profit organization is subcategory to Community-building organizations, because the second is subcategory of Community-based organizations (which is subcategory of Organizations). So we delete relation: ("Community-based organizations", "Non-profit organizations by type").
 
 ---
 
@@ -267,19 +347,6 @@ because of specialization.
 - Flora by region
 - Plants
 - Tropical flora
-
-**Decision:** Both removed.
-
----
-
-**Bangladeshi Nobel laureates**
-- Bangladeshi people
-- Bengali Nobel laureates
-- Nobel laureates by nationality
-
-**Bengali Nobel laureates**
-- Bangladeshi Nobel laureates
-- Indian Nobel laureates
 
 **Decision:** Both removed.
 
@@ -308,16 +375,6 @@ because of specialization.
 - Video game music
 
 **Decision:**  Band-centric video games remains child of Musician video games.
-
----
-
-**Marius songs**
-- Songs written by Marius
-
-**Songs written by Marius**
-- Marius songs
-
-**Decision:** Both removed and added both categories as child of Song writers by artist.
 
 ---
 
@@ -375,22 +432,7 @@ because of specialization.
 - Folk museums
 
 
-**Decision:** We remove (Ethnographic museums, Folk art museums and galleries) because is wrong
-
----
-
-**People from Sicily**
-- People of Sicilian descent
-- People by region in Italy
-- People by island in Italy
-
-**People of Sicilian descent**
-- Italian people
-- People of Italian descent
-- People from Sicily
-
-
-**Decision:** Both removed.
+**Decision:** We remove (Ethnographic museums, Folk art museums and galleries) because is wrong.
 
 ---
 
@@ -406,20 +448,6 @@ because of specialization.
 
 
 **Decision:** Removed (Literary agents,Talent agents).
-
----
-
-**Office buildings in Washington, D.C.**
-- Office buildings in the United States by city
-- Office buildings in the United States by state
-- Commercial buildings in Washington, D.C.
-
-**Commercial buildings in Washington, D.C.**
-- Office buildings in Washington, D.C.
-- Commercial buildings in the United States by state
-
-
-**Decision:** Both removed.
 
 ---
 
@@ -549,31 +577,3 @@ because of specialization.
 
 
 **Decision:** We remove (High Holy Days,Ten Days of Repentance)
-
----
-
-**Minangkabau people**
-- Indonesian people by ethnic or national origin
-- People of Minangkabau descent
-- Malaysian Minangkabau people
-
-**People of Minangkabau descent**
-- People by ethnic or national descent
-- Minangkabau people
-
-
-**Decision:** Both removed.
-
----
-
-**People of Swiss-German descent**
-- People by ethnic or national descent
-- People of Swiss descent
-- Swiss-German people
-
-**Swiss-German people**
-- Swiss people by ethnic or national origin
-- People of Swiss-German descent
-
-
-**Decision:** Both removed.
