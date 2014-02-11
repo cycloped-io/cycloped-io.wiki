@@ -1,4 +1,6 @@
-We present category with parents, parent causing cycle with parents and decision how we resolved cycle.
+We present category with parents, parent causing cycle with parents and decision how we resolved cycle. General rules are:
+* if both categories have the same parent they are disconnected
+* we do not want to make orphans 
 
 **Non-profit organizations**
 - Categories requiring diffusion
@@ -18,6 +20,8 @@ We present category with parents, parent causing cycle with parents and decision
 
 ---
 
+## The same parent - delete relation in both directions
+
 **Landforms by country**
 - Categories by country
 - Commons category template with no category set
@@ -31,7 +35,7 @@ We present category with parents, parent causing cycle with parents and decision
 - Landforms by country
 - Landforms by place
 
-**Decision:** Both have parent Landforms by place, so we delete relation in both directions.
+**Decision:** Both have parent Landforms by place.
 
 ---
 
@@ -49,20 +53,7 @@ We present category with parents, parent causing cycle with parents and decision
 - Bulgarian people
 - People by ethnicity
 
-**Decision:** Both have parent People by ethnicity, so we delete relation in both directions.
-
----
-
-**Data-centric programming languages**
-- Data management
-- Persistent programming languages
-
-**Persistent programming languages**
-- Data-centric programming languages
-- Database management systems
-- Query languages
-
-**Decision:** We delete (Persistent programming languages, Data-centric programming languages) because Persistent programming languages is subcategory of Query languages. 
+**Decision:** Both have parent People by ethnicity.
 
 ---
 
@@ -75,7 +66,7 @@ We present category with parents, parent causing cycle with parents and decision
 - 0-6-0 locomotives
 - Locomotives by wheel arrangement
 
-**Decision:** Both have parent Locomotives by wheel arrangement, so we delete relation in both directions.
+**Decision:** Both have parent Locomotives by wheel arrangement.
 
 ---
 
@@ -91,7 +82,179 @@ We present category with parents, parent causing cycle with parents and decision
 - Malnutrition
 - Politics by issue
 
-**Decision:** Both have parent Politics by issue, so we delete relation in both directions.
+**Decision:** Both have parent Politics by issue.
+
+---
+
+**Arcade Comics**
+- Awesome Comics
+- Comic book publishing companies of the United States
+- Wikipedia categories named after media companies of the United States
+
+**Awesome Comics**
+- Arcade Comics
+- Comic book publishing companies of the United States
+- Defunct comics and manga publishing companies
+- Wikipedia categories named after media companies of the United States
+
+**Decision:** Both have parent Comic book publishing companies of the United States.
+
+---
+
+**15th-century Byzantine people**
+- 15th-century Christians
+- 15th-century Greek people
+- 15th-century people by nationality
+- 15th century in the Byzantine Empire
+- Byzantine people by century
+- Roman people by century
+
+**15th-century Greek people**
+- 15th-century Byzantine people
+- 15th-century people by nationality
+- 15th century in Greece
+- Greek people by century
+- Underpopulated year categories
+
+**Decision:** Both have parent 15th-century people by nationality.
+
+---
+
+**Catalans Dragons players**
+- AS Saint Estève players
+- Catalans Dragons
+- Rugby league players in France by club
+- XIII Catalan players
+
+**AS Saint Estève players**
+- Catalans Dragons players
+- Rugby league players in France by club
+
+**Decision:** Both have parent Rugby league players in France by club.
+
+---
+
+**Protected areas of Hawaii (island)**
+- Geography of Hawaii (island)
+- Protected areas of Hawaii County, Hawaii
+- Protected areas of Hawaii by island
+
+
+**Protected areas of Hawaii County, Hawaii**
+- Geography of Hawaii (island)
+- Protected areas of Hawaii (island)
+- Protected areas of Hawaii by county
+- Visitor attractions in Hawaii County, Hawaii
+
+**Decision:** Both have parent Geography of Hawaii (island).
+
+---
+
+**People in English history**
+- English people
+- English people by period
+
+**English people by period**
+- English people
+- People in English history
+- British people by period
+- People by nationality and period English people.
+
+
+**Decision:** Both have parent 
+
+---
+
+**English people of Ugandan descent**
+- People of Ugandan descent
+- English people by ethnic or national origin
+- English people of African descent
+- British people of Ugandan descent
+
+**British people of Ugandan descent**
+- British people by ethnic or national origin
+- People of Ugandan descent
+- English people of Ugandan descent
+
+
+**Decision:** Both have same parent People of Ugandan descent
+
+---
+
+**Catalans Dragons players**
+- Rugby league players in France by club
+- XIII Catalan players
+
+**XIII Catalan players**
+- Catalans Dragons players
+- Rugby league players in France by club
+
+
+**Decision:** Both have same parent Rugby league players in France by club
+
+
+## Error - specialization
+
+**Scholars by subject**
+- Scholars
+- Scholars and academics by subject
+
+**Scholars and academics by subject**
+- Scholars by subject
+- Scholars and academics
+
+
+**Decision:** We remove (Scholars and academics by subject, Scholars by subject) because of specialization.
+
+---
+
+**Footballers in England**
+- Footballers in England by club
+- Association footballers by country
+
+**Footballers in England by club**
+- Footballers in the United Kingdom by club
+- Footballers who have played in England
+
+**Footballers who have played in England**
+- Footballers who have played in the United Kingdom
+- Association footballers by country
+- Footballers in England
+
+
+**Decision:** We remove (Footballers in England, Footballers in England by club) because of specialization.
+
+---
+
+**House styles**
+- Architectural styles
+- American architectural styles
+
+**American architectural styles**
+- Architectural styles
+- House styles
+
+
+**Decision:** We remove (House styles, American architectural styles)
+because of specialization.
+
+---
+
+**Minangkabau people**
+- Indonesian people by ethnic or national origin
+- People of Minangkabau descent
+- Malaysian Minangkabau people
+
+**Malaysian Minangkabau people**
+- Malaysian people by ethnic or national origin
+- Minangkabau people
+- Malaysian people of Indonesian descent
+
+
+**Decision:** We remove (Minangkabau people,Malaysian Minangkabau people) because of specialization.
+
+
+## Rest
 
 ---
 
@@ -122,51 +285,16 @@ We present category with parents, parent causing cycle with parents and decision
 
 ---
 
-**Arcade Comics**
-- Awesome Comics
-- Comic book publishing companies of the United States
-- Wikipedia categories named after media companies of the United States
+**Data-centric programming languages**
+- Data management
+- Persistent programming languages
 
-**Awesome Comics**
-- Arcade Comics
-- Comic book publishing companies of the United States
-- Defunct comics and manga publishing companies
-- Wikipedia categories named after media companies of the United States
+**Persistent programming languages**
+- Data-centric programming languages
+- Database management systems
+- Query languages
 
-**Decision:** Both have parent Comic book publishing companies of the United States, so we delete relation in both directions.
-
----
-
-**15th-century Byzantine people**
-- 15th-century Christians
-- 15th-century Greek people
-- 15th-century people by nationality
-- 15th century in the Byzantine Empire
-- Byzantine people by century
-- Roman people by century
-
-**15th-century Greek people**
-- 15th-century Byzantine people
-- 15th-century people by nationality
-- 15th century in Greece
-- Greek people by century
-- Underpopulated year categories
-
-**Decision:** Both have parent 15th-century people by nationality, so we delete relation in both directions.
-
----
-
-**Catalans Dragons players**
-- AS Saint Estève players
-- Catalans Dragons
-- Rugby league players in France by club
-- XIII Catalan players
-
-**AS Saint Estève players**
-- Catalans Dragons players
-- Rugby league players in France by club
-
-**Decision:** Both have parent Rugby league players in France by club, so we delete relation in both directions.
+**Decision:** We delete (Persistent programming languages, Data-centric programming languages) because Persistent programming languages is subcategory of Query languages. 
 
 ---
 
@@ -183,62 +311,13 @@ We present category with parents, parent causing cycle with parents and decision
 
 ---
 
-**Protected areas of Hawaii (island)**
-- Geography of Hawaii (island)
-- Protected areas of Hawaii County, Hawaii
-- Protected areas of Hawaii by island
-
-
-**Protected areas of Hawaii County, Hawaii**
-- Geography of Hawaii (island)
-- Protected areas of Hawaii (island)
-- Protected areas of Hawaii by county
-- Visitor attractions in Hawaii County, Hawaii
-
-**Decision:** Both removed.
-
----
-
 **Marius songs**
 - Songs written by Marius
 
 **Songs written by Marius**
 - Marius songs
 
-**Decision:** Both removed and added bot categories as child of Song writers by artist.
-
----
-
-**Scholars by subject**
-- Scholars
-- Scholars and academics by subject
-
-**Scholars and academics by subject**
-- Scholars by subject
-- Scholars and academics
-
-
-**Decision:** We remove (Scholars and academics by subject, Scholars
-by subject)  because of specialization.
-
----
-
-**Footballers in England**
-- Footballers in England by club
-- Association footballers by country
-
-**Footballers in England by club**
-- Footballers in the United Kingdom by club
-- Footballers who have played in England
-
-**Footballers who have played in England**
-- Footballers who have played in the United Kingdom
-- Association footballers by country
-- Footballers in England
-
-
-**Decision:** We remove (Footballers in England, Footballers in
-England by club) because of specialization.
+**Decision:** Both removed and added both categories as child of Song writers by artist.
 
 ---
 
@@ -296,23 +375,7 @@ England by club) because of specialization.
 - Folk museums
 
 
-**Decision:** We remove (Ethnographic museums, Folk art museums and
-galleries) because is wrong
-
----
-
-**People in English history**
-- English people
-- English people by period
-
-**English people by period**
-- English people
-- People in English history
-- British people by period
-- People by nationality and period
-
-
-**Decision:** Both removed.
+**Decision:** We remove (Ethnographic museums, Folk art museums and galleries) because is wrong
 
 ---
 
@@ -343,20 +406,6 @@ galleries) because is wrong
 
 
 **Decision:** Removed (Literary agents,Talent agents).
-
----
-
-**House styles**
-- Architectural styles
-- American architectural styles
-
-**American architectural styles**
-- Architectural styles
-- House styles
-
-
-**Decision:** We remove (House styles, American architectural styles)
-because of specialization.
 
 ---
 
@@ -517,21 +566,6 @@ because of specialization.
 
 ---
 
-**Minangkabau people**
-- Indonesian people by ethnic or national origin
-- People of Minangkabau descent
-- Malaysian Minangkabau people
-
-**Malaysian Minangkabau people**
-- Malaysian people by ethnic or national origin
-- Minangkabau people
-- Malaysian people of Indonesian descent
-
-
-**Decision:** We remove (Minangkabau people,Malaysian Minangkabau people) because of specialization.
-
----
-
 **People of Swiss-German descent**
 - People by ethnic or national descent
 - People of Swiss descent
@@ -543,32 +577,3 @@ because of specialization.
 
 
 **Decision:** Both removed.
-
----
-
-**English people of Ugandan descent**
-- People of Ugandan descent
-- English people by ethnic or national origin
-- English people of African descent
-- British people of Ugandan descent
-
-**British people of Ugandan descent**
-- British people by ethnic or national origin
-- People of Ugandan descent
-- English people of Ugandan descent
-
-
-**Decision:** Both have same parent People of Ugandan descent
-
----
-
-**Catalans Dragons players**
-- Rugby league players in France by club
-- XIII Catalan players
-
-**XIII Catalan players**
-- Catalans Dragons players
-- Rugby league players in France by club
-
-
-**Decision:** Both have same parent Rugby league players in France by club
