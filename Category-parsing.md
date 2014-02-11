@@ -134,17 +134,39 @@ Parsed 7745332 words in 1076297 sentences (342,05 wds/sec; 47,53 sents/sec).
 Although the parser constructs a full parse-tree, the identification of the head noun is not
 straightforward. We applied several methods for finding the head noun: 
 
+
+
 ### Using dependency to word good: nsubj(good, HEAD_NOUN)
 
-Stanford Parser shows grammatical relations. Added suffix _are good_ generates relation *nominal subject* between word _good_ and *subject*, which should be head noun.
+Stanford Parser shows grammatical relations. Added suffix _are good_ generates relation *nominal subject* between word _good_ and *subject*, which should be head noun. E.g.
+
+```
+(ROOT 
+  (S=H 
+    (NP 
+      (NP=H (JJ Natural) (NNS=H disasters)) 
+      (PP (IN=H in) (NP (NNP Cape) (NNP=H Verde)))) 
+    (VP=H (VBP=H are) (ADJP (JJ=H good))) (. .)))
+
+amod(disasters-2, Natural-1)
+*nsubj(good-7, disasters-2)*
+nn(Verde-5, Cape-4)
+prep_in(disasters-2, Verde-5)
+cop(good-7, are-6)
+root(ROOT-0, good-7)
+```
 
 ### First noun phrase (NP) marked as head using BFS and DFS
 
-
+One child of every node in structure of sentence is marked as head (`=H`). Using breadth and depth first search algorithms we find first noun phrase which is marked as head.
 
 ### First noun phrase in plural using BFS and DFS
 
+We are focused on category names that are in plural. Applying BFS and DFS we find first plural (proper) nouns.
 
+#### Finding head noun in noun phrase
+
+Having noun phrase as tree we go down using head mark.
 
 If results of all the methods were the same, it was assumed that the head is identified correctly, which
 applies to the majority of categories, i.e. [980k](http://klon.wzks.uj.edu.pl/wiki-types/categories/sentences_agreed.gz).
