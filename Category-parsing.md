@@ -134,9 +134,17 @@ Parsed 7745332 words in 1076297 sentences (342,05 wds/sec; 47,53 sents/sec).
 Although the parser constructs a full parse-tree, the identification of the head noun is not
 straightforward. We applied several methods for finding the head noun: 
 
-* using dependency to word good: nsubj(good, HEAD_NOUN)
-* first noun phrase (NP) marked as head using BFS and DFS
-* first noun phrase in plural using BFS and DFS
+### Using dependency to word good: nsubj(good, HEAD_NOUN)
+
+Stanford Parser shows grammatical relations. Added suffix _are good_ generates relation *nominal subject* between word _good_ and *subject*, which should be head noun.
+
+### First noun phrase (NP) marked as head using BFS and DFS
+
+
+
+### First noun phrase in plural using BFS and DFS
+
+
 
 If results of all the methods were the same, it was assumed that the head is identified correctly, which
 applies to the majority of categories, i.e. [980k](http://klon.wzks.uj.edu.pl/wiki-types/categories/sentences_agreed.gz).
