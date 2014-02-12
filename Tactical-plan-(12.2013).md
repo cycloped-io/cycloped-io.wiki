@@ -15,7 +15,14 @@
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
+| [2](/structureddynamics/wikipedia-umbel/issues/2) | `wm-load` | [Loading of extracted Wikipedia data to specialized database (ROD)](/structureddynamics/wikipedia-umbel/issues/2) | fast and flexible access to Wikipedia data|
+
+## Done
+
+| Issues | Code |  Description | Result |
+|---------|------|--------------|--------|
 | [15](/structureddynamics/wikipedia-umbel/issues/15) | `category-filter` | [Filter administrative categories](/structureddynamics/wikipedia-umbel/issues/15) |  non-semantic categories are filtered out |
+| [1](/structureddynamics/wikipedia-umbel/issues/1) | `wm-extraction` | [Extraction of Wikipedia data with Wikipedia Miner](/structureddynamics/wikipedia-umbel/issues/1) | CSV files containing [important Wikipedia data](Wikipedia-miner-summary-files) |
 
 ## For review
 
@@ -27,8 +34,6 @@
 | | `assign-categories` | [Assign Umbel concept to Wikipedia article based on `combine-mappings` and `indentify-parent`](/structureddynamics/wikipedia-umbel/issues/26) | Wikipedia articles with assigned Umbel concepts | 
 | | `review-eponymous` | [Identify eponymous categories (i.e. categories with corresponding article)](/structureddynamics/wikipedia-umbel/issues/36) | Auxiliary data that are used during the mapping of the categories |
 | | `local-mapping` | [Automatically assign Wikipedia categories to Umbel concepts with local heuristics](/structureddynamics/wikipedia-umbel/issues/20) | Extend coverage of manual mapping |
-| | `wm-extraction` | [Extraction of Wikipedia data with Wikipedia Miner](/structureddynamics/wikipedia-umbel/issues/1) | CSV files containing [important Wikipedia data](Wikipedia-miner-summary-files) |
-| | `wm-load` | [Loading of extracted Wikipedia data to specialized database (ROD)](/structureddynamics/wikipedia-umbel/issues/2) | fast and flexible access to Wikipedia data|
 | | `dbpedia-load` | [Loading of auxiliary DBpedia data to ROD](/structureddynamics/wikipedia-umbel/issues/3) | some important data that are not extracted by WM (see below) |
 | | `dump-parse` | [Parse Wikipedia SQL dumps](/structureddynamics/wikipedia-umbel/issues/6) | most accurate category-article links |
 | | `category-parse` | [Parsing of Wikipedia category names with full English parser](/structureddynamics/wikipedia-umbel/issues/4) | category names with proper syntactic heads |
