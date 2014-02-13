@@ -21,4 +21,4 @@ Removed brackets: 22913
 Removed commas specifying locations: 66987
 ```
 
-Prepositional phrases (PP) are removed after parsing by cutting off PP subtree.
+Prepositional phrases (PP) are removed after parsing by cutting off PP subtree. Therefore finding head methods ignore nouns in PP.  
