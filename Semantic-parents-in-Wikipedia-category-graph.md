@@ -27,6 +27,10 @@ For every Wikipedia category-parent relationship:
 3. If any Cyc candidate term of the child category is in relation of generalization (genls) to 
    a Cyc candidate term for the parent category, then it is a semantic relationship. 
 
+```bash
+category-mapping$ ruby utils/find_semantic_parents.rb -o semantic_parents.csv
+```
+
 ## Future
 
 Use another taxonomy, e.g. WordNet.
@@ -41,6 +45,19 @@ cycles are removed.
    * mark category as visited locally and globally
    * run procedure for every semantic parent with copy of locally visited categories as argument
 
+```bash
+category-mapping$ ruby utils/find_semantic_cycles.rb -c semantic_parents.csv
+```
+
 There were 39 cycles detected withing the semantic taxonomy of Wikipedia.
 
-These categories with the decisions are documented on [[Cycles in Wikipedia taxonomy]] wiki page.
+## Resolving cycles
+
+Categories causing cycles with the decisions are documented on [[Cycles in Wikipedia taxonomy]] wiki page. Decisions are defined in [CSV file](/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/resolve_cycles.csv):
+* first column - action DEL or ADD
+* second column - child category
+* third column - parent category
+
+```bash
+category-mapping$ ruby utils/delete_cycles.rb -c semantic_parents -r data/resolve_cycles.csv -o semantic_parents_without_cycles.csv
+```
