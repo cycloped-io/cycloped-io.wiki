@@ -17,8 +17,15 @@ Due to better parsing we removed phrases in brackets and location specifications
 
 ```bash
 category-parsing$ ruby utils/filter_commas_and_brackets.rb -c categories.csv -o preprocessed_categories.csv
-Removed brackets: 22913
-Removed commas specifying locations: 66987
 ```
 
-Prepositional phrases (PP) are removed after parsing by cutting off PP subtree. Therefore finding head methods ignore nouns in PP.  
+Prepositional phrases (PP) are removed after parsing by cutting off PP subtree. Therefore finding head methods ignore nouns in PP. 
+
+## Results
+
+Simplified categories:
+
+| Action | Count | Percent |
+| --- | --- | --- |
+| Removed brackets | 22913 | 2% |
+| Removed commas specifying locations | 66987 | 6% |
