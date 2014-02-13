@@ -483,6 +483,7 @@ end
 ## Statistics covering only regular and plural categories with at least one plural and regular parent.
 
 Categories with at least one semantic parent: 473537
+
 Categories without semantic parents (orphaned): 78260
 
 ## Number of articles per category
