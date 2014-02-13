@@ -477,3 +477,216 @@ end
 | 9 | 13750 |
 | 10 | 11796 |
 | 11 | 10329 |
+
+# Statistics covering regular categories
+
+## Number of articles per category
+
+### Mean 16.29
+
+### Median 5
+
+### Samples 
+
+#### With 0 articles
+
+ * [Albums by year](http://en.wikipedia.org/wiki/Category:Albums_by_year)
+ * [Kanto region](http://en.wikipedia.org/wiki/Category:Kanto_region)
+ * [Writers by nationality](http://en.wikipedia.org/wiki/Category:Writers_by_nationality)
+ * [Alphabetic writing systems](http://en.wikipedia.org/wiki/Category:Alphabetic_writing_systems)
+ * [Transportation](http://en.wikipedia.org/wiki/Category:Transportation)
+
+#### With 1 articles
+
+ * [Actors](http://en.wikipedia.org/wiki/Category:Actors)
+   * [Rajat Rawail](http://en.wikipedia.org/wiki/Rajat_Rawail)
+ * [Musicians by genre](http://en.wikipedia.org/wiki/Category:Musicians_by_genre)
+   * [Revivalist artist](http://en.wikipedia.org/wiki/Revivalist_artist)
+ * [Wikipedia images](http://en.wikipedia.org/wiki/Category:Wikipedia_images)
+   * [Fiza Ali](http://en.wikipedia.org/wiki/Fiza_Ali)
+ * [Blind Faith albums](http://en.wikipedia.org/wiki/Category:Blind_Faith_albums)
+   * [Blind Faith (Blind Faith album)](http://en.wikipedia.org/wiki/Blind_Faith_(Blind_Faith_album))
+ * [Black Star albums](http://en.wikipedia.org/wiki/Category:Black_Star_albums)
+   * [Mos Def & Talib Kweli Are Black Star](http://en.wikipedia.org/wiki/Mos_Def_&_Talib_Kweli_Are_Black_Star)
+
+#### With 2 articles
+
+ * [Countries](http://en.wikipedia.org/wiki/Category:Countries)
+   * [Member state](http://en.wikipedia.org/wiki/Member_state)
+   * [Country](http://en.wikipedia.org/wiki/Country)
+ * [Latvian media](http://en.wikipedia.org/wiki/Category:Latvian_media)
+   * [Delfi (web portal)](http://en.wikipedia.org/wiki/Delfi_(web_portal))
+   * [Television in Latvia](http://en.wikipedia.org/wiki/Television_in_Latvia)
+ * [Speed skaters](http://en.wikipedia.org/wiki/Category:Speed_skaters)
+   * [Norval Baptie](http://en.wikipedia.org/wiki/Norval_Baptie)
+   * [List of speed skaters](http://en.wikipedia.org/wiki/List_of_speed_skaters)
+ * [Latvian gods](http://en.wikipedia.org/wiki/Category:Latvian_gods)
+   * [Perkūnas](http://en.wikipedia.org/wiki/Perkūnas)
+   * [Auseklis](http://en.wikipedia.org/wiki/Auseklis)
+ * [Museums in Illinois](http://en.wikipedia.org/wiki/Category:Museums_in_Illinois)
+   * [List of museums in Illinois](http://en.wikipedia.org/wiki/List_of_museums_in_Illinois)
+   * [John Deere Pavilion](http://en.wikipedia.org/wiki/John_Deere_Pavilion)
+
+### Histogram
+
+| children count | parent count |
+|---|---|
+| 0 | 150374 |
+| 1 | 138387 |
+| 2 | 91792 |
+| 3 | 68326 |
+| 4 | 53366 |
+| 5 | 42779 |
+| 6 | 34641 |
+| 7 | 29111 |
+| 8 | 24837 |
+| 9 | 21891 |
+| 10 | 18892 |
+| 11 | 16555 |
+| 12 | 14697 |
+| 13 | 12855 |
+| 14 | 11653 |
+| 15 | 10367 |
+| 16 | 9418 |
+| 17 | 8569 |
+| 18 | 7759 |
+| 19 | 7148 |
+| 20 | 6571 |
+| 21 | 6136 |
+| 22 | 5395 |
+| 23 | 5312 |
+
+## Number of children
+
+### Mean 2.20
+
+### Median 1
+
+### Samples 
+
+#### With 0 children
+
+ * [Babylon 5 characters](http://en.wikipedia.org/wiki/Category:Babylon_5_characters)
+ * [Star Trek: Enterprise episodes](http://en.wikipedia.org/wiki/Category:Star_Trek:_Enterprise_episodes)
+ * [Hoobastank albums](http://en.wikipedia.org/wiki/Category:Hoobastank_albums)
+ * [ABBA members](http://en.wikipedia.org/wiki/Category:ABBA_members)
+ * [Keyboard percussion](http://en.wikipedia.org/wiki/Category:Keyboard_percussion)
+
+#### With 1 children
+
+ * [Megadeth albums](http://en.wikipedia.org/wiki/Category:Megadeth_albums)
+   * [Megadeth video albums](http://en.wikipedia.org/wiki/Category:Megadeth_video_albums)
+ * [Japanese emperors](http://en.wikipedia.org/wiki/Category:Japanese_emperors)
+   * [Legendary Emperors of Japan](http://en.wikipedia.org/wiki/Category:Legendary_Emperors_of_Japan)
+ * [Star Trek ships](http://en.wikipedia.org/wiki/Category:Star_Trek_ships)
+   * [Star Trek ship images](http://en.wikipedia.org/wiki/Category:Star_Trek_ship_images)
+ * [Star Trek politics](http://en.wikipedia.org/wiki/Category:Star_Trek_politics)
+   * [Star Trek governments](http://en.wikipedia.org/wiki/Category:Star_Trek_governments)
+ * [Mälaren](http://en.wikipedia.org/wiki/Category:Mälaren)
+   * [Islands of Mälaren](http://en.wikipedia.org/wiki/Category:Islands_of_Mälaren)
+
+#### With 2 children
+
+ * [Swedish monarchs](http://en.wikipedia.org/wiki/Category:Swedish_monarchs)
+   * [Swedish monarchs of German descent](http://en.wikipedia.org/wiki/Category:Swedish_monarchs_of_German_descent)
+   * [Regents of Sweden](http://en.wikipedia.org/wiki/Category:Regents_of_Sweden)
+ * [Star Trek fandom](http://en.wikipedia.org/wiki/Category:Star_Trek_fandom)
+   * [Fan films based on Star Trek](http://en.wikipedia.org/wiki/Category:Fan_films_based_on_Star_Trek)
+   * [Star Trek fan fiction](http://en.wikipedia.org/wiki/Category:Star_Trek_fan_fiction)
+ * [Commutative algebra](http://en.wikipedia.org/wiki/Category:Commutative_algebra)
+   * [Invariant theory](http://en.wikipedia.org/wiki/Category:Invariant_theory)
+   * [Localization (mathematics)](http://en.wikipedia.org/wiki/Category:Localization_(mathematics))
+ * [Calgary Flames players](http://en.wikipedia.org/wiki/Category:Calgary_Flames_players)
+   * [Calgary Flames captains](http://en.wikipedia.org/wiki/Category:Calgary_Flames_captains)
+   * [Calgary Flames draft picks](http://en.wikipedia.org/wiki/Category:Calgary_Flames_draft_picks)
+ * [Etruscan mythology](http://en.wikipedia.org/wiki/Category:Etruscan_mythology)
+   * [Etruscan heroes](http://en.wikipedia.org/wiki/Category:Etruscan_heroes)
+   * [Etruscan deities](http://en.wikipedia.org/wiki/Category:Etruscan_deities)
+
+### Histogram
+
+| children count | parent count |
+|---|---|
+| 0 | 507569 |
+| 1 | 147374 |
+| 2 | 79758 |
+| 3 | 44272 |
+| 4 | 27906 |
+| 5 | 19155 |
+| 6 | 14830 |
+| 7 | 10840 |
+| 8 | 8586 |
+| 10 | 7645 |
+| 9 | 6976 |
+| 11 | 5298 |
+| 12 | 4296 |
+| 13 | 3478 |
+| 14 | 2913 |
+| 15 | 2473 |
+| 16 | 2115 |
+
+## Number of parents
+
+### Mean 2.39
+
+### Median 3
+
+### Samples 
+
+#### With 0 parents
+
+ * [1905 in Turkey](http://en.wikipedia.org/wiki/Category:1905_in_Turkey)
+ * [Flora of Arabia](http://en.wikipedia.org/wiki/Category:Flora_of_Arabia)
+ * [Defunct sports teams in North Carolina](http://en.wikipedia.org/wiki/Category:Defunct_sports_teams_in_North_Carolina)
+ * [Tables of control of cities and towns during armed conflicts](http://en.wikipedia.org/wiki/Category:Tables_of_control_of_cities_and_towns_during_armed_conflicts)
+ * [Sumo people from Kagawa prefecture](http://en.wikipedia.org/wiki/Category:Sumo_people_from_Kagawa_prefecture)
+
+#### With 1 parents
+
+ * [Tohoku region](http://en.wikipedia.org/wiki/Category:Tohoku_region)
+   * [Wikipedia soft redirected categories](http://en.wikipedia.org/wiki/Category:Wikipedia_soft_redirected_categories)
+ * [Field theory](http://en.wikipedia.org/wiki/Category:Field_theory)
+   * [Ring theory](http://en.wikipedia.org/wiki/Category:Ring_theory)
+ * [Ring theory](http://en.wikipedia.org/wiki/Category:Ring_theory)
+   * [Abstract algebra](http://en.wikipedia.org/wiki/Category:Abstract_algebra)
+ * [Professional magicians](http://en.wikipedia.org/wiki/Category:Professional_magicians)
+   * [Magicians](http://en.wikipedia.org/wiki/Category:Magicians)
+ * [World War II heavy bombers](http://en.wikipedia.org/wiki/Category:World_War_II_heavy_bombers)
+   * [World War II bombers](http://en.wikipedia.org/wiki/Category:World_War_II_bombers)
+
+#### With 2 parents
+
+ * [Operator theory](http://en.wikipedia.org/wiki/Category:Operator_theory)
+   * [Functional analysis](http://en.wikipedia.org/wiki/Category:Functional_analysis)
+   * [Theoretical physics](http://en.wikipedia.org/wiki/Category:Theoretical_physics)
+ * [Ringo Starr](http://en.wikipedia.org/wiki/Category:Ringo_Starr)
+   * [Commons category with local link same as on Wikidata](http://en.wikipedia.org/wiki/Category:Commons_category_with_local_link_same_as_on_Wikidata)
+   * [Wikipedia categories named after British musicians](http://en.wikipedia.org/wiki/Category:Wikipedia_categories_named_after_British_musicians)
+ * [Organic chemistry](http://en.wikipedia.org/wiki/Category:Organic_chemistry)
+   * [Chemistry](http://en.wikipedia.org/wiki/Category:Chemistry)
+   * [Commons category with local link same as on Wikidata](http://en.wikipedia.org/wiki/Category:Commons_category_with_local_link_same_as_on_Wikidata)
+ * [Mathematical games](http://en.wikipedia.org/wiki/Category:Mathematical_games)
+   * [Games of mental skill](http://en.wikipedia.org/wiki/Category:Games_of_mental_skill)
+   * [Recreational mathematics](http://en.wikipedia.org/wiki/Category:Recreational_mathematics)
+ * [Number theory](http://en.wikipedia.org/wiki/Category:Number_theory)
+   * [Commons category with local link same as on Wikidata](http://en.wikipedia.org/wiki/Category:Commons_category_with_local_link_same_as_on_Wikidata)
+   * [Fields of mathematics](http://en.wikipedia.org/wiki/Category:Fields_of_mathematics)
+
+### Histogram
+
+| children count | parent count |
+|---|---|
+| 2 | 314973 |
+| 3 | 261790 |
+| 4 | 146656 |
+| 1 | 122965 |
+| 5 | 50250 |
+| 6 | 13766 |
+| 7 | 4502 |
+| 8 | 1955 |
+| 9 | 944 |
+| 10 | 490 |
+| 11 | 335 |
+| 0 | 302 |
+| 12 | 219 |
+| 13 | 150 |
