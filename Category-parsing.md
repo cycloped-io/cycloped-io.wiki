@@ -122,8 +122,8 @@ export LANGUAGE=pl_PL.UTF-8
 
 ## Results
 ```
-Parsed file: all_sentences [1076297 sentences].
-Parsed 7745332 words in 1076297 sentences (342,05 wds/sec; 47,53 sents/sec).
+Parsed file: preprocessed_categories_to_parse.txt [1062632 sentences].
+Parsed 7421631 words in 1062632 sentences (355,34 wds/sec; 50,88 sents/sec).
 ```
 
 * categories with at least one page or subcategory - http://klon.wzks.uj.edu.pl/wiki-types/categories/categories.gz
