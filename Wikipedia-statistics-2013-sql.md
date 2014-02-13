@@ -534,7 +534,7 @@ Categories without semantic parents (orphaned): 78260
 
 ### Histogram
 
-| children count | parent count |
+| article count | category count |
 |---|---|
 | 0 | 86689 |
 | 1 | 85107 |
@@ -612,7 +612,7 @@ Categories without semantic parents (orphaned): 78260
 
 ### Histogram
 
-| children count | parent count |
+| semantic children count | category count |
 |---|---|
 | 0 | 448074 |
 | 1 | 57841 |
@@ -656,6 +656,7 @@ Categories without semantic parents (orphaned): 78260
 | 49 | 105 |
 | 36 | 104 |
 | 39 | 102 |
+
 ## Number of semantic parents
 
 ### Mean 0.79
@@ -705,7 +706,7 @@ Categories without semantic parents (orphaned): 78260
 
 ### Histogram
 
-| children count | parent count |
+| semantic parent count | children count |
 |---|---|
 | 1 | 212416 |
 | 2 | 175719 |
