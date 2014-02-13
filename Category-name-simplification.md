@@ -11,5 +11,12 @@ the following category name types:
 * containing dates, e.g. *1940 Canberra air disaster*
 * containing preposition *Military equipment of the Royal Australian Air Force‎*
 
-## Approach TODO
+## Approach
 
+Due to better parsing we removed phrases in brackets and location specifications after commas. Location specification is defined as capitalized words after comma.
+
+```bash
+category-parsing$ ruby utils/filter_commas_and_brackets.rb -c categories.csv -o preprocessed_categories.csv
+Removed brackets: 22913
+Removed commas specifying locations: 66987
+```
