@@ -478,215 +478,241 @@ end
 | 10 | 11796 |
 | 11 | 10329 |
 
-# Statistics covering regular categories
+# Statistics covering regular and plural categories
+
+## Statistics covering only regular and plural categories with at least one plural and regular parent.
+
+Categories with at least one semantic parent: 473537
+Categories without semantic parents (orphaned): 78260
 
 ## Number of articles per category
 
-### Mean 16.29
+### Mean 12.58
 
-### Median 5
+### Median 41
 
 ### Samples 
 
 #### With 0 articles
 
- * [Albums by year](http://en.wikipedia.org/wiki/Category:Albums_by_year)
- * [Kanto region](http://en.wikipedia.org/wiki/Category:Kanto_region)
- * [Writers by nationality](http://en.wikipedia.org/wiki/Category:Writers_by_nationality)
- * [Alphabetic writing systems](http://en.wikipedia.org/wiki/Category:Alphabetic_writing_systems)
- * [Transportation](http://en.wikipedia.org/wiki/Category:Transportation)
+ * [Albums by artist](http://en.wikipedia.org/wiki/Category:Albums_by_artist)
+ * [Smashing Pumpkins albums](http://en.wikipedia.org/wiki/Category:Smashing_Pumpkins_albums)
+ * [Akkadian goddesses](http://en.wikipedia.org/wiki/Category:Akkadian_goddesses)
+ * [Sumerian gods](http://en.wikipedia.org/wiki/Category:Sumerian_gods)
+ * [Labor unions](http://en.wikipedia.org/wiki/Category:Labor_unions)
 
-#### With 1 articles
+#### With 1 article
 
- * [Actors](http://en.wikipedia.org/wiki/Category:Actors)
-   * [Rajat Rawail](http://en.wikipedia.org/wiki/Rajat_Rawail)
- * [Musicians by genre](http://en.wikipedia.org/wiki/Category:Musicians_by_genre)
-   * [Revivalist artist](http://en.wikipedia.org/wiki/Revivalist_artist)
- * [Wikipedia images](http://en.wikipedia.org/wiki/Category:Wikipedia_images)
-   * [Fiza Ali](http://en.wikipedia.org/wiki/Fiza_Ali)
- * [Blind Faith albums](http://en.wikipedia.org/wiki/Category:Blind_Faith_albums)
-   * [Blind Faith (Blind Faith album)](http://en.wikipedia.org/wiki/Blind_Faith_(Blind_Faith_album))
- * [Black Star albums](http://en.wikipedia.org/wiki/Category:Black_Star_albums)
-   * [Mos Def & Talib Kweli Are Black Star](http://en.wikipedia.org/wiki/Mos_Def_&_Talib_Kweli_Are_Black_Star)
+ * [Novels](http://en.wikipedia.org/wiki/Category:Novels)
+   * [Novel](http://en.wikipedia.org/wiki/Novel)
+ * [Techno-thrillers](http://en.wikipedia.org/wiki/Category:Techno-thrillers)
+   * [Techno-thriller](http://en.wikipedia.org/wiki/Techno-thriller)
+ * [Politicians](http://en.wikipedia.org/wiki/Category:Politicians)
+   * [Politician](http://en.wikipedia.org/wiki/Politician)
+ * [Museums in Ohio](http://en.wikipedia.org/wiki/Category:Museums_in_Ohio)
+   * [List of museums in Ohio](http://en.wikipedia.org/wiki/List_of_museums_in_Ohio)
+ * [Smithing deities](http://en.wikipedia.org/wiki/Category:Smithing_deities)
+   * [Inari Ōkami](http://en.wikipedia.org/wiki/Inari_Ōkami)
 
 #### With 2 articles
 
- * [Countries](http://en.wikipedia.org/wiki/Category:Countries)
-   * [Member state](http://en.wikipedia.org/wiki/Member_state)
-   * [Country](http://en.wikipedia.org/wiki/Country)
- * [Latvian media](http://en.wikipedia.org/wiki/Category:Latvian_media)
-   * [Delfi (web portal)](http://en.wikipedia.org/wiki/Delfi_(web_portal))
-   * [Television in Latvia](http://en.wikipedia.org/wiki/Television_in_Latvia)
- * [Speed skaters](http://en.wikipedia.org/wiki/Category:Speed_skaters)
-   * [Norval Baptie](http://en.wikipedia.org/wiki/Norval_Baptie)
-   * [List of speed skaters](http://en.wikipedia.org/wiki/List_of_speed_skaters)
- * [Latvian gods](http://en.wikipedia.org/wiki/Category:Latvian_gods)
-   * [Perkūnas](http://en.wikipedia.org/wiki/Perkūnas)
-   * [Auseklis](http://en.wikipedia.org/wiki/Auseklis)
- * [Museums in Illinois](http://en.wikipedia.org/wiki/Category:Museums_in_Illinois)
-   * [List of museums in Illinois](http://en.wikipedia.org/wiki/List_of_museums_in_Illinois)
-   * [John Deere Pavilion](http://en.wikipedia.org/wiki/John_Deere_Pavilion)
+ * [Japonic languages](http://en.wikipedia.org/wiki/Category:Japonic_languages)
+   * [Classification of Japonic](http://en.wikipedia.org/wiki/Classification_of_Japonic)
+   * [Japonic languages](http://en.wikipedia.org/wiki/Japonic_languages)
+ * [Lakota goddesses](http://en.wikipedia.org/wiki/Category:Lakota_goddesses)
+   * [White Buffalo Calf Woman](http://en.wikipedia.org/wiki/White_Buffalo_Calf_Woman)
+   * [Wohpe](http://en.wikipedia.org/wiki/Wohpe)
+ * [Taiwanese musicians](http://en.wikipedia.org/wiki/Category:Taiwanese_musicians)
+   * [Sissey Chao](http://en.wikipedia.org/wiki/Sissey_Chao)
+   * [Liang Tsai-Ping](http://en.wikipedia.org/wiki/Liang_Tsai-Ping)
+ * [Cities in Missouri](http://en.wikipedia.org/wiki/Category:Cities_in_Missouri)
+   * [List of municipalities in Missouri](http://en.wikipedia.org/wiki/List_of_municipalities_in_Missouri)
+   * [List of cities in Missouri](http://en.wikipedia.org/wiki/List_of_cities_in_Missouri)
+ * [East Germanic languages](http://en.wikipedia.org/wiki/Category:East_Germanic_languages)
+   * [Vandalic language](http://en.wikipedia.org/wiki/Vandalic_language)
+   * [East Germanic languages](http://en.wikipedia.org/wiki/East_Germanic_languages)
 
 ### Histogram
 
 | children count | parent count |
 |---|---|
-| 0 | 150374 |
-| 1 | 138387 |
-| 2 | 91792 |
-| 3 | 68326 |
-| 4 | 53366 |
-| 5 | 42779 |
-| 6 | 34641 |
-| 7 | 29111 |
-| 8 | 24837 |
-| 9 | 21891 |
-| 10 | 18892 |
-| 11 | 16555 |
-| 12 | 14697 |
-| 13 | 12855 |
-| 14 | 11653 |
-| 15 | 10367 |
-| 16 | 9418 |
-| 17 | 8569 |
-| 18 | 7759 |
-| 19 | 7148 |
-| 20 | 6571 |
-| 21 | 6136 |
-| 22 | 5395 |
-| 23 | 5312 |
+| 0 | 86689 |
+| 1 | 85107 |
+| 2 | 55586 |
+| 3 | 42050 |
+| 4 | 33396 |
+| 5 | 26805 |
+| 6 | 22075 |
+| 7 | 18800 |
+| 8 | 15868 |
+| 9 | 14109 |
+| 10 | 12347 |
+| 11 | 10913 |
+| 12 | 9682 |
+| 13 | 8505 |
+| 14 | 7676 |
+| 15 | 6867 |
+| 16 | 6230 |
+| 17 | 5728 |
+| 18 | 5185 |
+| 19 | 4809 |
+| 20 | 4444 |
+| 21 | 4177 |
+| 23 | 3662 |
+| 22 | 3594 |
+| 24 | 3347 |
+| 25 | 3009 |
 
-## Number of children
+## Number of semantic children
 
-### Mean 2.20
-
-### Median 1
-
-### Samples 
-
-#### With 0 children
-
- * [Babylon 5 characters](http://en.wikipedia.org/wiki/Category:Babylon_5_characters)
- * [Star Trek: Enterprise episodes](http://en.wikipedia.org/wiki/Category:Star_Trek:_Enterprise_episodes)
- * [Hoobastank albums](http://en.wikipedia.org/wiki/Category:Hoobastank_albums)
- * [ABBA members](http://en.wikipedia.org/wiki/Category:ABBA_members)
- * [Keyboard percussion](http://en.wikipedia.org/wiki/Category:Keyboard_percussion)
-
-#### With 1 children
-
- * [Megadeth albums](http://en.wikipedia.org/wiki/Category:Megadeth_albums)
-   * [Megadeth video albums](http://en.wikipedia.org/wiki/Category:Megadeth_video_albums)
- * [Japanese emperors](http://en.wikipedia.org/wiki/Category:Japanese_emperors)
-   * [Legendary Emperors of Japan](http://en.wikipedia.org/wiki/Category:Legendary_Emperors_of_Japan)
- * [Star Trek ships](http://en.wikipedia.org/wiki/Category:Star_Trek_ships)
-   * [Star Trek ship images](http://en.wikipedia.org/wiki/Category:Star_Trek_ship_images)
- * [Star Trek politics](http://en.wikipedia.org/wiki/Category:Star_Trek_politics)
-   * [Star Trek governments](http://en.wikipedia.org/wiki/Category:Star_Trek_governments)
- * [Mälaren](http://en.wikipedia.org/wiki/Category:Mälaren)
-   * [Islands of Mälaren](http://en.wikipedia.org/wiki/Category:Islands_of_Mälaren)
-
-#### With 2 children
-
- * [Swedish monarchs](http://en.wikipedia.org/wiki/Category:Swedish_monarchs)
-   * [Swedish monarchs of German descent](http://en.wikipedia.org/wiki/Category:Swedish_monarchs_of_German_descent)
-   * [Regents of Sweden](http://en.wikipedia.org/wiki/Category:Regents_of_Sweden)
- * [Star Trek fandom](http://en.wikipedia.org/wiki/Category:Star_Trek_fandom)
-   * [Fan films based on Star Trek](http://en.wikipedia.org/wiki/Category:Fan_films_based_on_Star_Trek)
-   * [Star Trek fan fiction](http://en.wikipedia.org/wiki/Category:Star_Trek_fan_fiction)
- * [Commutative algebra](http://en.wikipedia.org/wiki/Category:Commutative_algebra)
-   * [Invariant theory](http://en.wikipedia.org/wiki/Category:Invariant_theory)
-   * [Localization (mathematics)](http://en.wikipedia.org/wiki/Category:Localization_(mathematics))
- * [Calgary Flames players](http://en.wikipedia.org/wiki/Category:Calgary_Flames_players)
-   * [Calgary Flames captains](http://en.wikipedia.org/wiki/Category:Calgary_Flames_captains)
-   * [Calgary Flames draft picks](http://en.wikipedia.org/wiki/Category:Calgary_Flames_draft_picks)
- * [Etruscan mythology](http://en.wikipedia.org/wiki/Category:Etruscan_mythology)
-   * [Etruscan heroes](http://en.wikipedia.org/wiki/Category:Etruscan_heroes)
-   * [Etruscan deities](http://en.wikipedia.org/wiki/Category:Etruscan_deities)
-
-### Histogram
-
-| children count | parent count |
-|---|---|
-| 0 | 507569 |
-| 1 | 147374 |
-| 2 | 79758 |
-| 3 | 44272 |
-| 4 | 27906 |
-| 5 | 19155 |
-| 6 | 14830 |
-| 7 | 10840 |
-| 8 | 8586 |
-| 10 | 7645 |
-| 9 | 6976 |
-| 11 | 5298 |
-| 12 | 4296 |
-| 13 | 3478 |
-| 14 | 2913 |
-| 15 | 2473 |
-| 16 | 2115 |
-
-## Number of parents
-
-### Mean 2.39
+### Mean 0.79
 
 ### Median 3
 
 ### Samples 
 
-#### With 0 parents
+#### With 0 semantic children
 
- * [1905 in Turkey](http://en.wikipedia.org/wiki/Category:1905_in_Turkey)
- * [Flora of Arabia](http://en.wikipedia.org/wiki/Category:Flora_of_Arabia)
- * [Defunct sports teams in North Carolina](http://en.wikipedia.org/wiki/Category:Defunct_sports_teams_in_North_Carolina)
- * [Tables of control of cities and towns during armed conflicts](http://en.wikipedia.org/wiki/Category:Tables_of_control_of_cities_and_towns_during_armed_conflicts)
- * [Sumo people from Kagawa prefecture](http://en.wikipedia.org/wiki/Category:Sumo_people_from_Kagawa_prefecture)
+ * [Calculus](http://en.wikipedia.org/wiki/Category:Calculus)
+ * [The Beatles](http://en.wikipedia.org/wiki/Category:The_Beatles)
+ * [Discworld characters](http://en.wikipedia.org/wiki/Category:Discworld_characters)
+ * [Primal Scream albums](http://en.wikipedia.org/wiki/Category:Primal_Scream_albums)
+ * [Optics](http://en.wikipedia.org/wiki/Category:Optics)
 
-#### With 1 parents
+#### With 1 semantic child
 
- * [Tohoku region](http://en.wikipedia.org/wiki/Category:Tohoku_region)
-   * [Wikipedia soft redirected categories](http://en.wikipedia.org/wiki/Category:Wikipedia_soft_redirected_categories)
- * [Field theory](http://en.wikipedia.org/wiki/Category:Field_theory)
-   * [Ring theory](http://en.wikipedia.org/wiki/Category:Ring_theory)
- * [Ring theory](http://en.wikipedia.org/wiki/Category:Ring_theory)
-   * [Abstract algebra](http://en.wikipedia.org/wiki/Category:Abstract_algebra)
- * [Professional magicians](http://en.wikipedia.org/wiki/Category:Professional_magicians)
-   * [Magicians](http://en.wikipedia.org/wiki/Category:Magicians)
- * [World War II heavy bombers](http://en.wikipedia.org/wiki/Category:World_War_II_heavy_bombers)
-   * [World War II bombers](http://en.wikipedia.org/wiki/Category:World_War_II_bombers)
+ * [Mathematics](http://en.wikipedia.org/wiki/Category:Mathematics)
+   * [Mathematics and culture](http://en.wikipedia.org/wiki/Category:Mathematics_and_culture)
+ * [Star Trek characters](http://en.wikipedia.org/wiki/Category:Star_Trek_characters)
+   * [Star Trek alien characters](http://en.wikipedia.org/wiki/Category:Star_Trek_alien_characters)
+ * [United States](http://en.wikipedia.org/wiki/Category:United_States)
+   * [States of the United States](http://en.wikipedia.org/wiki/Category:States_of_the_United_States)
+ * [Fictional knights](http://en.wikipedia.org/wiki/Category:Fictional_knights)
+   * [Knights of the Round Table](http://en.wikipedia.org/wiki/Category:Knights_of_the_Round_Table)
+ * [Go players](http://en.wikipedia.org/wiki/Category:Go_players)
+   * [Go players by nationality](http://en.wikipedia.org/wiki/Category:Go_players_by_nationality)
 
-#### With 2 parents
+#### With 2 semantic children
 
- * [Operator theory](http://en.wikipedia.org/wiki/Category:Operator_theory)
-   * [Functional analysis](http://en.wikipedia.org/wiki/Category:Functional_analysis)
-   * [Theoretical physics](http://en.wikipedia.org/wiki/Category:Theoretical_physics)
- * [Ringo Starr](http://en.wikipedia.org/wiki/Category:Ringo_Starr)
-   * [Commons category with local link same as on Wikidata](http://en.wikipedia.org/wiki/Category:Commons_category_with_local_link_same_as_on_Wikidata)
-   * [Wikipedia categories named after British musicians](http://en.wikipedia.org/wiki/Category:Wikipedia_categories_named_after_British_musicians)
- * [Organic chemistry](http://en.wikipedia.org/wiki/Category:Organic_chemistry)
-   * [Chemistry](http://en.wikipedia.org/wiki/Category:Chemistry)
-   * [Commons category with local link same as on Wikidata](http://en.wikipedia.org/wiki/Category:Commons_category_with_local_link_same_as_on_Wikidata)
- * [Mathematical games](http://en.wikipedia.org/wiki/Category:Mathematical_games)
-   * [Games of mental skill](http://en.wikipedia.org/wiki/Category:Games_of_mental_skill)
-   * [Recreational mathematics](http://en.wikipedia.org/wiki/Category:Recreational_mathematics)
- * [Number theory](http://en.wikipedia.org/wiki/Category:Number_theory)
-   * [Commons category with local link same as on Wikidata](http://en.wikipedia.org/wiki/Category:Commons_category_with_local_link_same_as_on_Wikidata)
-   * [Fields of mathematics](http://en.wikipedia.org/wiki/Category:Fields_of_mathematics)
+ * [Vietnam War films](http://en.wikipedia.org/wiki/Category:Vietnam_War_films)
+   * [Documentary films about the Vietnam War](http://en.wikipedia.org/wiki/Category:Documentary_films_about_the_Vietnam_War)
+   * [Anti-war films about the Vietnam War](http://en.wikipedia.org/wiki/Category:Anti-war_films_about_the_Vietnam_War)
+ * [Turkic languages](http://en.wikipedia.org/wiki/Category:Turkic_languages)
+   * [Endangered Turkic languages](http://en.wikipedia.org/wiki/Category:Endangered_Turkic_languages)
+   * [Turkic languages of Afghanistan](http://en.wikipedia.org/wiki/Category:Turkic_languages_of_Afghanistan)
+ * [Colleges of the University of Cambridge](http://en.wikipedia.org/wiki/Category:Colleges_of_the_University_of_Cambridge)
+   * [Fictional colleges of the University of Cambridge](http://en.wikipedia.org/wiki/Category:Fictional_colleges_of_the_University_of_Cambridge)
+   * [Former colleges of the University of Cambridge](http://en.wikipedia.org/wiki/Category:Former_colleges_of_the_University_of_Cambridge)
+ * [Social conventions](http://en.wikipedia.org/wiki/Category:Social_conventions)
+   * [Cultural conventions](http://en.wikipedia.org/wiki/Category:Cultural_conventions)
+   * [Death customs](http://en.wikipedia.org/wiki/Category:Death_customs)
+ * [Greek philosophers](http://en.wikipedia.org/wiki/Category:Greek_philosophers)
+   * [Byzantine philosophers](http://en.wikipedia.org/wiki/Category:Byzantine_philosophers)
+   * [Ancient Greek philosophers](http://en.wikipedia.org/wiki/Category:Ancient_Greek_philosophers)
 
 ### Histogram
 
 | children count | parent count |
 |---|---|
-| 2 | 314973 |
-| 3 | 261790 |
-| 4 | 146656 |
-| 1 | 122965 |
-| 5 | 50250 |
-| 6 | 13766 |
-| 7 | 4502 |
-| 8 | 1955 |
-| 9 | 944 |
-| 10 | 490 |
-| 11 | 335 |
-| 0 | 302 |
-| 12 | 219 |
-| 13 | 150 |
+| 0 | 448074 |
+| 1 | 57841 |
+| 2 | 23479 |
+| 3 | 12209 |
+| 4 | 7823 |
+| 5 | 5344 |
+| 6 | 3972 |
+| 7 | 3144 |
+| 10 | 2868 |
+| 8 | 2544 |
+| 9 | 2085 |
+| 11 | 1361 |
+| 12 | 1127 |
+| 13 | 948 |
+| 14 | 807 |
+| 15 | 665 |
+| 16 | 562 |
+| 18 | 449 |
+| 17 | 438 |
+| 19 | 391 |
+| 21 | 367 |
+| 20 | 342 |
+| 22 | 311 |
+| 24 | 265 |
+| 23 | 263 |
+| 25 | 257 |
+| 26 | 227 |
+| 27 | 221 |
+| 28 | 200 |
+| 29 | 169 |
+| 30 | 166 |
+| 31 | 166 |
+| 32 | 143 |
+| 34 | 123 |
+| 33 | 121 |
+| 35 | 119 |
+| 37 | 114 |
+| 43 | 113 |
+| 51 | 113 |
+| 49 | 105 |
+| 36 | 104 |
+| 39 | 102 |
+## Number of semantic parents
+
+### Mean 0.79
+
+### Median 3
+
+### Samples 
+
+#### With 0 semantic parents
+
+ * [Content management systems](http://en.wikipedia.org/wiki/Category:Content_management_systems)
+ * [Condensed matter physics](http://en.wikipedia.org/wiki/Category:Condensed_matter_physics)
+ * [Paradoxes](http://en.wikipedia.org/wiki/Category:Paradoxes)
+ * [Documents](http://en.wikipedia.org/wiki/Category:Documents)
+ * [Swedish university schools](http://en.wikipedia.org/wiki/Category:Swedish_university_schools)
+
+#### With 1 semantic parent
+
+ * [Programming languages](http://en.wikipedia.org/wiki/Category:Programming_languages)
+   * [Computer languages](http://en.wikipedia.org/wiki/Category:Computer_languages)
+ * [Fictional robots](http://en.wikipedia.org/wiki/Category:Fictional_robots)
+   * [Fictional objects](http://en.wikipedia.org/wiki/Category:Fictional_objects)
+ * [Jewish texts](http://en.wikipedia.org/wiki/Category:Jewish_texts)
+   * [Abrahamic texts](http://en.wikipedia.org/wiki/Category:Abrahamic_texts)
+ * [Fantasy writers](http://en.wikipedia.org/wiki/Category:Fantasy_writers)
+   * [Fiction writers by genre](http://en.wikipedia.org/wiki/Category:Fiction_writers_by_genre)
+ * [Wars](http://en.wikipedia.org/wiki/Category:Wars)
+   * [Conflicts by type](http://en.wikipedia.org/wiki/Category:Conflicts_by_type)
+
+#### With 2 semantic parents
+
+ * [Star Trek characters](http://en.wikipedia.org/wiki/Category:Star_Trek_characters)
+   * [Characters in written science fiction](http://en.wikipedia.org/wiki/Category:Characters_in_written_science_fiction)
+   * [Science fiction television characters by series](http://en.wikipedia.org/wiki/Category:Science_fiction_television_characters_by_series)
+ * [Philosophers](http://en.wikipedia.org/wiki/Category:Philosophers)
+   * [People by occupation](http://en.wikipedia.org/wiki/Category:People_by_occupation)
+   * [Scholars by subject](http://en.wikipedia.org/wiki/Category:Scholars_by_subject)
+ * [Architects](http://en.wikipedia.org/wiki/Category:Architects)
+   * [People by occupation](http://en.wikipedia.org/wiki/Category:People_by_occupation)
+   * [Designers](http://en.wikipedia.org/wiki/Category:Designers)
+ * [British writers](http://en.wikipedia.org/wiki/Category:British_writers)
+   * [British people by occupation](http://en.wikipedia.org/wiki/Category:British_people_by_occupation)
+   * [European writers](http://en.wikipedia.org/wiki/Category:European_writers)
+ * [British poets](http://en.wikipedia.org/wiki/Category:British_poets)
+   * [British writers](http://en.wikipedia.org/wiki/Category:British_writers)
+   * [Poets by nationality](http://en.wikipedia.org/wiki/Category:Poets_by_nationality)
+
+### Histogram
+
+| children count | parent count |
+|---|---|
+| 1 | 212416 |
+| 2 | 175719 |
+| 0 | 109870 |
+| 3 | 70723 |
+| 4 | 11544 |
+| 5 | 1854 |
+| 6 | 659 |
+| 7 | 308 |
+| 8 | 150 |
