@@ -164,6 +164,12 @@ One child of every node in structure of sentence is marked as head (`=H`). Using
 
 We are focused on category names that are in plural. Applying BFS and DFS we find first plural (proper) nouns.
 
+### After removing prepositional phrases
+
+Two methods:
+* find last nominal noun marked as head
+* find last plural noun
+
 #### Finding head noun in noun phrase
 
 Having noun phrase as tree we go down using head mark.
