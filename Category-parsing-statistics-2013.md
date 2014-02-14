@@ -98,3 +98,66 @@ Statistics in ODS format:
 | ¹ | 1 | Gen¹³ and DV8 characters |
 | ³ | 1 | Gen¹³ and DV8 characters |
 | ⅞ | 1 | 4ft 10⅞in gauge railways |
+
+## Word statistics in category names
+
+| Word | Category count | Sample |
+| --- | --- | --- |
+| in | 328914 | Islam in Africa |
+| of | 132395 | Marquesses of Northampton |
+| the | 69942 | Jamaican emigrants to the Turks and Caicos Islands |
+| by | 58021 | 740s disestablishments by country |
+| County | 45524 | Roads in Jefferson County  |
+| from | 36102 | People from Trujillo Alto  |
+| People | 34008 | People from Tuscany |
+| and | 33866 | News and talk radio stations in the United States |
+| establishments | 29160 | 1822 establishments in India |
+| albums | 25412 | Caspian albums |
+| players | 21747 | Mobile Swamp Angels players |
+| United | 21340 | 2003 in United States case law |
+| States | 16552 | United States military reconnaissance aircraft 1960-1969 |
+| football | 14831 | Portland State Vikings football players |
+| people | 14508 | Norwegian people by ethnic or national origin |
+| New | 13159 | Private elementary schools in New Jersey |
+| to | 10925 | Permanent Representatives of the Gambia to the African Union |
+| established | 10662 | Retail companies established in 1949 |
+| South | 10467 | 1860s in South Carolina |
+| American | 10232 | American bacteriologists |
+| places | 9374 | Census-designated places in Connecticut |
+| Immediate | 8896 | Immediate children/Salamandroidea |
+| structures | 8491 | Buildings and structures in Fayette County  |
+| University | 8327 | Loyola University New Orleans alumni |
+| Populated | 8120 | Populated places in the Umzimvubu Local Municipality |
+| Buildings | 8069 | Buildings and structures completed in 944 |
+| stations | 7415 | São Paulo Metro stations |
+| Films | 7268 | Films set in Lincolnshire |
+| at | 7114 | Nations at the 2008 Summer Olympics |
+| British | 6987 | British political media |
+| National | 6845 | Theatres on the National Register of Historic Places in Wisconsin |
+| television | 6828 | 1964 Australian television series debuts |
+| songs | 6808 | Freddy Fender songs |
+| descent | 6785 | Israeli people of Indian descent |
+| disestablishments | 6541 | 2006 disestablishments in Washington |
+| aircraft | 6419 | British attack aircraft |
+| country | 6269 | 2002 in rugby league by country |
+| completed | 6246 | Cultural infrastructure completed in 1909 |
+| sport | 5985 | 1902 in British sport |
+| North | 5861 | 1964 in North Vietnam |
+| Republic | 5749 | Dominican Republic judoka |
+| schools | 5715 | Middle schools in Michigan |
+| buildings | 5655 | Grange buildings on the National Register of Historic Places |
+| companies | 5651 | Publishing companies established in the 1830s |
+| Kingdom | 5650 | 1820 in the United Kingdom |
+| Geography | 5645 | Geography of Wells County  |
+| War | 5638 | Buildings and structures in Germany destroyed during World War II |
+| Province | 5477 | Counties of West Azarbaijan Province |
+| Ambassadors | 5341 | Ambassadors of Senegal to France |
+| season | 5290 | 2012 Atlantic Coast Conference football season |
+| based | 5282 | Organisations based in Burundi |
+| century | 5232 | Publishing companies established in the 18th century |
+| deaths | 5163 | Disease-related deaths in Costa Rica |
+| directed | 5107 | Films directed by Massimo Franciosa |
+| attractions | 5094 | Visitor attractions in Claiborne County  |
+| Education | 5084 | Education in Guilin |
+| politicians | 5068 | Lebanese Communist Party politicians |
+| Visitor | 5021 | Visitor attractions in Kent |
