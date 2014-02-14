@@ -30,3 +30,5 @@ Simplified categories:
 | Removed brackets | 22913 | 2% |
 | Removed commas specifying locations | 66987 | 6% |
 | Having prepositional phrase | 617085 | 57% |
+
+[Statistics regarding category names](https://github.com/structureddynamics/wikipedia-umbel/wiki/Category-parsing-statistics-2013)
