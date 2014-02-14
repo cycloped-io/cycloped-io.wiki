@@ -50,6 +50,8 @@ Statistics in ODS format:
 
 ## Char statistics in category names (omitting letters)
 
+`category-parsing$ ruby utils/chars_stats.rb -c parsed_with_heads.csv`
+
 | Char | Category count | Sample |
 | --- | --- | --- |
 |   | 885242 | Malvaceae genera |
@@ -100,6 +102,8 @@ Statistics in ODS format:
 | ⅞ | 1 | 4ft 10⅞in gauge railways |
 
 ## Word statistics in category names
+
+`category-parsing$ ruby utils/words_stats.rb -c parsed_with_heads.csv > words_stats`
 
 | Word | Category count | Sample |
 | --- | --- | --- |
