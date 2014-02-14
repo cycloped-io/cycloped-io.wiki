@@ -168,6 +168,10 @@ Statistics in ODS format:
 
 ## Head finding methods
 
+Description of [head finding methods](/structureddynamics/wikipedia-umbel/wiki/Category-parsing#wiki-head-nouns).
+
+`ruby utils/stats_head_methods.rb data_for_stats.csv`
+
 |  | Category count |
 | --- | --- |
 | Head method 6 | 916471 |
