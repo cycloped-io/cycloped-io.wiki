@@ -190,3 +190,8 @@ Description of [head finding methods](/structureddynamics/wikipedia-umbel/wiki/C
 | Found 1 heads | 20 |
 | Found 0 heads | 1936 |
 | All | 919719 |
+
+## Syntactic trees
+
+| | Original ||| Removed prepositional phrases |||
+| | Tree | Tree without content | Tree on phrase level | Tree | Tree without content | Tree on phrase level |
