@@ -174,8 +174,8 @@ Two methods:
 
 Having noun phrase as tree we go down using head mark.
 
-If results of all the methods were the same, it was assumed that the head is identified correctly, which
-applies to the majority of categories, i.e. [980k](http://klon.wzks.uj.edu.pl/wiki-types/categories/sentences_agreed.gz).
+If results of all the methods were the same and at least two methods give results, it was assumed that the head is identified correctly, which applies to the majority of categories, i.e. 867417 (95%).
+[old 980k](http://klon.wzks.uj.edu.pl/wiki-types/categories/sentences_agreed.gz).
  
 ## Final notes
 
