@@ -195,6 +195,97 @@ Description of [head finding methods](/structureddynamics/wikipedia-umbel/wiki/C
 
 Second part is after removing prepositional phrases. Table shows unique trees.
 
-| | Tree | Tree without content | Tree on phrase level | Tree | Tree without content | Tree on phrase level |
+| | Trees | Trees without content | Trees on phrase level | Trees | Trees without content | Trees on phrase level |
 | --- | --- | --- | --- | --- | --- | --- |
 | Count | 896675 | 17903 | 881 | 399010 | 6219 | 456 |
+
+### Original trees
+
+#### Trees
+
+Unique syntactic trees are less because of removed brackets, e.g.
+
+(ROOT(S=H(NP(JJSelected)(NNS=Hanniversaries))(VP=H(VBP=Hare)(ADJP(JJ=Hgood)))(..))) - 120:
+* Selected anniversaries (November 2006)
+* Selected anniversaries (March 2009)
+* Selected anniversaries (October 2004)
+* Selected anniversaries (October 2008)
+* Selected anniversaries (May 2006)
+
+#### Trees without content
+
+First 100 trees covers 73% categories.
+
+(ROOT(S=H(NP(NP=H(NNS=H))(PP(IN=H)(NP(NNP=H))))(VP=H(VBP=H)(ADJP(JJ=H)))(.))) - 51037:
+* People from Camelford
+* Casinos in Ohio
+* 1710s in Portugal
+* Neighborhoods in Philadelphia, Pennsylvania
+* People from Quetta
+
+(ROOT(S=H(NP(JJ)(NNS=H))(VP=H(VBP=H)(ADJP(JJ=H)))(.))) - 38763:
+* Unsane members
+* Tree-class trawlers
+* Canadian trampolinists
+* Turkish-language journals
+* Volcanic calderas
+
+(ROOT(S=H(NP(NNP)(NNP=H))(VP=H(VBP=H)(ADJP(JJ=H)))(.))) - 33621:
+* John Coltrane
+* Ancient DNA (human)
+* Kolding Municipality
+* Taj Mahal
+* Adair County, Oklahoma
+
+(ROOT(S=H(NP(NNP)(NNP)(NNS=H))(VP=H(VBP=H)(ADJP(JJ=H)))(.))) - 30970:
+* Workington Town coaches
+* Eyre Methuen books
+* Breaking Benjamin albums
+* Evonne Hsu albums
+* Campeonato Catarinense seasons
+
+(ROOT(S=H(NP(NP=H(NNP=H))(PP(IN=H)(NP(NNP=H))))(VP=H(VBP=H)(ADJP(JJ=H)))(.))) - 27805:
+* Education in Multan
+* Industry in Norway
+* Military of Burundi
+* Schools in Moratuwa
+* Golf in Turkey
+
+### Trees with removed prepositional phrases
+
+First 10 trees covers 96% categories.
+
+(ROOT(S=H(NP(NP=H)(PP(NP)))(VP=H(ADJP)))) - 439403:
+* 2003 establishments in Uruguay
+* 1989 establishments in the United States
+* Burials at Vercelli Cathedral
+* Sport in Saratov
+* 2009 in Chinese television
+
+(ROOT(S=H(NP)(VP=H(ADJP)))) - 331467:
+* Mozambican Roman Catholic bishops
+* Ngāriki Kaiputahi
+* Dream Evil albums
+* Atari 2600
+* Fictional crocodilians
+
+(ROOT(S=H(NP(NP=H)(VP(PP(NP))))(VP=H(ADJP)))) - 46098:
+* Plants described in 1975
+* Buildings and structures completed in 1733
+* Library buildings completed in 1974
+* Songs written by Robert Lamm
+* Animals described in 1934
+
+(ROOT(S=H(NP(NP=H)(PP(NP(NP=H)(PP(NP)))))(VP=H(ADJP)))) - 37346:
+* Ambassadors of Benin to Algeria
+* 1995 in rugby league by club
+* Deaths by firearm in Slovakia
+* Burials at the Church of Saint Michael, Lüneburg
+* Official seals of places in Arizona
+
+(ROOT(S=H(NP(NP=H)(NP))(VP=H(ADJP)))) - 10813:
+* South Carolina elections, 2001
+* Lega Pro Seconda Divisione seasons
+* UK MPs 1807–1812
+* Miss USA 1989 delegates
+* Military vehicles 1920–1929
