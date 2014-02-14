@@ -165,3 +165,24 @@ Statistics in ODS format:
 | Education | 5084 | Education in Guilin |
 | politicians | 5068 | Lebanese Communist Party politicians |
 | Visitor | 5021 | Visitor attractions in Kent |
+
+## Head finding methods
+
+|  | Category count |
+| --- | --- |
+| Head method 6 | 916471 |
+| Head method 5 | 616221 |
+| Head method 4 | 639983 |
+| Head method 3 | 639983 |
+| Head method 2 | 917759 |
+| Head method 1 | 917759 |
+| Head method 0 | 849077 |
+| Found 7 heads | 615778 |
+| Found 6 heads | 16088 |
+| Found 5 heads | 7797 |
+| Found 4 heads | 217946 |
+| Found 3 heads | 59182 |
+| Found 2 heads | 972 |
+| Found 1 heads | 20 |
+| Found 0 heads | 1936 |
+| All | 919719 |
