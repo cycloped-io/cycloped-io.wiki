@@ -193,5 +193,8 @@ Description of [head finding methods](/structureddynamics/wikipedia-umbel/wiki/C
 
 ## Syntactic trees
 
-| | Original ||| Removed prepositional phrases |||
+Second part is after removing prepositional phrases. Table shows unique trees.
+
 | | Tree | Tree without content | Tree on phrase level | Tree | Tree without content | Tree on phrase level |
+| --- | --- | --- | --- | --- | --- | --- |
+| Count | 896675 | 17903 | 881 | 399010 | 6219 | 456 |
