@@ -205,7 +205,7 @@ Second part is after removing prepositional phrases. Table shows unique trees.
 
 Unique syntactic trees are less because of removed brackets, e.g.
 
-(ROOT(S=H(NP(JJSelected)(NNS=Hanniversaries))(VP=H(VBP=Hare)(ADJP(JJ=Hgood)))(..))) - 120:
+(NP(JJSelected)(NNS=Hanniversaries)) - 120:
 * Selected anniversaries (November 2006)
 * Selected anniversaries (March 2009)
 * Selected anniversaries (October 2004)
@@ -216,35 +216,35 @@ Unique syntactic trees are less because of removed brackets, e.g.
 
 First 100 trees covers 73% categories.
 
-(ROOT(S=H(NP(NP=H(NNS=H))(PP(IN=H)(NP(NNP=H))))(VP=H(VBP=H)(ADJP(JJ=H)))(.))) - 51037:
+(NP(NP=H(NNS=H))(PP(IN=H)(NP(NNP=H)))) - 51037:
 * People from Camelford
 * Casinos in Ohio
 * 1710s in Portugal
 * Neighborhoods in Philadelphia, Pennsylvania
 * People from Quetta
 
-(ROOT(S=H(NP(JJ)(NNS=H))(VP=H(VBP=H)(ADJP(JJ=H)))(.))) - 38763:
+(NP(JJ)(NNS=H)) - 38763:
 * Unsane members
 * Tree-class trawlers
 * Canadian trampolinists
 * Turkish-language journals
 * Volcanic calderas
 
-(ROOT(S=H(NP(NNP)(NNP=H))(VP=H(VBP=H)(ADJP(JJ=H)))(.))) - 33621:
+(NP(NNP)(NNP=H)) - 33621:
 * John Coltrane
 * Ancient DNA (human)
 * Kolding Municipality
 * Taj Mahal
 * Adair County, Oklahoma
 
-(ROOT(S=H(NP(NNP)(NNP)(NNS=H))(VP=H(VBP=H)(ADJP(JJ=H)))(.))) - 30970:
+(NP(NNP)(NNP)(NNS=H)) - 30970:
 * Workington Town coaches
 * Eyre Methuen books
 * Breaking Benjamin albums
 * Evonne Hsu albums
 * Campeonato Catarinense seasons
 
-(ROOT(S=H(NP(NP=H(NNP=H))(PP(IN=H)(NP(NNP=H))))(VP=H(VBP=H)(ADJP(JJ=H)))(.))) - 27805:
+(NP(NP=H(NNP=H))(PP(IN=H)(NP(NNP=H)))) - 27805:
 * Education in Multan
 * Industry in Norway
 * Military of Burundi
@@ -255,35 +255,35 @@ First 100 trees covers 73% categories.
 
 First 10 trees covers 96% categories.
 
-(ROOT(S=H(NP(NP=H)(PP(NP)))(VP=H(ADJP)))) - 439403:
+(NP(NP=H)(PP(NP))) - 439403:
 * 2003 establishments in Uruguay
 * 1989 establishments in the United States
 * Burials at Vercelli Cathedral
 * Sport in Saratov
 * 2009 in Chinese television
 
-(ROOT(S=H(NP)(VP=H(ADJP)))) - 331467:
+(NP) - 331467:
 * Mozambican Roman Catholic bishops
 * Ngāriki Kaiputahi
 * Dream Evil albums
 * Atari 2600
 * Fictional crocodilians
 
-(ROOT(S=H(NP(NP=H)(VP(PP(NP))))(VP=H(ADJP)))) - 46098:
+(NP(NP=H)(VP(PP(NP)))) - 46098:
 * Plants described in 1975
 * Buildings and structures completed in 1733
 * Library buildings completed in 1974
 * Songs written by Robert Lamm
 * Animals described in 1934
 
-(ROOT(S=H(NP(NP=H)(PP(NP(NP=H)(PP(NP)))))(VP=H(ADJP)))) - 37346:
+(NP(NP=H)(PP(NP(NP=H)(PP(NP))))) - 37346:
 * Ambassadors of Benin to Algeria
 * 1995 in rugby league by club
 * Deaths by firearm in Slovakia
 * Burials at the Church of Saint Michael, Lüneburg
 * Official seals of places in Arizona
 
-(ROOT(S=H(NP(NP=H)(NP))(VP=H(ADJP)))) - 10813:
+(NP(NP=H)(NP)) - 10813:
 * South Carolina elections, 2001
 * Lega Pro Seconda Divisione seasons
 * UK MPs 1807–1812
@@ -294,35 +294,35 @@ First 10 trees covers 96% categories.
 
 #### Trees
 
-(ROOT(S=H(NP(NP=H(NNS=HPeople)))(VP=H(VBP=Hare)(ADJP(JJ=Hgood)))(..))): 30074
+(NP(NP=H(NNS=HPeople))): 30074
 * People from Smila
 * People from Kunhegyes
 * People from Vermont
 * People from Taizhou, Jiangsu
 * People from Preston County, West Virginia
 
-(ROOT(S=H(NP(NP=H(JJPopulated)(NNS=Hplaces)))(VP=H(VBP=Hare)(ADJP(JJ=Hgood)))(..))): 7191
+(NP(NP=H(JJPopulated)(NNS=Hplaces))): 7191
 * Populated places in Morona-Santiago Province
 * Populated places in Santa Cruz Department (Bolivia)
 * Populated places in Ključ
 * Populated places in North Dakota with Native American majority populations
 * Populated places in Sabirabad District
 
-(ROOT(S=H(NP(NP=H(NNS=HBuildings)(CCand)(NNSstructures)))(VP=H(VBP=Hare)(ADJP(JJ=Hgood)))(..))): 7138
+(NP(NP=H(NNS=HBuildings)(CCand)(NNSstructures))): 7138
 * Buildings and structures by company
 * Buildings and structures in Limpopo
 * Buildings and structures in Drenthe
 * Buildings and structures in Helmand Province
 * Buildings and structures in Thousand Oaks, California
 
-(ROOT(S=H(NP(NP=H(NNP=HGeography)))(VP=H(VBP=Hare)(ADJP(JJ=Hgood)))(..))): 5620
+(NP(NP=H(NNP=HGeography))): 5620
 * Geography of Turner County, South Dakota
 * Geography of Dawson County, Georgia
 * Geography of Aust-Agder
 * Geography of Texas County, Oklahoma
 * Geography of Neamţ County
 
-(ROOT(S=H(NP(NP=H(NNS=HAmbassadors)))(VP=H(VBP=Hare)(ADJP(JJ=Hgood)))(..))): 5334
+(NP(NP=H(NNS=HAmbassadors))): 5334
 * Ambassadors of Ukraine to Austria
 * Ambassadors of East Timor to South Korea
 * Ambassadors of Iceland
@@ -333,35 +333,35 @@ First 10 trees covers 96% categories.
 
 First 100 trees covers 91% categories.
 
-(ROOT(S=H(NP(NP=H(NNS=H)))(VP=H(VBP=H)(ADJP(JJ=H)))(.))): 129867
+(NP(NP=H(NNS=H))): 129867
 * People from Jiamusi
 * Ambassadors of Austria to Mexico
 * People by governorate in Jordan
 * Establishments in Burma by century
 * People from Remagen
 
-(ROOT(S=H(NP(NP=H(NNP=H)))(VP=H(VBP=H)(ADJP(JJ=H)))(.))): 66952
+(NP(NP=H(NNP=H))): 66952
 * Badminton at the Island Games
 * Handball at the 2011 Pan American Games
 * Writers from Utah
 * University of Mount Union
 * Chamber of Deputies of Luxembourg elections
 
-(ROOT(S=H(NP(NP=H(JJ)(NNS=H)))(VP=H(VBP=H)(ADJP(JJ=H)))(.))): 65324
+(NP(NP=H(JJ)(NNS=H))): 65324
 * Visitor attractions in Hautes-Alpes
 * Populated places in Todd County, Minnesota
 * Visitor attractions in Heilongjiang
 * High schools in Chicago, Illinois
 * Cross-country skiers from Värmland
 
-(ROOT(S=H(NP(NP=H(CD=H)))(VP=H(VBP=H)(ADJP(JJ=H)))(.))): 62371
+(NP(NP=H(CD=H))): 62371
 * 1990 in radio
 * 1891 in theatre
 * 1978 in Somalia
 * 1968 in London
 * 1933 in the United States by state
 
-(ROOT(S=H(NP(JJ)(NNS=H))(VP=H(VBP=H)(ADJP(JJ=H)))(.))): 38783
+(NP(JJ)(NNS=H)): 38783
 * Cornbugs albums
 * Ramones members
 * 1630s conflicts
@@ -372,35 +372,35 @@ First 100 trees covers 91% categories.
 
 First 10 trees covers 98% categories.
 
-(ROOT(S=H(NP(NP=H))(VP=H(ADJP)))): 489231
+(NP(NP=H)): 489231
 * Families from Texas
 * European Parliament elections in Slovenia
 * Interior ministers of Ghana
 * Hindu temples in Kolkata
 * Cement companies of China
 
-(ROOT(S=H(NP)(VP=H(ADJP)))): 331832
+(NP): 331832
 * Exhibitionism
 * Vacuum
 * Manic Street Preachers albums
 * British aircraft squadrons
 * 1984 floods
 
-(ROOT(S=H(NP(NP=H)(VP))(VP=H(ADJP)))): 49247
+(NP(NP=H)(VP)): 49247
 * Films directed by Renato Castellani
 * Religious organizations established in 1833
 * Residential buildings completed in 1944
 * States and territories established in 1610
 * Songs written by Brian Molko
 
-(ROOT(S=H(NP(NP=H)(NP))(VP=H(ADJP)))): 10818
+(NP(NP=H)(NP)): 10818
 * Maine elections, 1858
 * Deepwater Horizon oil spill
 * Alabama elections, 1990
 * South African attack aircraft 1990–1999
 * Carlisle Indians football coaches
 
-(ROOT(S=H(NP(NP))(VP=H(ADJP)))): 6380
+(NP(NP)): 6380
 * Maryland Terrapins men's basketball
 * Norwegian Women's Cup seasons
 * Arizona Wildcats men's basketball seasons
