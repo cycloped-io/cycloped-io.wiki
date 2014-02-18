@@ -119,16 +119,6 @@ export LANG=pl_PL.UTF-8
 export LANGUAGE=pl_PL.UTF-8
 ```
 
-
-## Results
-```
-Parsed file: preprocessed_categories_to_parse.txt [1062632 sentences].
-Parsed 7421631 words in 1062632 sentences (355,34 wds/sec; 50,88 sents/sec).
-```
-
-* categories with at least one page or subcategory - http://klon.wzks.uj.edu.pl/wiki-types/categories/categories.gz
-* all categories - http://klon.wzks.uj.edu.pl/wiki-types/categories/parsed_categories.gz
-
 ## Head nouns
 
 Although the parser constructs a full parse-tree, the identification of the head noun is not
@@ -188,3 +178,13 @@ We experimented with a [link-parser](http://www.abisource.com/projects/link-gram
 and the results were more promising, especially with respect
 to the identification of plural head nouns. We plan to use this kind of parser to process compound
 categories. This will probably simplify the name deconstruction process.
+
+## Results
+```
+Parsed file: preprocessed_categories_to_parse.txt [1062632 sentences].
+Parsed 7421631 words in 1062632 sentences (355,34 wds/sec; 50,88 sents/sec).
+```
+
+* [categories with at least one page or subcategory](http://klon.wzks.uj.edu.pl/wiki-types/categories/categories.gz)
+* [all categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/parsed_categories.gz)
+* [statistics](/structureddynamics/wikipedia-umbel/wiki/Category-parsing-statistics-2013)
