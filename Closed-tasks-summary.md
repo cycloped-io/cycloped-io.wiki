@@ -1,10 +1,15 @@
 ### Administrative categories
 
+Detection of administrative categories, i.e. categories not useful in the mapping procedure.
+
 * [ticket](/structureddynamics/wikipedia-umbel/issues/15)
 * [overview](/structureddynamics/wikipedia-umbel/wiki/Overview#wikipedia-categories) - the rationale for the administrative categories cleaning + results
 * [details](/structureddynamics/wikipedia-umbel/wiki/finding administrative categories) - detailed description of the approach
 * [stats](/structureddynamics/wikipedia-umbel/wiki/rejected-category-statistics-2013) - statistics produced during the development of the procedure
+
 ### Wikipedia Miner extraction
+
+Extraction of relevant data from Wikipedia with Wikipedia Miner.
 
 * [ticket](/structureddynamics/wikipedia-umbel/issues/1)
 * [overview](/structureddynamics/wikipedia-umbel/wiki/Overview#data-extraction)
@@ -13,6 +18,8 @@
 * [extracted files](/structureddynamics/wikipedia-umbel/wiki/Wikipedia-miner-summary-files)
 
 ### Category parsing
+
+Identification of (esp. plural) heads of category names.
 
 * [ticket](/structureddynamics/wikipedia-umbel/issues/4)
 * [introduction](/structureddynamics/wikipedia-umbel/wiki/Overview#wiki-category-names-parsing)
