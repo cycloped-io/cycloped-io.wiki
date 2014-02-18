@@ -12,3 +12,11 @@
 * [Hadoop configuration](/structureddynamics/wikipedia-umbel/wiki/hadoop-configuration)
 * [Wikipedia Miner configuration](/structureddynamics/wikipedia-umbel/wiki/wikipedia-miner-configuration)
 * [extracted files](/structureddynamics/wikipedia-umbel/wiki/Wikipedia-miner-summary-files)
+
+### Category parsing
+
+* [ticket](/structureddynamics/wikipedia-umbel/issues/4)
+* [introduction](/structureddynamics/wikipedia-umbel/wiki/Overview#wiki-category-names-parsing)
+* [parsing description](/structureddynamics/wikipedia-umbel/wiki/Category-parsing)
+* [statistics](/structureddynamics/wikipedia-umbel/wiki/Category-parsing-statistics-2013)
+* [download](/structureddynamics/wikipedia-umbel/wiki/Download#wiki-category-name-parsing)
