@@ -26,3 +26,14 @@ Identification of (esp. plural) heads of category names.
 * [parsing description](/structureddynamics/wikipedia-umbel/wiki/Category-parsing)
 * [statistics](/structureddynamics/wikipedia-umbel/wiki/Category-parsing-statistics-2013)
 * [download](/structureddynamics/wikipedia-umbel/wiki/Download#wiki-category-name-parsing)
+
+### Ruby Object Database data load
+
+Loading of the data extracted from Wikipedia to Ruby Object Database.
+
+* [ticket](/structureddynamics/wikipedia-umbel/issues/2)
+* [ROD rationale](https://github.com/structureddynamics/wikipedia-umbel/wiki/Overview#wiki-data-storage)
+* [ROD description](https://github.com/apohllo/rod)
+* [Ruby installation](/structureddynamics/wikipedia-umbel/wiki/Tools#wiki-ruby-programming-language)
+* [data download](/structureddynamics/wikipedia-umbel/wiki/Download#wiki-ruby-object-database)
+* [using ROD with the data](https://github.com/structureddynamics/wikipedia-umbel/tree/master/rlp)
