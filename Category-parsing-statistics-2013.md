@@ -19,7 +19,7 @@
 
 | Char | Category count | Sample |
 | --- | --- | --- |
-|   | 885242 | Malvaceae genera |
+|  (space) | 885242 | Malvaceae genera |
 | 1 | 176680 | 1968 in Italian sport |
 | 9 | 113447 | 1950 FIFA World Cup qualification |
 | 0 | 80219 | 1810s in North America |
