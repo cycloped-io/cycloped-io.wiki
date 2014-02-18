@@ -158,17 +158,23 @@ Description of [head finding methods](/structureddynamics/wikipedia-umbel/wiki/C
 
 ## Syntactic trees
 
-Second part is after removing prepositional phrases. Table shows unique trees.
+Second part is after removing prepositional phrases. Table shows unique trees, where:
+* **tree** is the exact parsing tree of the category name
+* **tree type** is the parsing tree of the category name where content words are removed (only types
+  of structures are kept)
+* **tree surface** is the first level of the tree
 
-| | Trees | Trees without content | Trees on phrase level | Trees | Trees without content | Trees on phrase level |
-| --- | --- | --- | --- | --- | --- | --- |
-| Count | 896675 | 17903 | 881 | 399010 | 6219 | 456 |
+|  | Trees | Tree types | Tree surfaces | 
+| --- | --- | --- | --- |
+| With prep. phrase | 896675 | 17903 | 881 | 
+| Without prep. phrase | 399010 | 6219 | 456 |
 
 ### Original trees
 
 #### Trees
 
-Unique syntactic trees are less because of removed brackets, e.g.
+The number of unique syntactic trees is less than the number of categories 
+because parentheses were removed, e.g.
 
 (NP(JJSelected)(NNS=Hanniversaries)) - 120:
 * Selected anniversaries (November 2006)
@@ -177,9 +183,9 @@ Unique syntactic trees are less because of removed brackets, e.g.
 * Selected anniversaries (October 2008)
 * Selected anniversaries (May 2006)
 
-#### Trees without content
+#### Tree types
 
-First 100 trees covers 73% categories.
+First 100 trees cover 73% categories.
 
 (NP(NP=H(NNS=H))(PP(IN=H)(NP(NNP=H)))) - 51037:
 * People from Camelford
@@ -216,9 +222,9 @@ First 100 trees covers 73% categories.
 * Schools in Moratuwa
 * Golf in Turkey
 
-#### Trees on phrase level
+#### Tree surfaces
 
-First 10 trees covers 96% categories.
+First 10 trees cover 96% categories.
 
 (NP(NP=H)(PP(NP))) - 439403:
 * 2003 establishments in Uruguay
@@ -294,7 +300,7 @@ First 10 trees covers 96% categories.
 * Ambassadors of Sierra Leone to Bulgaria
 * Ambassadors of Turkmenistan to Turkey
 
-#### Trees without content
+#### Tree types
 
 First 100 trees covers 91% categories.
 
@@ -333,7 +339,7 @@ First 100 trees covers 91% categories.
 * Australian films
 * RoboCop comics
 
-### Trees on phrase level
+### Tree surfaces
 
 First 10 trees covers 98% categories.
 
