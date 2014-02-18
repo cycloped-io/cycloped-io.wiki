@@ -1,8 +1,6 @@
 * [[overview]]
 * [[goals]]
-* [tasks](tactical plan (12.2013))
-* [tasks (old)](tactical plan (10.2013))
-* [(old) strategic plan](strategic plan)
+* [current tasks](tactical plan (12.2013))
 * [[closed tasks summary]]
 * [[classification approaches]]
 * [[Wikipedia categories]]
