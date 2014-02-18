@@ -158,7 +158,7 @@ Description of [head finding methods](/structureddynamics/wikipedia-umbel/wiki/C
 
 ## Syntactic trees
 
-Second part is after removing prepositional phrases. Table shows unique trees, where:
+Table shows unique trees, where:
 * **tree** is the exact parsing tree of the category name
 * **tree type** is the parsing tree of the category name where content words are removed (only types
   of structures are kept)
