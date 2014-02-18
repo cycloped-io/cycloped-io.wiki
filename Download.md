@@ -22,3 +22,8 @@ produced by Wikipedia miner, but converted to plain CSV format.
 
 * [administrative categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/administrative.csv.gz)
 * [stub categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/stubs.csv.gz)
+
+## Category name parsing 
+
+* [categories with at least one article or subcategory](http://klon.wzks.uj.edu.pl/wiki-types/categories/categories.gz)
+* [all categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/parsed_categories.gz)
