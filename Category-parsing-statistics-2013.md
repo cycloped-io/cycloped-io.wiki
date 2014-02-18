@@ -1,4 +1,4 @@
-# Category names (including administrative)
+# Categories (including administrative)
 
 * number of categories: 1 845 823
 * number of categories with 0 pages and 0 subcategories: 769 453
