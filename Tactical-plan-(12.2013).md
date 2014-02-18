@@ -10,7 +10,7 @@
 | | `review-sentence` | [Review mapping of sentence heads to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/32) | Identification of popular heads that were not mapped | 
 | | `map-missing-sentence` | [Map most popular sentence heads to Umbel types](/structureddynamics/wikipedia-umbel/issues/33) | Extend coverage of `sentence-disambiguate` | 
 
-## For review
+## Ready for a review
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
@@ -30,7 +30,7 @@
 | [15](/structureddynamics/wikipedia-umbel/issues/15) | `category-filter` | [Filter administrative categories](/structureddynamics/wikipedia-umbel/issues/15) |  non-semantic categories are filtered out |
 | [1](/structureddynamics/wikipedia-umbel/issues/1) | `wm-extraction` | [Extraction of Wikipedia data with Wikipedia Miner](/structureddynamics/wikipedia-umbel/issues/1) | CSV files containing [important Wikipedia data](Wikipedia-miner-summary-files) |
 
-## For review
+## Prepared for a review
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
