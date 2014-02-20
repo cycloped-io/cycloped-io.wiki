@@ -119,6 +119,18 @@ export LANG=pl_PL.UTF-8
 export LANGUAGE=pl_PL.UTF-8
 ```
 
+## Fix plural/singular category name head assignment
+
+* [Fix plural/singular category name head assignment](/structureddynamics/wikipedia-umbel/issues/29)
+
+Stanford Parser have weak methods for identifying grammatical number of nouns. We used data form Wiktionary to correct this information in syntactic trees.
+
+We only analysed nouns marked as heads (=H).
+* If noun is marked as plural (NNS) and in Wiktionary this form is singular and not plural then fix it to singular (NN)
+* If noun is marked as singular (NN) and in Wiktionary this form is plural then fix it to plural (NNS) 
+
+This give us 1k more correctly identified heads and about 4k more heads labeled as plural.
+
 ## Head nouns
 
 Although the parser constructs a full parse-tree, the identification of the head noun is not
