@@ -156,18 +156,26 @@ Description of [head finding methods](/structureddynamics/wikipedia-umbel/wiki/C
 | Found 0 heads | 1936 |
 | All | 919719 |
 
+50k category names have not assigned head noun, because methods were inconsistent.
+
 ## Syntactic trees
 
 Table shows unique trees, where:
 * **tree** is the exact parsing tree of the category name
 * **tree type** is the parsing tree of the category name where content words are removed (only types
   of structures are kept)
-* **tree surface** is the first level of the tree
+* **tree surface** is the first level of the tree (structure of phrases)
 
 |  | Trees | Tree types | Tree surfaces | 
 | --- | --- | --- | --- |
 | With prep. phrase | 896675 | 17903 | 881 | 
 | Without prep. phrase | 399010 | 6219 | 456 |
+
+Below are tree statistics without prepositional phrases:
+
+|  | Trees | Tree types | Tree surfaces | 
+| With correctly found head | 372020 | 2916 | 212 |
+| Without found head (inconsistent) | 30579 | 3502 | 318 |
 
 ### Original trees
 
