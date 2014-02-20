@@ -22,7 +22,8 @@ Football at the Summer Olympics are good.
         (NP (DT the) (NNPS Summer) (NNPS Olympics))))
     (VP (VBP are)
       (ADJP (JJ good)))
-    (. .)))```
+    (. .)))
+```
 
 #### Use of pause (–) - 2k
 
