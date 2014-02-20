@@ -174,6 +174,7 @@ Table shows unique trees, where:
 Below are tree statistics without prepositional phrases:
 
 |  | Trees | Tree types | Tree surfaces | 
+| --- | --- | --- | --- |
 | With correctly found head | 372020 | 2916 | 212 |
 | Without found head (inconsistent) | 30579 | 3502 | 318 |
 
