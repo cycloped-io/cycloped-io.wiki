@@ -1,6 +1,6 @@
 #### Wrong parse of prepositional phrase - same trees - generate at least 20k problems
 
-University of Southern Maine alumni are good. 
+University of Southern Maine **alumni** are good. 
 ```(ROOT
   (S
     (NP
@@ -12,7 +12,7 @@ University of Southern Maine alumni are good.
     (. .)))
 ```
 
-Football at the Summer Olympics are good.
+**Football** at the Summer Olympics are good.
 ```
 (ROOT
   (S
@@ -27,7 +27,7 @@ Football at the Summer Olympics are good.
 
 #### Use of pause (–) - 2k
 
-Spain–Sweden relations are good.
+Spain–Sweden **relations** are good.
 ```
 (ROOT
   (NP
@@ -40,7 +40,7 @@ Spain–Sweden relations are good.
     (. .)))
 ```
 
-**vs** Spain-Sweden relations good.
+**vs** Spain-Sweden **relations** good.
 ```
 (ROOT
   (S
