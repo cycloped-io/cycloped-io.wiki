@@ -73,6 +73,7 @@
 | Word | Category count | Sample |
 | --- | --- | --- |
 | in | 328914 | Islam in Africa |
+| YEAR_REGEXP | 182319 | Research institutes established in 1919 |
 | of | 132395 | Marquesses of Northampton |
 | the | 69942 | Jamaican emigrants to the Turks and Caicos Islands |
 | by | 58021 | 740s disestablishments by country |
@@ -156,7 +157,104 @@ Description of [head finding methods](/structureddynamics/wikipedia-umbel/wiki/C
 | Found 0 heads | 1936 |
 | All | 919719 |
 
+### Not correctly identified head nouns
+
 50k category names have not assigned head noun, because methods were inconsistent.
+
+Table data looks little different - no peak at "Found 4 heads".
+
+|  | Category count |
+| --- | --- |
+| Head method 6 | 49644 |
+| Head method 5 | 23156 |
+| Head method 4 | 46160 |
+| Head method 3 | 46160 |
+| Head method 2 | 49644 |
+| Head method 1 | 49644 |
+| Head method 0 | 41782 |
+| Found 7 heads | 22971 |
+| Found 6 heads | 15785 |
+| Found 5 heads | 7404 |
+| Found 4 heads | 3211 |
+| Found 3 heads | 273 |
+| Found 0 heads | 1936 |
+| All | 51580 |
+
+#### Word statistics in category names
+
+| Word | Category count | Sample |
+| --- | --- | --- |
+| YEAR_REGEXP | 15725 | 1912 in gymnastics |
+| in | 14815 | Fungi found in fairy rings |
+| the | 11000 | Singles certified double platinum by the International Federation of the Phonographic Industry of Switzerland |
+| of | 9836 | Fauna of the United States by conservation status |
+| and | 4658 | Kwame Nkrumah University of Science and Technology alumni |
+| relations | 3896 | Bolivia–Peru relations |
+| **United** | 3737 | National Lakeshores of the United States |
+| **men's** | 3558 | 2006–07 Southern Conference men's basketball season |
+| **States** | 3515 | Philanthropy in the United States |
+| by | 3500 | Plays by Gérald Sibleyras |
+| basketball | 3329 | NC State Wolfpack women's basketball coaches |
+| football | 3309 | Arkansas–Monticello Boll Weevils football coaches |
+| season | 2873 | Spanish football clubs 2004–05 season |
+| at | 1972 | Scotland at the Commonwealth Games |
+| albums | 1961 | Junior Walker & the All-Stars albums |
+| players | 1709 | Philadelphia Rams men's basketball players |
+| politics | 1687 | 1249 in politics |
+| University | 1567 | University of Deusto alumni |
+| alumni | 1533 | Norwegian College of Agriculture alumni |
+| clubs | 1518 | Association football clubs 1933 season |
+| **women's** | 1404 | Turkish women's handball players |
+| international | 1398 | 1846 in international relations |
+| sports | 1329 | New South Wales representative sports teams |
+| National | 1319 | National Register of Historic Places in Harrison County  |
+| politicians | 1273 | Green Party of British Columbia politicians |
+| submissions | 1201 | AfC submissions by date/26 June 2011 |
+| AfC | 1201 | AfC submissions by date/19 June 2010 |
+| for | 1009 | Party for the Commonwealth of Canada candidates in the 1993 Canadian federal election |
+
+#### Char statistics in category names (omitting letters)
+
+| Char | Category count | Sample |
+| --- | --- | --- |
+|   | 49642 | Georgia–Switzerland relations |
+| 1 | 14396 | 1991 in Saint Vincent and the Grenadines |
+| – | 9153 | 2006–07 UEFA Cup |
+| 9 | 8868 | 1892–93 rugby union tournaments for clubs |
+| 0 | 8097 | 2000–01 Segunda División B |
+| 2 | 8086 | AfC submissions by date/09 February 2011 |
+| ' | **6410** | Virginia Cavaliers men's soccer coaches |
+| 8 | 4997 | Honduran football clubs 2007–08 season |
+| 7 | 3823 | 1997 in American sports |
+| 3 | 3794 | 1992–93 Segunda División B |
+| 6 | 3564 | 1639 |
+| 4 | 3378 | 1949 in the Netherlands |
+| 5 | 3301 | 1975 in Canadian sports |
+| - | 1345 | Urdu-language radio in the United States |
+| / | 1286 | AfC submissions by date/05 April 2013 |
+| , | 588 | Orders, decorations, and medals of the Empire of China |
+| . | 433 | Bo'ness F.C. |
+| & | 349 | Trent Summar & The New Row Mob songs |
+| : | 272 | Ophir Award winners: Directors |
+| * | 126 | Grade II* listed buildings in Gloucestershire |
+| ! | 78 | 'Allo 'Allo! |
+| " | 77 | Songs written by William \"Mickey\" Stevenson |
+| \ | 77 | Billy \"Crash\" Craddock live albums |
+| ) | 19 | F(x) songs |
+| ( | 18 | F(x) songs |
+| + | 17 | Albums certified platinum+gold by the Asociación Mexicana de Productores de Fonogramas y Videogramas |
+| ? | 15 | Where's Wally? books |
+| ½ | 7 | 5ft 2½in gauge railways |
+| ¾ | 5 | 1ft 10¾ in gauge railways in England |
+| × | 5 | Men's 4 × 100 metre freestyle relay |
+| ’ | 3 | Recipients of the Médaille d’honneur pour acte de courage et de dévouement |
+| ° | 2 | Studio 4°C |
+| … | 2 | I'm a Celebrity…Get Me out of Here! contestants |
+| ¡ | 2 | ¡All-Time Quarterback! compilation albums |
+| ; | 1 | U;Nee albums |
+| ‘ | 1 | Taba‘ at-Tabi‘in hadith narrators |
+| ~ | 1 | L'Arc~en~Ciel albums |
+
 
 ## Syntactic trees
 
