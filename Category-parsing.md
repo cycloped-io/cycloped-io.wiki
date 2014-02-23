@@ -125,11 +125,11 @@ export LANGUAGE=pl_PL.UTF-8
 
 Stanford Parser have weak methods for identifying grammatical number of nouns. We used data form Wiktionary to correct this information in syntactic trees.
 
-We only analysed nouns marked as heads (=H).
+We only analysed nouns (also proper) marked as heads (=H).
 * If noun is marked as plural (NNS) and in Wiktionary this form is singular and not plural then fix it to singular (NN)
 * If noun is marked as singular (NN) and in Wiktionary this form is plural then fix it to plural (NNS) 
 
-This give us 1k more correctly identified heads and about 4k more heads labeled as plural.
+This give us 1k more correctly identified heads and about 40k more heads labeled as plural.
 
 ## Head nouns
 
