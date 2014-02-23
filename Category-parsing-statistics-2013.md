@@ -268,8 +268,8 @@ Table shows unique trees, where:
 
 |  | Trees | Tree types | Tree surfaces | 
 | --- | --- | --- | --- |
-| All | 896675 | 17903 | 881 | 
-| With removed prep. phrase | 399010 | 6219 | 456 |
+| All | 896675 | 18557 | 881 | 
+| With removed prep. phrase | 399010 | 6462 | 456 |
 
 Below are tree statistics without prepositional phrases:
 
