@@ -236,6 +236,25 @@ because of specialization.
 
 **Decision:** We remove (Minangkabau people,Malaysian Minangkabau people) because of specialization.
 
+---
+
+**American Calvinist and Reformed Christians**
+- Calvinist and Reformed Christians by nationality
+
+**American Calvinist and Reformed Christians by denomination**
+- American Calvinist and Reformed Christians
+
+
+**Decision:** We remove (American Calvinist and Reformed Christians,American Calvinist and Reformed Christians by denomination) because of specialization.
+
+---
+
+**Schools in Fairfax County, Virginia**
+
+**Classical schools in Fairfax County, Virginia**
+
+
+**Decision:** We remove (Schools in Fairfax County, Virginia,Classical schools in Fairfax County, Virginia) because of specialization.
 
 ## Joint semantic intersection - delete relation in both directions
 
@@ -335,20 +354,6 @@ because of specialization.
 - Non-profit organizations
 
 **Decision:** Non-profit organization is subcategory to Community-building organizations, because the second is subcategory of Community-based organizations (which is subcategory of Organizations). So we delete relation: ("Community-based organizations", "Non-profit organizations by type").
-
----
-
-**Tropical flora**
-- Pantropical flora
-- Plants by habitat
-- Tropics
-
-**Pantropical flora**
-- Flora by region
-- Plants
-- Tropical flora
-
-**Decision:** Both removed.
 
 ---
 
