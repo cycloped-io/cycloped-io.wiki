@@ -61,3 +61,9 @@ Categories causing cycles with the decisions are documented on [[Cycles in Wikip
 ```bash
 category-mapping$ ruby utils/delete_cycles.rb -c semantic_parents -r data/resolve_cycles.csv -o semantic_parents_without_cycles.csv
 ```
+
+## Results
+
+Articles having at least one plural and regular category: 3,777,885
+
+Articles not having plural and regular categories: 588,751
