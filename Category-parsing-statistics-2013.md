@@ -19,46 +19,46 @@
 
 | Char | Category count | Sample |
 | --- | --- | --- |
-|  (space) | 885242 | Malvaceae genera |
-| 1 | 176680 | 1968 in Italian sport |
-| 9 | 113447 | 1950 FIFA World Cup qualification |
-| 0 | 80219 | 1810s in North America |
-| 2 | 67335 | People from North 24 Parganas district |
-| 8 | 61292 | 989 deaths |
-| - | 45679 | British bomber aircraft 1920-1929 |
-| 7 | 44407 | Energy infrastructure completed in 1937 |
-| 6 | 40932 | 2026 in science |
-| 5 | 37080 | 1952 establishments in Bulgaria |
-| 3 | 35809 | Swiss civil aircraft 1930–1939 |
-| 4 | 35206 | 1824 in South America |
-| – | 16268 | Bangladesh–Qatar relations |
-| ' | 12361 | Germany women's national football team matches |
-| / | 11476 | Immediate step-children/Kutorginida |
-| . | 9424 | Near East B.C. players |
-| , | 4658 | Members of the Andhra Pradesh Legislature, 1985–89 |
-| & | 1277 | Schickel & Ditmars buildings |
-| ! | 297 | Tenchi Muyo! |
-| : | 296 | Egyptian hieroglyphs: parts of birds |
-| * | 150 | Grade II* listed buildings in Herefordshire |
-| \ | 103 | \"Weird Al\" Yankovic audio samples |
-| " | 103 | Harry \"Sweets\" Edison albums |
-| ? | 85 | Are You Smarter Than a 5th Grader? |
-| + | 83 | 2-8-2+2-8-2 locomotives |
-| ’ | 24 | Foothill Owls men’s soccer players |
-| ) | 22 | LSM(R)-401-class medium landing ships |
-| ( | 21 | Benzo(c)thiophenes |
-| ½ | 14 | 4ft 6½in gauge railways |
-| ¼ | 12 | 10¼ inch gauge railways in England |
-| ‘ | 11 | Tabi‘in |
-| × | 11 | Men's 4 × 100 metre medley relay |
-| ¾ | 5 | 1ft 10¾ in gauge railways in Wales |
+|   | 885242 | 1991 Japanese films |
+| 1 | 176680 | Scottish football clubs 1968–69 season |
+| 9 | 113447 | 1989 archaeological discoveries |
+| 0 | 80219 | 1060s births |
+| 2 | 67335 | Euroleague 2014–15 |
+| 8 | 61292 | Conflicts in 1418 |
+| - | 45679 | Bagasse-fired power stations in Uganda |
+| 7 | 44407 | 1987 establishments in West Germany |
+| 6 | 40932 | 1865 in economics |
+| 5 | 37080 | Spanish civil aircraft 1950–1959 |
+| 3 | 35809 | 1832 in Wales |
+| 4 | 35206 | States and territories established in 1745 |
+| – | 16268 | Belarus–Canada relations |
+| ' | 12361 | Pluto's planethood |
+| / | 11476 | Immediate children/Spionida |
+| . | 9424 | Novels by John M. Ford |
+| , | 4658 | United States Senate elections, 1874 |
+| & | 1277 | Spier & Rohns buildings |
+| ! | 297 | Yahoo! Games |
+| : | 296 | Homicide: Life on the Street episodes |
+| * | 150 | Grade II* listed buildings in the West Midlands |
+| \ | 103 | Albums produced by Robert John \"Mutt\" Lange |
+| " | 103 | University of Music and Theatre \"Felix Mendelssohn Bartholdy\" faculty |
+| ? | 85 | Immediate children/Vampyromorphida/? |
+| + | 83 | J Mascis + The Fog albums |
+| ’ | 24 | L’Oréal-UNESCO Awards for Women in Science laureates |
+| ) | 22 | LCI(L)-351-class large infantry landing craft |
+| ( | 21 | F(x) songs |
+| ½ | 14 | 5ft 2½in gauge railways in the United States |
+| ¼ | 12 | 7¼ inch gauge railways in Luxembourg |
+| ‘ | 11 | Tabi‘un favored by Shias |
+| × | 11 | 4×400 metres relay at the IAAF World Indoor Championships |
+| ¾ | 5 | 1ft 11¾ in gauge railways in Wales |
 | ¡ | 4 | ¡Forward albums |
-| $ | 4 | Ty$ songs |
-| ` | 4 | Al-Balqa` Applied University alumni |
+| $ | 4 | Ke$ha albums |
+| ` | 4 | Al-Balqa` Applied University faculty |
 | ° | 3 | Konono N°1 albums |
 | § | 3 | 18 U.S.C. § 201 |
-| ~ | 3 | L'Arc~en~Ciel albums |
-| = | 3 | Juice=Juice |
+| ~ | 3 | L'Arc~en~Ciel |
+| = | 3 | Juice=Juice songs |
 | · | 2 | P·A·L albums |
 | … | 2 | Pickin' On… series |
 | ; | 1 | U;Nee albums |
@@ -72,87 +72,87 @@
 
 | Word | Category count | Sample |
 | --- | --- | --- |
-| in | 328914 | Islam in Africa |
-| YEAR_REGEXP | 182319 | Research institutes established in 1919 |
-| of | 132395 | Marquesses of Northampton |
-| the | 69942 | Jamaican emigrants to the Turks and Caicos Islands |
-| by | 58021 | 740s disestablishments by country |
-| County | 45524 | Roads in Jefferson County  |
-| from | 36102 | People from Trujillo Alto  |
-| People | 34008 | People from Tuscany |
-| and | 33866 | News and talk radio stations in the United States |
-| establishments | 29160 | 1822 establishments in India |
-| albums | 25412 | Caspian albums |
-| players | 21747 | Mobile Swamp Angels players |
-| United | 21340 | 2003 in United States case law |
-| States | 16552 | United States military reconnaissance aircraft 1960-1969 |
-| football | 14831 | Portland State Vikings football players |
-| people | 14508 | Norwegian people by ethnic or national origin |
-| New | 13159 | Private elementary schools in New Jersey |
-| to | 10925 | Permanent Representatives of the Gambia to the African Union |
-| established | 10662 | Retail companies established in 1949 |
-| South | 10467 | 1860s in South Carolina |
-| American | 10232 | American bacteriologists |
-| places | 9374 | Census-designated places in Connecticut |
-| Immediate | 8896 | Immediate children/Salamandroidea |
-| structures | 8491 | Buildings and structures in Fayette County  |
-| University | 8327 | Loyola University New Orleans alumni |
-| Populated | 8120 | Populated places in the Umzimvubu Local Municipality |
-| Buildings | 8069 | Buildings and structures completed in 944 |
-| stations | 7415 | São Paulo Metro stations |
-| Films | 7268 | Films set in Lincolnshire |
-| at | 7114 | Nations at the 2008 Summer Olympics |
-| British | 6987 | British political media |
-| National | 6845 | Theatres on the National Register of Historic Places in Wisconsin |
-| television | 6828 | 1964 Australian television series debuts |
-| songs | 6808 | Freddy Fender songs |
-| descent | 6785 | Israeli people of Indian descent |
-| disestablishments | 6541 | 2006 disestablishments in Washington |
-| aircraft | 6419 | British attack aircraft |
-| country | 6269 | 2002 in rugby league by country |
-| completed | 6246 | Cultural infrastructure completed in 1909 |
-| sport | 5985 | 1902 in British sport |
-| North | 5861 | 1964 in North Vietnam |
-| Republic | 5749 | Dominican Republic judoka |
-| schools | 5715 | Middle schools in Michigan |
-| buildings | 5655 | Grange buildings on the National Register of Historic Places |
-| companies | 5651 | Publishing companies established in the 1830s |
-| Kingdom | 5650 | 1820 in the United Kingdom |
-| Geography | 5645 | Geography of Wells County  |
-| War | 5638 | Buildings and structures in Germany destroyed during World War II |
-| Province | 5477 | Counties of West Azarbaijan Province |
-| Ambassadors | 5341 | Ambassadors of Senegal to France |
-| season | 5290 | 2012 Atlantic Coast Conference football season |
-| based | 5282 | Organisations based in Burundi |
-| century | 5232 | Publishing companies established in the 18th century |
-| deaths | 5163 | Disease-related deaths in Costa Rica |
-| directed | 5107 | Films directed by Massimo Franciosa |
-| attractions | 5094 | Visitor attractions in Claiborne County  |
-| Education | 5084 | Education in Guilin |
-| politicians | 5068 | Lebanese Communist Party politicians |
-| Visitor | 5021 | Visitor attractions in Kent |
+| in | 328914 | French Culture in the Pittsburgh Area |
+| YEAR_REGEXP | 182319 | 1850s in Peru |
+| of | 132395 | Freshwater fish of Western New Guinea |
+| the | 69942 | Airports in the Petersburg Census Area  |
+| by | 58021 | Wimbledon Championship by year – Ladies' Singles |
+| County | 45524 | Columbiana County  |
+| from | 36102 | Basketball players from Missouri |
+| People | 34008 | People from Changsha |
+| and | 33866 | States and territories established in 1736 |
+| establishments | 29160 | 21st-century establishments in Vermont |
+| albums | 25412 | Sony BMG compilation albums |
+| players | 21747 | OS X media players |
+| United | 21340 | 1837 establishments in the United States |
+| States | 16552 | Indoor American football teams in the United States |
+| football | 14831 | 1951 Southeastern Conference football season |
+| people | 14508 | Ottoman people of World War I |
+| New | 13159 | 1979 establishments in New York |
+| to | 10925 | Syrian emigrants to Australia |
+| established | 10662 | Sports clubs established in 1878 |
+| South | 10467 | 1891 elections in South America |
+| American | 10232 | 1991 in American politics |
+| places | 9374 | Populated places in Dakota County  |
+| Immediate | 8896 | Immediate children/Pelagiidae |
+| structures | 8491 | Buildings and structures in Alaska by borough |
+| University | 8327 | National Taiwan University alumni |
+| Populated | 8120 | Populated places established in the 5th millennium BC |
+| Buildings | 8069 | Buildings and structures in Nonthaburi Province |
+| stations | 7415 | Defunct local cable stations in the United States |
+| Films | 7268 | Films directed by Deborah Kaplan |
+| at | 7114 | Swimmers at the 1970 British Commonwealth Games |
+| British | 6987 | British emigrants to Malawi |
+| National | 6845 | National Register of Historic Places in Frederick County  |
+| television | 6828 | Years in American television |
+| songs | 6808 | Jennette McCurdy songs |
+| descent | 6785 | Ukrainian people of Belarusian descent |
+| disestablishments | 6541 | 1825 disestablishments |
+| aircraft | 6419 | Romanian agricultural aircraft 1970–1979 |
+| country | 6269 | 470s BC establishments by country |
+| completed | 6246 | Houses completed in 1523 |
+| sport | 5985 | 1984 in Bangladeshi sport |
+| North | 5861 | 1568 in North America |
+| Republic | 5749 | Expatriate footballers in Dominican Republic |
+| schools | 5715 | Architecture schools in Kansas |
+| buildings | 5655 | Apartment buildings in the United Kingdom |
+| companies | 5651 | Manufacturing companies based in Kansas |
+| Kingdom | 5650 | 1855 establishments in the United Kingdom |
+| Geography | 5645 | Geography of New York by county |
+| War | 5638 | World War II sites in Luxembourg |
+| Province | 5477 | People from the Province of Matera |
+| Ambassadors | 5341 | Ambassadors of Kosovo to the United States |
+| season | 5290 | 2008–09 Southern Conference men's basketball season |
+| based | 5282 | Video games based on films directed by Ridley Scott |
+| century | 5232 | 19th century in Pennsylvania |
+| deaths | 5163 | Drug-related deaths in Hawaii |
+| directed | 5107 | Films directed by Béla Balogh |
+| attractions | 5094 | Visitor attractions in Hedmark |
+| Education | 5084 | Education in Yankton County  |
+| politicians | 5068 | Nigerian politicians |
+| Visitor | 5021 | Visitor attractions in Nowata County  |
 
 ## Head finding methods
 
 Description of [head finding methods](/structureddynamics/wikipedia-umbel/wiki/Category-parsing#wiki-head-nouns).
 
-`ruby utils/stats_head_methods.rb data_for_stats.csv`
+`ruby utils/stats_head_methods.rb parsed_with_heads.csv.stats`
 
 |  | Category count |
 | --- | --- |
 | Head method 6 | 916471 |
-| Head method 5 | 616221 |
-| Head method 4 | 639983 |
-| Head method 3 | 639983 |
+| Head method 5 | 654819 |
+| Head method 4 | 676696 |
+| Head method 3 | 676696 |
 | Head method 2 | 917759 |
 | Head method 1 | 917759 |
-| Head method 0 | 849077 |
-| Found 7 heads | 615778 |
-| Found 6 heads | 16088 |
-| Found 5 heads | 7797 |
-| Found 4 heads | 217946 |
-| Found 3 heads | 59182 |
-| Found 2 heads | 972 |
+| Head method 0 | 848450 |
+| Found 7 heads | 654128 |
+| Found 6 heads | 14557 |
+| Found 5 heads | 7684 |
+| Found 4 heads | 180755 |
+| Found 3 heads | 59674 |
+| Found 2 heads | 965 |
 | Found 1 heads | 20 |
 | Found 0 heads | 1936 |
 | All | 919719 |
@@ -165,94 +165,96 @@ Table data looks little different - no peak at "Found 4 heads".
 
 |  | Category count |
 | --- | --- |
-| Head method 6 | 49644 |
-| Head method 5 | 23156 |
-| Head method 4 | 46160 |
-| Head method 3 | 46160 |
-| Head method 2 | 49644 |
-| Head method 1 | 49644 |
-| Head method 0 | 41782 |
+| Head method 6 | 48182 |
+| Head method 5 | 23302 |
+| Head method 4 | 44856 |
+| Head method 3 | 44856 |
+| Head method 2 | 48182 |
+| Head method 1 | 48182 |
+| Head method 0 | 39868 |
 | Found 7 heads | 22971 |
-| Found 6 heads | 15785 |
-| Found 5 heads | 7404 |
-| Found 4 heads | 3211 |
-| Found 3 heads | 273 |
+| Found 6 heads | 14201 |
+| Found 5 heads | 7684 |
+| Found 4 heads | 3027 |
+| Found 3 heads | 299 |
 | Found 0 heads | 1936 |
-| All | 51580 |
+| All | 50118 |
 
 #### Word statistics in category names
 
 | Word | Category count | Sample |
 | --- | --- | --- |
-| YEAR_REGEXP | 15725 | 1912 in gymnastics |
-| in | 14815 | Fungi found in fairy rings |
-| the | 11000 | Singles certified double platinum by the International Federation of the Phonographic Industry of Switzerland |
-| of | 9836 | Fauna of the United States by conservation status |
-| and | 4658 | Kwame Nkrumah University of Science and Technology alumni |
-| relations | 3896 | Bolivia–Peru relations |
-| **United** | 3737 | National Lakeshores of the United States |
-| **men's** | 3558 | 2006–07 Southern Conference men's basketball season |
-| **States** | 3515 | Philanthropy in the United States |
-| by | 3500 | Plays by Gérald Sibleyras |
-| basketball | 3329 | NC State Wolfpack women's basketball coaches |
-| football | 3309 | Arkansas–Monticello Boll Weevils football coaches |
-| season | 2873 | Spanish football clubs 2004–05 season |
-| at | 1972 | Scotland at the Commonwealth Games |
-| albums | 1961 | Junior Walker & the All-Stars albums |
-| players | 1709 | Philadelphia Rams men's basketball players |
-| politics | 1687 | 1249 in politics |
-| University | 1567 | University of Deusto alumni |
-| alumni | 1533 | Norwegian College of Agriculture alumni |
-| clubs | 1518 | Association football clubs 1933 season |
-| **women's** | 1404 | Turkish women's handball players |
-| international | 1398 | 1846 in international relations |
-| sports | 1329 | New South Wales representative sports teams |
-| National | 1319 | National Register of Historic Places in Harrison County  |
-| politicians | 1273 | Green Party of British Columbia politicians |
-| submissions | 1201 | AfC submissions by date/26 June 2011 |
-| AfC | 1201 | AfC submissions by date/19 June 2010 |
-| for | 1009 | Party for the Commonwealth of Canada candidates in the 1993 Canadian federal election |
+| YEAR_REGEXP | 15721 | 1892 in the Faroe Islands |
+| in | 14356 | 1998 in ski jumping |
+| the | 9685 | Criticism of the official accounts of the September 11 attacks |
+| of | 9417 | Fauna of the Balkans |
+| and | 4583 | Media and communications in Enfield |
+| relations | 3892 | United States–Caribbean relations |
+| men's | 3557 | Salem International Tigers men's basketball players |
+| United | 3408 | 2016 in the United States by state |
+| basketball | 3329 | 1984–85 Big Eight Conference men's basketball season |
+| football | 3310 | 1982–83 NCAA football bowl games |
+| States | 3194 | Ornithology in the United States |
+| by | 3192 | AfC submissions by date/16 May 2011 |
+| season | 2873 | 1991–92 Southeastern Conference men's basketball season |
+| albums | 1937 | A Day in the Life albums |
+| at | 1840 | Water polo at the 2013 World Aquatics Championships |
+| players | 1708 | Southwest Mississippi Bears football players |
+| politics | 1608 | 1280 in politics |
+| University | 1568 | University of Limoges alumni |
+| alumni | 1537 | Metropolitan University of Educational Sciences alumni |
+| clubs | 1518 | Thai football clubs 2009 season |
+| women's | 1400 | Galatasaray women's basketball players |
+| international | 1394 | 818 in international relations |
+| sports | 1326 | 1989 in Romanian sports |
+| politicians | 1267 | Republic of China politicians from Qinghai |
+| AfC | 1201 | AfC submissions by date/30 July 2012 |
+| submissions | 1201 | AfC submissions by date/11 November 2012 |
+| National | 1185 | Order of National Security Merit members |
+| live | 995 | Plan 9 Records live albums |
+| coaches | 987 | Providence Friars men's ice hockey coaches |
+| for | 985 | College for Creative Studies alumni |
 
 #### Char statistics in category names (omitting letters)
 
 | Char | Category count | Sample |
 | --- | --- | --- |
-|   | 49642 | Georgia–Switzerland relations |
-| 1 | 14396 | 1991 in Saint Vincent and the Grenadines |
-| – | 9153 | 2006–07 UEFA Cup |
-| 9 | 8868 | 1892–93 rugby union tournaments for clubs |
-| 0 | 8097 | 2000–01 Segunda División B |
-| 2 | 8086 | AfC submissions by date/09 February 2011 |
-| ' | **6410** | Virginia Cavaliers men's soccer coaches |
-| 8 | 4997 | Honduran football clubs 2007–08 season |
-| 7 | 3823 | 1997 in American sports |
-| 3 | 3794 | 1992–93 Segunda División B |
-| 6 | 3564 | 1639 |
-| 4 | 3378 | 1949 in the Netherlands |
-| 5 | 3301 | 1975 in Canadian sports |
-| - | 1345 | Urdu-language radio in the United States |
-| / | 1286 | AfC submissions by date/05 April 2013 |
-| , | 588 | Orders, decorations, and medals of the Empire of China |
-| . | 433 | Bo'ness F.C. |
-| & | 349 | Trent Summar & The New Row Mob songs |
-| : | 272 | Ophir Award winners: Directors |
-| * | 126 | Grade II* listed buildings in Gloucestershire |
-| ! | 78 | 'Allo 'Allo! |
-| " | 77 | Songs written by William \"Mickey\" Stevenson |
-| \ | 77 | Billy \"Crash\" Craddock live albums |
-| ) | 19 | F(x) songs |
-| ( | 18 | F(x) songs |
-| + | 17 | Albums certified platinum+gold by the Asociación Mexicana de Productores de Fonogramas y Videogramas |
-| ? | 15 | Where's Wally? books |
-| ½ | 7 | 5ft 2½in gauge railways |
-| ¾ | 5 | 1ft 10¾ in gauge railways in England |
-| × | 5 | Men's 4 × 100 metre freestyle relay |
-| ’ | 3 | Recipients of the Médaille d’honneur pour acte de courage et de dévouement |
-| ° | 2 | Studio 4°C |
+|   | 48180 | Western Australian Institute of Sport alumni |
+| 1 | 14404 | 1960 in French Cameroons |
+| – | 9156 | American military personnel killed in the Philippine–American War |
+| 9 | 8899 | Association football clubs 1952 season |
+| 2 | 8090 | 2012 The Summit League baseball season |
+| 0 | 7954 | 1901–02 FA Cup |
+| ' | 6360 | Populated places in the Southern Nations , and People's Region |
+| 8 | 5017 | 1855 in the United States |
+| 3 | 3823 | 358 |
+| 7 | 3823 | Manitoba general election, 2007 results by riding |
+| 6 | 3572 | 976 in international relations |
+| 4 | 3388 | 1994–95 Pacific-10 Conference men's basketball season |
+| 5 | 3313 | 1235 |
+| - | 1427 | Université du Québec en Abitibi-Témiscamingue alumni |
+| / | 1285 | AfC submissions by date/13 June 2011 |
+| , | 585 | New York City mayoral candidates, 2013 |
+| . | 433 | United States Article I federal judges appointed by Chester A. Arthur |
+| & | 346 | Law & Order: Trial by Jury characters |
+| : | 272 | Egyptian hieroglyphs: agriculture-crafts-and-professions |
+| * | 126 | Grade II* listed buildings in Northumberland |
+| ! | 78 | Oi! video albums |
+| \ | 77 | Songs written by Steven \"Lenky\" Marsden |
+| " | 77 | University of Music and Theatre \"Felix Mendelssohn Bartholdy\" faculty |
+| ) | 19 | 501(c)(3) nonprofit organizations |
+| ( | 18 | Bis(trimethylsilyl)amides |
+| + | 17 | Albums certified diamond+gold by the Asociación Mexicana de Productores de Fonogramas y Videogramas |
+| ? | 14 | Delirious? songs |
+| ½ | 7 | 4ft 6½in gauge railways in Scotland |
+| ‘ | 6 | Taba‘ at-Tabi‘in hadith narrators |
+| ¾ | 5 | 1ft 10¾ in gauge railways in Wales |
+| × | 5 | Women's 4 × 100 metre freestyle relay |
+| ’ | 3 | Patriarchs of Kiev and All Rus’ - Ukraine |
 | … | 2 | I'm a Celebrity…Get Me out of Here! contestants |
-| ¡ | 2 | ¡All-Time Quarterback! compilation albums |
+| ° | 2 | Konono N°1 albums |
+| ¡ | 2 | ¡All-Time Quarterback! albums |
 | ; | 1 | U;Nee albums |
-| ‘ | 1 | Taba‘ at-Tabi‘in hadith narrators |
 | ~ | 1 | L'Arc~en~Ciel albums |
 
 
