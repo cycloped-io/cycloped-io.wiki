@@ -268,15 +268,15 @@ Table shows unique trees, where:
 
 |  | Trees | Tree types | Tree surfaces | 
 | --- | --- | --- | --- |
-| With prep. phrase | 896675 | 17903 | 881 | 
-| Without prep. phrase | 399010 | 6219 | 456 |
+| All | 896675 | 17903 | 881 | 
+| With removed prep. phrase | 399010 | 6219 | 456 |
 
 Below are tree statistics without prepositional phrases:
 
 |  | Trees | Tree types | Tree surfaces | 
 | --- | --- | --- | --- |
-| With correctly found head | 372020 | 2916 | 212 |
-| Without found head (inconsistent) | 30579 | 3502 | 318 |
+| With correctly found head | 372058 | 3022 | 212 |
+| Without found head (inconsistent) | 30344 | 3577 | 318 |
 
 ### Original trees
 
