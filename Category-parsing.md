@@ -129,7 +129,7 @@ We only analysed nouns (also proper) marked as heads (=H).
 * If noun is marked as plural (NNS) and in Wiktionary this form is singular and not plural then fix it to singular (NN)
 * If noun is marked as singular (NN) and in Wiktionary this form is plural then fix it to plural (NNS) 
 
-This give us 1k more correctly identified heads and about 40k more heads labeled as plural.
+This give us 1k more correctly identified heads (869601 out of 919719) and about 40k more heads labeled as plural (627951).
 
 ## Head nouns
 
