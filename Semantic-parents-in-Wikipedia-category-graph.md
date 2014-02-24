@@ -67,3 +67,9 @@ category-mapping$ ruby utils/delete_cycles.rb -c semantic_parents -r data/resolv
 Articles having at least one plural and regular category: 3,777,885
 
 Articles not having plural and regular categories: 588,751
+
+| Categories without | regular and plural | semantic |
+|---|---|---|
+| parents | 111,980 | 28,070 |
+| children | 479,730 | 415,369 |
+| parents and children | 105,819 | 25,004 |
