@@ -2,7 +2,7 @@
 
 | Categories         |  count |
 |--------------------|-------:|
-| Total                                                   | 583401 |
+| Total (non-administrative & plural head)                | 583401 |
 | Unambiguously  mapped                                   | 62584 |
 | Not mapped (no name match)                              | 40210 |
 | Not disambiguated (name match, no local disambiguation) | 432244 |
