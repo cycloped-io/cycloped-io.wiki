@@ -132,6 +132,31 @@
 | politicians | 5068 | Nigerian politicians |
 | Visitor | 5021 | Visitor attractions in Nowata County  |
 
+## Number of words
+
+| Number of words | Number of categories|
+|-----------------|---------------------|
+| 1  | 9818 |
+| 2  | 81599 |
+| 3  | 144636 |
+| 4  | 164588 |
+| 5  | 118677 |
+| 6  | 62370 |
+| 7  | 27496 |
+| 8  | 10161 |
+| 9  | 4192 |
+| 10  | 2171 |
+| 11  | 1169 |
+| 12  | 595 |
+| 13  | 336 |
+| 14  | 103 |
+| 15  | 24 |
+| 16  | 9 |
+| 17  | 4 |
+| 18  | 2 |
+| 21  | 1 |
+
+
 ## Head finding methods
 
 Description of [head finding methods](/structureddynamics/wikipedia-umbel/wiki/Category-parsing#wiki-head-nouns).
