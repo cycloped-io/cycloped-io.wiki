@@ -2,15 +2,14 @@
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
-| | `fix-plural-singular` | [Fix plural/singular category name head assignment](/structureddynamics/wikipedia-umbel/issues/29) | Extended coverage of the mapping | 
+| | `map-missing-categories` | [Manualy/semi-automatically map missing Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
+| | `clean-categories` | [Cleaning of category names](/structureddynamics/wikipedia-umbel/issues/28) | Extended coverage of the mapping | 
 
 ## Current tasks - February
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
 | | `review-categories` | [Inspect categories and articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
-| | `map-missing-categories` | [Manualy/semi-automatically map missing Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
-| | `clean-categories` | [Cleaning of category names](/structureddynamics/wikipedia-umbel/issues/28) | Extended coverage of the mapping | 
 | | `compound-categories` | [Post-process compound categories](/structureddynamics/wikipedia-umbel/issues/30) | More specific classification for a large part of the articles | 
 | | `sentence-disambiguate` | [Disambiguation of expressions identified in `sentence-parse` against Umbel concepts](/structureddynamics/wikipedia-umbel/issues/31) | Wikipedia articles with assigned Umbel concepts (via first sent.) |
 | | `review-sentence` | [Review mapping of sentence heads to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/32) | Identification of popular heads that were not mapped | 
@@ -36,6 +35,7 @@
 | | `local-mapping` | [Automatically assign Wikipedia categories to Umbel concepts with local heuristics](/structureddynamics/wikipedia-umbel/issues/20) | Extend coverage of manual mapping |
 | | `dbpedia-load` | [Loading of auxiliary DBpedia data to ROD](/structureddynamics/wikipedia-umbel/issues/3) | some important data that are not extracted by WM (see below) |
 | | `sentence-parse` | [Parsing of first sentences in Wikipedia articles](/structureddynamics/wikipedia-umbel/issues/5) | first sentences with most probable category names identified |
+| | `fix-plural-singular` | [Fix plural/singular category name head assignment](/structureddynamics/wikipedia-umbel/issues/29) | Extended coverage of the mapping | 
 
 ## Done
 
