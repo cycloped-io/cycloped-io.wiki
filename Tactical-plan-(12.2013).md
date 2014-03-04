@@ -5,7 +5,7 @@
 | | `map-missing-categories` | [Manualy/semi-automatically map missing Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
 | | `clean-categories` | [Cleaning of category names](/structureddynamics/wikipedia-umbel/issues/28) | Extended coverage of the mapping | 
 
-## Current tasks - February
+## Current tasks - February/March
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
