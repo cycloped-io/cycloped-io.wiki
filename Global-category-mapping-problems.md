@@ -26,6 +26,6 @@ _Desserts_ has child _Biscuits (British style)_
 
 _Desserts_ is mapped to `DessertFood`
 
-_Biscuits (British style)_ has mapping to `Biscuit`, but `Biscuit` is not `DessertFood`
+_Biscuits (British style)_ has mapping to `Biscuit`, but `Biscuit` is not a `DessertFood`
 
 Solution: ?
