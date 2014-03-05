@@ -10,7 +10,7 @@ _Anime television **films**_ is mapped to `Movie-CW`
 
 Solution: If child mapping is hypernym to parent mapping then child gets parent mapping.
 
-# 2
+# Sibling categories
 
 _Gabonese people_ has child _Gabonese women_
 
@@ -18,7 +18,7 @@ _**Gabonese people**_ is mapped to `GabonPerson`
 
 _Gabonese **women**_ is mapped to `AdultFemaleHuman`
 
-Solution: ?
+Solution: if they are not disjoint, maybe map to UnionFn ...
 
 # Different taxonomy
 
@@ -35,6 +35,8 @@ Solution: ?
 _Indigenous filmmakers_ can be mapped to `Director-Movie` or `Producer-Movie`.
 
 Solution: Maybe watch on `synonymousExternalConcept` to WordNet - `Director-Movie` has none, but `Producer-Movie` has `synset-film_maker-noun-1` and `synset-producer-noun-2`.
+
+Solution: ?
 
 # Mapping to the same concepts?
 
