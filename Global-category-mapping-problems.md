@@ -41,3 +41,7 @@ Solution: Maybe watch on `synonymousExternalConcept` to WordNet - `Director-Movi
 _Theatre directors_ can be mapped to `DirectorOfOrganization` and `(SubcollectionOfWithRelationFromTypeFn Person boardMembers Organization)` with the same high support (48).
 
 Solution: Do not choose Fn collections.
+
+# Mappings to verbs
+
+_Biology books_ is proposed to map to `MakingAReservation` or `MakingACriminalCharge`.
