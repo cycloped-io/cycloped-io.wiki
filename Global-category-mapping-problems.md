@@ -35,3 +35,7 @@ Solution: ?
 _Indigenous filmmakers_ can be mapped to `Director-Movie` or `Producer-Movie`.
 
 Solution: Maybe watch on `synonymousExternalConcept` to WordNet - `Director-Movie` has none, but `Producer-Movie` has `synset-film_maker-noun-1` and `synset-producer-noun-2`.
+
+# Mapping to the same concepts?
+
+_Theatre directors_ can be mapped to `DirectorOfOrganization` and `(SubcollectionOfWithRelationFromTypeFn Person boardMembers Organization)` with the same high support (48).
