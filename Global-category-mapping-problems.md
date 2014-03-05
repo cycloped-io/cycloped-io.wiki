@@ -29,3 +29,9 @@ _Desserts_ is mapped to `DessertFood`
 _Biscuits (British style)_ has mapping to `Biscuit`, but `Biscuit` is not a `DessertFood`
 
 Solution: ?
+
+# Mappings with the same support
+
+_Indigenous filmmakers_ can be mapped to `Director-Movie` or `Producer-Movie`.
+
+Solution: Maybe watch on `synonymousExternalConcept` to WordNet - `Director-Movie` has none, but `Producer-Movie` has `synset-film_maker-noun-1` and `synset-producer-noun-2`.
