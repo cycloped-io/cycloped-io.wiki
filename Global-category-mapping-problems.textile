@@ -18,7 +18,7 @@ _**Gabonese people**_ is mapped to `GabonPerson`
 
 _Gabonese **women**_ is mapped to `AdultFemaleHuman`
 
-Solution: if they are not disjoint, maybe map to UnionFn ...
+Solution: if they are not disjoint, maybe map to IntersectionFn ...
 
 # Different taxonomy
 
@@ -36,7 +36,7 @@ _Indigenous filmmakers_ can be mapped to `Director-Movie` or `Producer-Movie`.
 
 Solution: Maybe watch on `synonymousExternalConcept` to WordNet - `Director-Movie` has none, but `Producer-Movie` has `synset-film_maker-noun-1` and `synset-producer-noun-2`.
 
-Solution: ?
+Solution 2: Use UnionFn?
 
 # Mapping to the same concepts?
 
@@ -47,3 +47,11 @@ Solution: Do not choose Fn collections.
 # Mappings to verbs
 
 _Biology books_ is proposed to map to `MakingAReservation` or `MakingACriminalCharge`.
+
+# Wrongly marked as semantic parent
+
+_Operating systems_ has child _Operating system families_, which is non semantic.
+
+However it is marked as semantic, because **family** is a **system**.
+
+In this case semantic relation should be removed, but it might be impossible to detect automatically. 
