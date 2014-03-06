@@ -142,7 +142,7 @@ names](Category-name-simplification) that are
 problematic for the parsers. E.g. names such as "Politicians from X, Y" pose two problems for the parser.
 First of all, the comma (and other punctuation marks) confuse the parser so it is removed. Still the
 processing cannot be straightforward, since comma also indicates linear constructions such as "Citis, 
-towns and townships". This problem is not yet solved completely and is captured by [the relevant issue](/structureddynamics/wikipedia-umbel/issues/28).
+towns and townships". This problem is not yet solved completely and is captured by [the relevant issue](/structureddynamics/wikipedia-umbel/issues/40).
 
 The second problem posed by theses categories is the prepositional expression that is a part of the 
 category name (cf. *prepositional categories* above). 
