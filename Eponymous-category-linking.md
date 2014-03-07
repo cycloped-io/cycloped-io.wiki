@@ -24,8 +24,8 @@ Still not all such links can be established blindly. The following examples are 
 This is why we employed a set of white-list heuristics, indicating that a given link should be established:
 
 * identical names
-* category name is a suffix of an article name (e.g. List of **Polish cities**)
-* category name is a plural of an article name (with plural word at the end or inside the category name)
-* category name ends with 'people' (e.g. Slovenian people - Slovenes)
+* the category name is a suffix of the article name (e.g. List of **Polish cities**)
+* the category name is a plural of the article name (with plural word at the end or inside the category name)
+* the category name ends with 'people' (e.g. Slovenian people - Slovenes)
 
 These heuristics gave ~15k new links vs ~23k potential mappings.
