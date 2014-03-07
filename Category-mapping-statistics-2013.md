@@ -1,4 +1,28 @@
-## Automatic mapping with local heuristics
+## Automatic mapping with local heuristics (2)
+
+Differences vs (1) (check [ticket](/structureddynamics/wikipedia-umbel/issues/40) for details):
+* select only most specific collections
+* gradual decomposition of name
+* incorporate Polish category taxonomy
+* use eponymous links
+* more plural categories (via Wikidictionary singular/plural)
+
+|  Categories                 | count | percent |
+|-----------------------------|------:|--------:|
+|  Total (non-administrative & plural head)                   | 627669 | 100.0%  |
+|  Unambig. mapped                                            | 88664 | 14.1%  |
+|  Not mapped (no name match)                                 | 44745 | 7.1%  |
+|  Not disambiguated (name match, no local disambiguation)    | 489340 | 78.0%  |
+|  Ambiguous (multiple results)                               | 4920 | 0.8%  |
+|  With instances (instance h. was employed)                  | 27454 | 4.4%  |
+|  With ambig. instances:                                     | 111 | 0.0%  |
+|  Unique disamb. cyc terms:                                  | 4013 | |
+|  Unique cyc terms:                                          | 9551 | |
+
+
+## Automatic mapping with local heuristics (1)
+
+Original mapping algorithm
 
 | Categories         |  count |
 |--------------------|-------:|
