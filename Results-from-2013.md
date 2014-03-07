@@ -1,3 +1,5 @@
+These are results for a Wikipedia dump from 10.2013 and experiments carried out in 2013-2014.
+
 * [[Wikidata statistics 2013]]
 * [[Wikipedia statistics 2013 SQL]] - statistics based on data extracted from [Wikipedia SQL dumps](Wikipedia dumps)
 * [[Wikipedia statistics 2013 Miner]] - statistics based on data extracted by [Wikipedia Miner](Wikipedia miner summary files)
