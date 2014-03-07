@@ -7,6 +7,8 @@ The following templates:
 
 indicate a link between eponymous category and its article.
 
+This method gave ~63k links.
+
 ## Matching names with redirects
 
 Finding names of categories within the set of names of articles yields a large number of potential
