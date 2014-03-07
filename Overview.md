@@ -220,6 +220,18 @@ semantic category. As a result even articles belonging to categories whose heads
 to Cyc/Umbel may be covered by the classification, assuming the proper semantic parent relationship
 was established (e.g. *humorists* -(child of)- *people* -(mapped to Umbel)- *Person*). 
 
+### Linking eponymous concepts
+
+In order to extend the context of a category, the categories that have their eponymous articles
+are [linked with them](eponymous-category-linking). The primary source of the links are
+Wikipedia templates indicating the main article for a category. But this set can be extended by
+looking at the names of categories within the set of names of articles. Using redirects it
+is possible to find many potential eponymous articles. Still, heuristics have to be applied, since
+some of the links are invalid (e.g. Murder**ers** would be linked with Murder which is an invalid link).
+
+It should be noted that one category may have several eponymous articles and one article may
+have many eponymous categories.
+
 ### Category mapping
 
 The mapping of categories to Cyc/Umbel concept can be done by:
