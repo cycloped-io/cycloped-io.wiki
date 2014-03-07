@@ -205,7 +205,7 @@ Table data looks little different - no peak at "Found 4 heads".
 | Found 0 heads | 1936 |
 | All | 50118 |
 
-#### Word statistics in category names
+#### Word statistics in category names (with incorrectly identified heads)
 
 | Word | Category count | Sample |
 | --- | --- | --- |
@@ -240,7 +240,7 @@ Table data looks little different - no peak at "Found 4 heads".
 | coaches | 987 | Providence Friars men's ice hockey coaches |
 | for | 985 | College for Creative Studies alumni |
 
-#### Char statistics in category names (omitting letters)
+#### Char statistics (omitting letters) in category names (with incorrectly identified heads) 
 
 | Char | Category count | Sample |
 | --- | --- | --- |
