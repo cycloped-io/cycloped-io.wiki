@@ -2,9 +2,9 @@
 
 `category-mapping$ ruby utils/compare_with_cyc.rb -f names.csv -m mapping.csv -e missing.csv -a ambiguous.csv`
 
-Mapped: 25916
+Mapped: 25875
 
-Ambiguous: 82
+Ambiguous: 123
 
 Missing: 293
 
@@ -24,9 +24,9 @@ Added Umbel concepts in v. 1.04: 80
 3. Automatic mapping
 4. Check if Umbel name was added in v. 1.04
 
-Mapped: 26069
+Mapped: 26064
 
-Ambiguous: 25
+Ambiguous: 30
 
 Missing: 197
 
@@ -65,34 +65,26 @@ Missing: 197
 | StomachSecretionInhibitor | Mx4rvhWpQ5wpEbGdrcN5Y29ycA |
 | WoodCraft | Mx4rwIH3I5wpEbGdrcN5Y29ycA |
 
-## Different automatic mapping to Cyc mapping: 23
+## Different automatic mapping to Cyc mapping: 15
 
 Many differences refers to concepts connected with `rewriteOf` relation (directed version of `equals`).
 
 | Umbel | Cyc mapping | Automatic mapping |
 | --- | --- | --- |
 | Adjective | Adjective-Gradable | Adjective |
-| Anti_tank_weapon | [:AntiWeaponTypeFn, :"Tank-Vehicle"] | AntiTankWeapon |
-| Bacterial_infection | [:InfectionDueToFn, :Bacterium] | BacterialInfection |
-| Batman_movie | [:IssueOfCWSeriesFn, :"Batman-MovieSeries"] | BatmanMovie |
 | CathodeRayTube | CRTDisplay | CathodeRayTube |
 | CellularRespiration | CellularRespiration-Aerobic | CellularRespiration |
 | Chromosome | EukaryoticChromosome | Chromosome |
 | ChromosomeMovesToPole | SisterChromosomeMovesToPole-Mitosis | ChromosomeMovesToPole |
 | ComputerMemory | ComputerHardwareMemoryStorageUnit | ComputerMemory-Abstract |
 | EthylAlcohol | Ethanol | Alcohol-Compound |
-| Game_of_football | [:GameFn, :"Football-American"] | FootballGame-American |
 | Gamete | Gamete-Mature | Gamete |
 | HIV | HumanImmunodeficiencyVirus | HIV |
 | Horseback_riding | [:TransportViaFn, :"Horse-Domesticated"] | HorsebackRiding |
-| Human_body | [:OrganismPartTypeFn, :HomoSapiens, :WholeBody] | HumanBody |
 | Illumination | [:WaveEmissionFn, :VisibleLight] | illuminationLevel |
-| International_agent | [:CollectionUnionFn, [:TheSet, :IndependentCountry, :TerroristGroup]] | IndependentCountryOrTerroristGroup |
 | Membrane_Biological | BiologicalMembrane | Membrane |
 | Mushroom | Mushroom-Broadly | [:StuffFn, :"Mushroom-Broadly"] |
-| North_American | [:ResidentFn, :ContinentOfNorthAmerica] | NorthAmericanCitizenOrSubject |
-| Pistachio | [:StuffFn, :"Pistachio-TheNut"] | Pistachio-TheNut |
-| Star_wars_movie | [:IssueOfCWSeriesFn, :"StarWars-MovieSeries"] | StarWarsMovie |
+| TCP_packet | [:TransportLayerProtocolFn, :TransmissionControlProtocol] | Packet-TCP |
 | Tea | [:StuffFn, [:LeafFn, :TeaPlant]] | Tea-Beverage |
 
 # Proposed works
