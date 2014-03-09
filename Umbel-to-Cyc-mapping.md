@@ -10,11 +10,11 @@ Missing: 293
 
 ***
 
-Cyc mapping to Umbel: 18470
+Cyc mapping to Umbel: 18470 - http://www.cyc.com/sites/default/files/downloads/opencyc-latest.owl.gz
 
-Cyc mapping to Umbel 2008: 18455
+Cyc mapping to Umbel 2008: 18455 - http://www.cyc.com/sites/default/files/downloads/opencyc-2008-06-10.owl.gz
 
-Added Umbel concepts in v. 1.04: 80
+Added Umbel concepts in v. 1.04: 80 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/added_to_umbel.txt
 
 # Approach
 
@@ -24,11 +24,11 @@ Added Umbel concepts in v. 1.04: 80
 3. Automatic mapping
 4. Check if Umbel name was added in v. 1.04
 
-Mapped: 26064
+Mapped: 26064 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_cyc_mapping.csv
 
-Ambiguous: 30
+Ambiguous: 30 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/ambiguous_umbel_mappings.csv
 
-Missing: 197
+Missing: 197 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/not_present_in_cyc.csv
 
 # Stats
 
