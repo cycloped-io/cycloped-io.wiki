@@ -1,5 +1,7 @@
 # Automatic mapping based on Umbel name and label
 
+`category-mapping$ ruby utils/compare_with_cyc.rb -f names.csv -m mapping.csv -e missing.csv -a ambiguous.csv`
+
 Mapped: 25916
 
 Ambiguous: 82
@@ -23,7 +25,9 @@ Added Umbel concepts in v. 1.04: 80
 4. Check if Umbel name was added in v. 1.04
 
 Mapped: 26069
+
 Ambiguous: 25
+
 Missing: 197
 
 # Stats
