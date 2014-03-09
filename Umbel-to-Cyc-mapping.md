@@ -97,4 +97,4 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 
 # Proposed works
 
-Check parents.
+Check parents after mapping. It will increase number of ambiguous mappings.
