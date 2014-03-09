@@ -32,7 +32,7 @@ Missing: 197
 
 # Stats
 
-Deleted: 28
+## Deleted Cyc ids after 2008: 28
 
 | Umbel | Deleted Cyc id |
 | --- | --- |
@@ -65,7 +65,9 @@ Deleted: 28
 | StomachSecretionInhibitor | Mx4rvhWpQ5wpEbGdrcN5Y29ycA |
 | WoodCraft | Mx4rwIH3I5wpEbGdrcN5Y29ycA |
 
-Different automatic mapping to Cyc mapping: 23
+## Different automatic mapping to Cyc mapping: 23
+
+Many differences refers to concepts connected with `rewriteOf` relation (directed version of `equals`).
 
 | Umbel | Cyc mapping | Automatic mapping |
 | --- | --- | --- |
