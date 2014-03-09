@@ -94,3 +94,7 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 | Pistachio | [:StuffFn, :"Pistachio-TheNut"] | Pistachio-TheNut |
 | Star_wars_movie | [:IssueOfCWSeriesFn, :"StarWars-MovieSeries"] | StarWarsMovie |
 | Tea | [:StuffFn, [:LeafFn, :TeaPlant]] | Tea-Beverage |
+
+# Proposed works
+
+Check parents.
