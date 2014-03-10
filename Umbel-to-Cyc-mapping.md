@@ -172,7 +172,7 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 | Bird_digestive_tract | Fowl_digestive_tract | [:OrganismPartTypeFn, :Bird, :DigestiveSystem] | Mx8Ngx4rwKSh9pwpEbGdrcN5Y29ycB4rvVi8SJwpEbGdrcN5Y29ycB4rvVi0GpwpEbGdrcN5Y29ycA |
 | Bomb_Homemade | HomemadeBomb | HomemadeBomb | Mx4r-qe5pvUGQdeQL8Qs94Nclw |
 | ConsumerElectronics | ConsumerElectronicDevice | ConsumerElectronicDevice | Mx4r4rDPYCs8EdiUgAAH6RYvSQ |
-| DengueFever_Virus | DengueFeverVirus | DengueFeverVirus | Mx4rv5ysipwpEbGdrcN5Y29ycA |
+| **DengueFever_Virus** | **DengueFeverVirus** | DengueFeverVirus | Mx4rv5ysipwpEbGdrcN5Y29ycA |
 | Diploid | DiploidOrganism | DiploidOrganism | Mx4rOFgaZnTAEdaAAACgyZzFrg |
 | Electrocution | Electrocution_Execution | Electrocution-Execution | Mx4roaoaGrjDEdmAAAACs6hRjg |
 | Enzyme | EnzymeMolecule | EnzymeMolecule | Mx4rvfBoWZwpEbGdrcN5Y29ycA |
@@ -186,15 +186,15 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 | Haploid | HaploidOrganism | HaploidOrganism | Mx4rvd7-xnS_EdaAAACgyZzFrg |
 | Hexaploid | HexaploidOrganism | HexaploidOrganism | Mx4rSjK82HS6EdaAAACgyZzFrg |
 | HistoricHuman | HistoricFigure | HistoricFigure | Mx4rwKQB3pwpEbGdrcN5Y29ycA |
-| JapaneseEncephalitis_Virus | JapaneseEncephalitisVirus | JapaneseEncephalitisVirus | Mx4rvi2ld5wpEbGdrcN5Y29ycA |
+| **JapaneseEncephalitis_Virus** | **JapaneseEncephalitisVirus** | JapaneseEncephalitisVirus | Mx4rvi2ld5wpEbGdrcN5Y29ycA |
 | Kareteka | Karateka | Karateka | Mx4rt9jf9hIXQdeW3dNaa6cGtA |
 | LawSuit | Lawsuit | Lawsuit | Mx4rvVj8upwpEbGdrcN5Y29ycA |
-| LightBulbIncandescent | LightBulb_Incandescent | LightBulb-Incandescent | Mx4rvVjBp5wpEbGdrcN5Y29ycA |
-| Louping_Ill_Virus | LoupingIllVirus | LoupingIllVirus | Mx4rvWydwZwpEbGdrcN5Y29ycA |
-| LymphocyticChoriomeningitis_Virus | LymphocyticChoriomeningitisVirus | LymphocyticChoriomeningitisVirus | Mx4rv_dJG5wpEbGdrcN5Y29ycA |
+| **LightBulbIncandescent** | **LightBulb_Incandescent** | LightBulb-Incandescent | Mx4rvVjBp5wpEbGdrcN5Y29ycA |
+| **Louping_Ill_Virus** | **LoupingIllVirus** | LoupingIllVirus | Mx4rvWydwZwpEbGdrcN5Y29ycA |
+| **LymphocyticChoriomeningitis_Virus** | **LymphocyticChoriomeningitisVirus** | LymphocyticChoriomeningitisVirus | Mx4rv_dJG5wpEbGdrcN5Y29ycA |
 | Manufacturer_of_electronics | Electronic_device_manufacturer | [:ManufacturerFn, :ElectronicDevice] | Mx8Ngh4rvkpzWpwpEbGdrcN5Y29ycB4rvViQlZwpEbGdrcN5Y29ycA |
-| Marburg_Virus | MarburgVirus | MarburgVirus | Mx4rwS0NhpwpEbGdrcN5Y29ycA |
-| Measles_Virus | MeaslesVirus | MeaslesVirus | Mx4rt2u-8rYREdeT8QACs6hPlA |
+| **Marburg_Virus** | **MarburgVirus** | MarburgVirus | Mx4rwS0NhpwpEbGdrcN5Y29ycA |
+| **Measles_Virus** | **MeaslesVirus** | MeaslesVirus | Mx4rt2u-8rYREdeT8QACs6hPlA |
 | MediterraneanSpottedFever_Bacterium | RickettsiaConorii | RickettsiaConorii | Mx4rwIE5IpwpEbGdrcN5Y29ycA |
 | MetaTarsal | Metatarsal | Metatarsal | Mx4rwOQVFZwpEbGdrcN5Y29ycA |
 | Misses__jeans | Jeans_used_by_female_teenagers | [:ArtifactTypeForUserTypeFn, :Jeans, [:FemaleFn, :HumanTeenager]] | Mx8Ngx4rvlk9EZwpEbGdrcN5Y29ycB4rvgHis5wpEbGdrcN5Y29ycB8Ngh4rwQwX_pwpEbGdrcN5Y29ycB4rvViQtJwpEbGdrcN5Y29ycA |
@@ -202,21 +202,21 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 | Misses__pants | Pair_of_pants_used_by_female_teenagers | [:ArtifactTypeForUserTypeFn, :Pants, [:FemaleFn, :HumanTeenager]] | Mx8Ngx4rvlk9EZwpEbGdrcN5Y29ycB4rwPvIyJwpEbGdrcN5Y29ycB8Ngh4rwQwX_pwpEbGdrcN5Y29ycB4rvViQtJwpEbGdrcN5Y29ycA |
 | MonkeyPox | Monkeypox | Monkeypox | Mx4rwKClDpwpEbGdrcN5Y29ycA |
 | MonkeyPox_Virus | MonkeypoxVirus | MonkeypoxVirus | Mx4rv9SKGJwpEbGdrcN5Y29ycA |
-| Mumps_Virus | MumpsVirus | MumpsVirus | Mx4rt2vmALYREdeT8QACs6hPlA |
+| **Mumps_Virus** | **MumpsVirus** | MumpsVirus | Mx4rt2vmALYREdeT8QACs6hPlA |
 | NCAABasketballTournament_Men | NCAAMensDivision1BasketballChampionshipTournament | NCAAMensDivision1BasketballChampionshipTournament | Mx4rvr2NKpwpEbGdrcN5Y29ycA |
 | NasoPharynx | Nasopharynx | Nasopharynx | Mx4rwUPoDJwpEbGdrcN5Y29ycA |
-| Oropouche_Virus | OropoucheVirus | OropoucheVirus | Mx4rvkLJ45wpEbGdrcN5Y29ycA |
+| **Oropouche_Virus** | **OropoucheVirus** | OropoucheVirus | Mx4rvkLJ45wpEbGdrcN5Y29ycA |
 | OxyphobicPhysiology | OxyphobicBLO | OxyphobicBLO | Mx4rN6ew7HS-EdaAAACgyZzFrg |
 | Polyploid | PolyploidOrganism | PolyploidOrganism | Mx4rxA1EDHS-EdaAAACgyZzFrg |
 | ProteaseInhibitorDrugClass | ProteaseInhibitor | ProteaseInhibitor | Mx4rUKRDPN1OQdacecIas_fL_Q |
-| Rabies_Virus | RabiesVirus | RabiesVirus | Mx4rvifi15wpEbGdrcN5Y29ycA |
-| RiftValleyFever_Virus | RiftValleyFeverVirus | RiftValleyFeverVirus | Mx4rvbP5JZwpEbGdrcN5Y29ycA |
+| **Rabies_Virus** | **RabiesVirus** | RabiesVirus | Mx4rvifi15wpEbGdrcN5Y29ycA |
+| **RiftValleyFever_Virus** | **RiftValleyFeverVirus** | RiftValleyFeverVirus | Mx4rvbP5JZwpEbGdrcN5Y29ycA |
 | Sequel | Sequel_CW | Sequel-CW | Mx4rj5pyBSzGEdiUgwAH6RYvSQ |
 | Solid_plastics | Solid_plastic | [:SolidFn, :Plastic] | Mx8Ngh4rwPzX0JwpEbGdrcN5Y29ycB4rvVj0lpwpEbGdrcN5Y29ycA |
 | Tetraploid | TetraploidOrganism | TetraploidOrganism | Mx4r-i9trnS9EdaAAACgyZzFrg |
 | TouchSensitiveScreen | Touchscreen | Touchscreen | Mx4rvVionJwpEbGdrcN5Y29ycA |
 | Triploid | TriploidOrganism | TriploidOrganism | Mx4rzYVdynS6EdaAAACgyZzFrg |
-| YellowFever_Virus | YellowFeverVirus | YellowFeverVirus | Mx4rwQfSV5wpEbGdrcN5Y29ycA |
+| **YellowFever_Virus** | **YellowFeverVirus** | YellowFeverVirus | Mx4rwQfSV5wpEbGdrcN5Y29ycA |
 
 # Proposed works
 
