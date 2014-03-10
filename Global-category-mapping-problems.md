@@ -18,7 +18,7 @@ _**Gabonese people**_ is mapped to `GabonPerson`
 
 _Gabonese **women**_ is mapped to `AdultFemaleHuman`
 
-Solution: if they are not disjoint, maybe map to IntersectionFn ...
+Solution: if they are not disjoint and child is mapped by only head (not full category name), maybe map to IntersectionFn ...
 
 # Different taxonomy
 
