@@ -218,6 +218,62 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 | Triploid | TriploidOrganism | TriploidOrganism | Mx4rzYVdynS6EdaAAACgyZzFrg |
 | **YellowFever_Virus** | **YellowFeverVirus** | YellowFeverVirus | Mx4rwQfSV5wpEbGdrcN5Y29ycA |
 
+## Changed Cyc names that both exists in Umbel
+
+| Cyc name 2008 | Cyc name 4.0 |
+| --- | --- |
+| Address_LocationDesignator | Address_PhysicalLocationDesignator |
+| AerobicPhysiology | AerobicBLO |
+| Airliner | CommercialAirliner |
+| AnaerobicPhysiology | AnaerobicBLO |
+| Antihypertensive_Drug | AntihypertensiveDrugSubstance |
+| Archaebacteria_Division | Archaea |
+| Bankruptcy | BankruptcyProceeding |
+| Biopolymer | BiopolymerMolecule |
+| Bomb_Homemade | HomemadeBomb |
+| CathodeRayTube | CRTDisplay |
+| Chromosome | EukaryoticChromosome |
+| ChromosomeMovesToPole | SisterChromosomeMovesToPole_Mitosis |
+| Condensing | Condensation |
+| ConsumerElectronics | ConsumerElectronicDevice |
+| DengueFever_Virus | DengueFeverVirus |
+| Diploid | DiploidOrganism |
+| Electrocution | Electrocution_Execution |
+| Enzyme | EnzymeMolecule |
+| Fermented | FermentedStuff |
+| FoodDrinkAndIngredients | FoodOrDrinkOrIngredient |
+| HIV | HumanImmunodeficiencyVirus |
+| HIVPositive | HIVInfection |
+| HantaVirus | Hantavirus |
+| Haploid | HaploidOrganism |
+| Hexaploid | HexaploidOrganism |
+| HistoricHuman | HistoricFigure |
+| JapaneseEncephalitis_Virus | JapaneseEncephalitisVirus |
+| Kareteka | Karateka |
+| LightBulbIncandescent | LightBulb_Incandescent |
+| Louping_Ill_Virus | LoupingIllVirus |
+| LymphocyticChoriomeningitis_Virus | LymphocyticChoriomeningitisVirus |
+| Marburg_Virus | MarburgVirus |
+| Measles_Virus | MeaslesVirus |
+| MediterraneanSpottedFever_Bacterium | RickettsiaConorii |
+| MetaTarsal | Metatarsal |
+| MonkeyPox | Monkeypox |
+| MonkeyPox_Virus | MonkeypoxVirus |
+| Mumps_Virus | MumpsVirus |
+| NCAABasketballTournament_Men | NCAAMensDivision1BasketballChampionshipTournament |
+| NasoPharynx | Nasopharynx |
+| Oropouche_Virus | OropoucheVirus |
+| OxyphobicPhysiology | OxyphobicBLO |
+| Polyploid | PolyploidOrganism |
+| ProteaseInhibitorDrugClass | ProteaseInhibitor |
+| Rabies_Virus | RabiesVirus |
+| RiftValleyFever_Virus | RiftValleyFeverVirus |
+| Sequel | Sequel_CW |
+| Tetraploid | TetraploidOrganism |
+| TouchSensitiveScreen | Touchscreen |
+| Triploid | TriploidOrganism |
+| YellowFever_Virus | YellowFeverVirus |
+
 # Proposed works
 
 Check parents after mapping. It will increase number of ambiguous mappings.
