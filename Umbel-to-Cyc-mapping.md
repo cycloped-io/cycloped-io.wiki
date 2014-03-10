@@ -153,7 +153,7 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 | Facilty_Agricultural | AgriculturalFacility | AgriculturalFacility | Mx4rvtKtkZwpEbGdrcN5Y29ycA |
 | Fool | Deceiving | Deceiving | Mx4rveCe75wpEbGdrcN5Y29ycA |
 | Hallway | AccessCorridor | Hallway | Mx4rvVieuJwpEbGdrcN5Y29ycA |
-| Housepainter | HousePainter | Housepainter | Mx4rwQB78ZwpEbGdrcN5Y29ycA |
+| **Housepainter** | **HousePainter** | Housepainter | Mx4rwQB78ZwpEbGdrcN5Y29ycA |
 | HydrogenCyanide | HydrocyanicAcid | HydrogenCyanide | Mx4rwHZmwJwpEbGdrcN5Y29ycA |
 | MolecularIodine | I2Molecule | IodineMolecule | Mx4rAT0DpCQxQdefwtZXulJUTQ |
 | Narcissus | DaffodilPlant | Narcissus | Mx4rvVigAJwpEbGdrcN5Y29ycA |
@@ -182,13 +182,13 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 | Game_of_hockey | Hockey_game | [:GameFn, :Hockey] | Mx8Ngh4rvoxIHZwpEbGdrcN5Y29ycB4rvVjv9ZwpEbGdrcN5Y29ycA |
 | Game_of_soccer | Soccer_game | [:GameFn, :Soccer] | Mx8Ngh4rvoxIHZwpEbGdrcN5Y29ycB4rvVjxhJwpEbGdrcN5Y29ycA |
 | HIVPositive | HIVInfection | HIVInfection | Mx4rwP1W6pwpEbGdrcN5Y29ycA |
-| HantaVirus | Hantavirus | Hantavirus | Mx4rvG5Psq2UEdeWogACs6hPlA |
+| **HantaVirus** | **Hantavirus** | Hantavirus | Mx4rvG5Psq2UEdeWogACs6hPlA |
 | Haploid | HaploidOrganism | HaploidOrganism | Mx4rvd7-xnS_EdaAAACgyZzFrg |
 | Hexaploid | HexaploidOrganism | HexaploidOrganism | Mx4rSjK82HS6EdaAAACgyZzFrg |
 | HistoricHuman | HistoricFigure | HistoricFigure | Mx4rwKQB3pwpEbGdrcN5Y29ycA |
 | **JapaneseEncephalitis_Virus** | **JapaneseEncephalitisVirus** | JapaneseEncephalitisVirus | Mx4rvi2ld5wpEbGdrcN5Y29ycA |
 | Kareteka | Karateka | Karateka | Mx4rt9jf9hIXQdeW3dNaa6cGtA |
-| LawSuit | Lawsuit | Lawsuit | Mx4rvVj8upwpEbGdrcN5Y29ycA |
+| **LawSuit** | **Lawsuit** | Lawsuit | Mx4rvVj8upwpEbGdrcN5Y29ycA |
 | **LightBulbIncandescent** | **LightBulb_Incandescent** | LightBulb-Incandescent | Mx4rvVjBp5wpEbGdrcN5Y29ycA |
 | **Louping_Ill_Virus** | **LoupingIllVirus** | LoupingIllVirus | Mx4rvWydwZwpEbGdrcN5Y29ycA |
 | **LymphocyticChoriomeningitis_Virus** | **LymphocyticChoriomeningitisVirus** | LymphocyticChoriomeningitisVirus | Mx4rv_dJG5wpEbGdrcN5Y29ycA |
@@ -196,15 +196,15 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 | **Marburg_Virus** | **MarburgVirus** | MarburgVirus | Mx4rwS0NhpwpEbGdrcN5Y29ycA |
 | **Measles_Virus** | **MeaslesVirus** | MeaslesVirus | Mx4rt2u-8rYREdeT8QACs6hPlA |
 | MediterraneanSpottedFever_Bacterium | RickettsiaConorii | RickettsiaConorii | Mx4rwIE5IpwpEbGdrcN5Y29ycA |
-| MetaTarsal | Metatarsal | Metatarsal | Mx4rwOQVFZwpEbGdrcN5Y29ycA |
+| **MetaTarsal** | **Metatarsal** | Metatarsal | Mx4rwOQVFZwpEbGdrcN5Y29ycA |
 | Misses__jeans | Jeans_used_by_female_teenagers | [:ArtifactTypeForUserTypeFn, :Jeans, [:FemaleFn, :HumanTeenager]] | Mx8Ngx4rvlk9EZwpEbGdrcN5Y29ycB4rvgHis5wpEbGdrcN5Y29ycB8Ngh4rwQwX_pwpEbGdrcN5Y29ycB4rvViQtJwpEbGdrcN5Y29ycA |
 | Misses__long_pants | Long_pants_used_by_female_teenagers | [:ArtifactTypeForUserTypeFn, :LongPants, [:FemaleFn, :HumanTeenager]] | Mx8Ngx4rvlk9EZwpEbGdrcN5Y29ycB4rvVjdBJwpEbGdrcN5Y29ycB8Ngh4rwQwX_pwpEbGdrcN5Y29ycB4rvViQtJwpEbGdrcN5Y29ycA |
 | Misses__pants | Pair_of_pants_used_by_female_teenagers | [:ArtifactTypeForUserTypeFn, :Pants, [:FemaleFn, :HumanTeenager]] | Mx8Ngx4rvlk9EZwpEbGdrcN5Y29ycB4rwPvIyJwpEbGdrcN5Y29ycB8Ngh4rwQwX_pwpEbGdrcN5Y29ycB4rvViQtJwpEbGdrcN5Y29ycA |
-| MonkeyPox | Monkeypox | Monkeypox | Mx4rwKClDpwpEbGdrcN5Y29ycA |
-| MonkeyPox_Virus | MonkeypoxVirus | MonkeypoxVirus | Mx4rv9SKGJwpEbGdrcN5Y29ycA |
+| **MonkeyPox** | **Monkeypox** | Monkeypox | Mx4rwKClDpwpEbGdrcN5Y29ycA |
+| **MonkeyPox_Virus** | **MonkeypoxVirus** | MonkeypoxVirus | Mx4rv9SKGJwpEbGdrcN5Y29ycA |
 | **Mumps_Virus** | **MumpsVirus** | MumpsVirus | Mx4rt2vmALYREdeT8QACs6hPlA |
 | NCAABasketballTournament_Men | NCAAMensDivision1BasketballChampionshipTournament | NCAAMensDivision1BasketballChampionshipTournament | Mx4rvr2NKpwpEbGdrcN5Y29ycA |
-| NasoPharynx | Nasopharynx | Nasopharynx | Mx4rwUPoDJwpEbGdrcN5Y29ycA |
+| **NasoPharynx** | **Nasopharynx** | Nasopharynx | Mx4rwUPoDJwpEbGdrcN5Y29ycA |
 | **Oropouche_Virus** | **OropoucheVirus** | OropoucheVirus | Mx4rvkLJ45wpEbGdrcN5Y29ycA |
 | OxyphobicPhysiology | OxyphobicBLO | OxyphobicBLO | Mx4rN6ew7HS-EdaAAACgyZzFrg |
 | Polyploid | PolyploidOrganism | PolyploidOrganism | Mx4rxA1EDHS-EdaAAACgyZzFrg |
