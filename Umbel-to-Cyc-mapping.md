@@ -146,77 +146,77 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 
 ## Mappings to the same Cyc id
 
-| Umbel 1 | Umbel 2 | Cyc id | Cyc name |
+| Umbel 1 | Umbel 2 | Cyc name | Cyc id |
 | --- | --- | --- | --- |
-| DrainageBasin | DrainageArea | Mx4rREpLmCTbQdeEPsR4RLgaCQ | DrainageBasin |
-| ExchangeOfUserRights | Exchange | Mx4rvViQlpwpEbGdrcN5Y29ycA | ExchangeOfUserRights |
-| Facilty_Agricultural | AgriculturalFacility | Mx4rvtKtkZwpEbGdrcN5Y29ycA | AgriculturalFacility |
-| Fool | Deceiving | Mx4rveCe75wpEbGdrcN5Y29ycA | Deceiving |
-| Hallway | AccessCorridor | Mx4rvVieuJwpEbGdrcN5Y29ycA | Hallway |
-| Housepainter | HousePainter | Mx4rwQB78ZwpEbGdrcN5Y29ycA | Housepainter |
-| HydrogenCyanide | HydrocyanicAcid | Mx4rwHZmwJwpEbGdrcN5Y29ycA | HydrogenCyanide |
-| MolecularIodine | I2Molecule | Mx4rAT0DpCQxQdefwtZXulJUTQ | IodineMolecule |
-| Narcissus | DaffodilPlant | Mx4rvVigAJwpEbGdrcN5Y29ycA | Narcissus |
-| ProtectiveCovering | Cover_Protector | Mx4rv9GQZJwpEbGdrcN5Y29ycA | Cover-Protector |
-| SlimeMold | Myxomycota | Mx4rvVj3xJwpEbGdrcN5Y29ycA | SlimeMold |
-| TireShop | AutoTireStore | Mx4rvVi_vZwpEbGdrcN5Y29ycA | AutoTireStore |
-| Woodworking | WoodCraft | Mx4rvp6_g5wpEbGdrcN5Y29ycA | Woodworking |
-| Address_LocationDesignator | Address_PhysicalLocationDesignator | Mx4rvVkKGJwpEbGdrcN5Y29ycA | Address-PhysicalLocationDesignator |
-| AerobicPhysiology | AerobicBLO | Mx4r_YaGynS6EdaAAACgyZzFrg | AerobicBLO |
-| Airliner | CommercialAirliner | Mx4r0Z1FHjDhQdiBpokGyffSPA | CommercialAirliner |
-| AnaerobicPhysiology | AnaerobicBLO | Mx4rLD9NmnS6EdaAAACgyZzFrg | AnaerobicBLO |
-| Antihypertensive_Drug | AntihypertensiveDrugSubstance | Mx4rwP1XR5wpEbGdrcN5Y29ycA | AntihypertensiveDrugSubstance |
-| Archaebacteria_Division | Archaea | Mx4rwBefgpwpEbGdrcN5Y29ycA | Archaea |
-| Bankruptcy | BankruptcyProceeding | Mx4rwUKUSZwpEbGdrcN5Y29ycA | BankruptcyProceeding |
-| Biopolymer | BiopolymerMolecule | Mx4rvmpwB5wpEbGdrcN5Y29ycA | BiopolymerMolecule |
-| Bird_digestive_tract | Fowl_digestive_tract | Mx8Ngx4rwKSh9pwpEbGdrcN5Y29ycB4rvVi8SJwpEbGdrcN5Y29ycB4rvVi0GpwpEbGdrcN5Y29ycA | [:OrganismPartTypeFn, :Bird, :DigestiveSystem] |
-| Bomb_Homemade | HomemadeBomb | Mx4r-qe5pvUGQdeQL8Qs94Nclw | HomemadeBomb |
-| ConsumerElectronics | ConsumerElectronicDevice | Mx4r4rDPYCs8EdiUgAAH6RYvSQ | ConsumerElectronicDevice |
-| DengueFever_Virus | DengueFeverVirus | Mx4rv5ysipwpEbGdrcN5Y29ycA | DengueFeverVirus |
-| Diploid | DiploidOrganism | Mx4rOFgaZnTAEdaAAACgyZzFrg | DiploidOrganism |
-| Electrocution | Electrocution_Execution | Mx4roaoaGrjDEdmAAAACs6hRjg | Electrocution-Execution |
-| Enzyme | EnzymeMolecule | Mx4rvfBoWZwpEbGdrcN5Y29ycA | EnzymeMolecule |
-| Exercising_equipment | Exercise_equipment | Mx8Ngh4rvczo65wpEbGdrcN5Y29ycB4rvVisApwpEbGdrcN5Y29ycA | [:EquipmentTypeForEventTypeFn, :Exercising] |
-| Fermented | FermentedStuff | Mx4r3vCONnS6EdaAAACgyZzFrg | FermentedStuff |
-| FoodDrinkAndIngredients | FoodOrDrinkOrIngredient | Mx4rKsqUwjRYEdqAAAACs2IMmw | FoodOrDrinkOrIngredient |
-| Game_of_hockey | Hockey_game | Mx8Ngh4rvoxIHZwpEbGdrcN5Y29ycB4rvVjv9ZwpEbGdrcN5Y29ycA | [:GameFn, :Hockey] |
-| Game_of_soccer | Soccer_game | Mx8Ngh4rvoxIHZwpEbGdrcN5Y29ycB4rvVjxhJwpEbGdrcN5Y29ycA | [:GameFn, :Soccer] |
-| HIVPositive | HIVInfection | Mx4rwP1W6pwpEbGdrcN5Y29ycA | HIVInfection |
-| HantaVirus | Hantavirus | Mx4rvG5Psq2UEdeWogACs6hPlA | Hantavirus |
-| Haploid | HaploidOrganism | Mx4rvd7-xnS_EdaAAACgyZzFrg | HaploidOrganism |
-| Hexaploid | HexaploidOrganism | Mx4rSjK82HS6EdaAAACgyZzFrg | HexaploidOrganism |
-| HistoricHuman | HistoricFigure | Mx4rwKQB3pwpEbGdrcN5Y29ycA | HistoricFigure |
-| JapaneseEncephalitis_Virus | JapaneseEncephalitisVirus | Mx4rvi2ld5wpEbGdrcN5Y29ycA | JapaneseEncephalitisVirus |
-| Kareteka | Karateka | Mx4rt9jf9hIXQdeW3dNaa6cGtA | Karateka |
-| LawSuit | Lawsuit | Mx4rvVj8upwpEbGdrcN5Y29ycA | Lawsuit |
-| LightBulbIncandescent | LightBulb_Incandescent | Mx4rvVjBp5wpEbGdrcN5Y29ycA | LightBulb-Incandescent |
-| Louping_Ill_Virus | LoupingIllVirus | Mx4rvWydwZwpEbGdrcN5Y29ycA | LoupingIllVirus |
-| LymphocyticChoriomeningitis_Virus | LymphocyticChoriomeningitisVirus | Mx4rv_dJG5wpEbGdrcN5Y29ycA | LymphocyticChoriomeningitisVirus |
-| Manufacturer_of_electronics | Electronic_device_manufacturer | Mx8Ngh4rvkpzWpwpEbGdrcN5Y29ycB4rvViQlZwpEbGdrcN5Y29ycA | [:ManufacturerFn, :ElectronicDevice] |
-| Marburg_Virus | MarburgVirus | Mx4rwS0NhpwpEbGdrcN5Y29ycA | MarburgVirus |
-| Measles_Virus | MeaslesVirus | Mx4rt2u-8rYREdeT8QACs6hPlA | MeaslesVirus |
-| MediterraneanSpottedFever_Bacterium | RickettsiaConorii | Mx4rwIE5IpwpEbGdrcN5Y29ycA | RickettsiaConorii |
-| MetaTarsal | Metatarsal | Mx4rwOQVFZwpEbGdrcN5Y29ycA | Metatarsal |
-| Misses__jeans | Jeans_used_by_female_teenagers | Mx8Ngx4rvlk9EZwpEbGdrcN5Y29ycB4rvgHis5wpEbGdrcN5Y29ycB8Ngh4rwQwX_pwpEbGdrcN5Y29ycB4rvViQtJwpEbGdrcN5Y29ycA | [:ArtifactTypeForUserTypeFn, :Jeans, [:FemaleFn, :HumanTeenager]] |
-| Misses__long_pants | Long_pants_used_by_female_teenagers | Mx8Ngx4rvlk9EZwpEbGdrcN5Y29ycB4rvVjdBJwpEbGdrcN5Y29ycB8Ngh4rwQwX_pwpEbGdrcN5Y29ycB4rvViQtJwpEbGdrcN5Y29ycA | [:ArtifactTypeForUserTypeFn, :LongPants, [:FemaleFn, :HumanTeenager]] |
-| Misses__pants | Pair_of_pants_used_by_female_teenagers | Mx8Ngx4rvlk9EZwpEbGdrcN5Y29ycB4rwPvIyJwpEbGdrcN5Y29ycB8Ngh4rwQwX_pwpEbGdrcN5Y29ycB4rvViQtJwpEbGdrcN5Y29ycA | [:ArtifactTypeForUserTypeFn, :Pants, [:FemaleFn, :HumanTeenager]] |
-| MonkeyPox | Monkeypox | Mx4rwKClDpwpEbGdrcN5Y29ycA | Monkeypox |
-| MonkeyPox_Virus | MonkeypoxVirus | Mx4rv9SKGJwpEbGdrcN5Y29ycA | MonkeypoxVirus |
-| Mumps_Virus | MumpsVirus | Mx4rt2vmALYREdeT8QACs6hPlA | MumpsVirus |
-| NCAABasketballTournament_Men | NCAAMensDivision1BasketballChampionshipTournament | Mx4rvr2NKpwpEbGdrcN5Y29ycA | NCAAMensDivision1BasketballChampionshipTournament |
-| NasoPharynx | Nasopharynx | Mx4rwUPoDJwpEbGdrcN5Y29ycA | Nasopharynx |
-| Oropouche_Virus | OropoucheVirus | Mx4rvkLJ45wpEbGdrcN5Y29ycA | OropoucheVirus |
-| OxyphobicPhysiology | OxyphobicBLO | Mx4rN6ew7HS-EdaAAACgyZzFrg | OxyphobicBLO |
-| Polyploid | PolyploidOrganism | Mx4rxA1EDHS-EdaAAACgyZzFrg | PolyploidOrganism |
-| ProteaseInhibitorDrugClass | ProteaseInhibitor | Mx4rUKRDPN1OQdacecIas_fL_Q | ProteaseInhibitor |
-| Rabies_Virus | RabiesVirus | Mx4rvifi15wpEbGdrcN5Y29ycA | RabiesVirus |
-| RiftValleyFever_Virus | RiftValleyFeverVirus | Mx4rvbP5JZwpEbGdrcN5Y29ycA | RiftValleyFeverVirus |
-| Sequel | Sequel_CW | Mx4rj5pyBSzGEdiUgwAH6RYvSQ | Sequel-CW |
-| Solid_plastics | Solid_plastic | Mx8Ngh4rwPzX0JwpEbGdrcN5Y29ycB4rvVj0lpwpEbGdrcN5Y29ycA | [:SolidFn, :Plastic] |
-| Tetraploid | TetraploidOrganism | Mx4r-i9trnS9EdaAAACgyZzFrg | TetraploidOrganism |
-| TouchSensitiveScreen | Touchscreen | Mx4rvVionJwpEbGdrcN5Y29ycA | Touchscreen |
-| Triploid | TriploidOrganism | Mx4rzYVdynS6EdaAAACgyZzFrg | TriploidOrganism |
-| YellowFever_Virus | YellowFeverVirus | Mx4rwQfSV5wpEbGdrcN5Y29ycA | YellowFeverVirus |
+| DrainageBasin | DrainageArea | DrainageBasin | Mx4rREpLmCTbQdeEPsR4RLgaCQ |
+| ExchangeOfUserRights | Exchange | ExchangeOfUserRights | Mx4rvViQlpwpEbGdrcN5Y29ycA |
+| Facilty_Agricultural | AgriculturalFacility | AgriculturalFacility | Mx4rvtKtkZwpEbGdrcN5Y29ycA |
+| Fool | Deceiving | Deceiving | Mx4rveCe75wpEbGdrcN5Y29ycA |
+| Hallway | AccessCorridor | Hallway | Mx4rvVieuJwpEbGdrcN5Y29ycA |
+| Housepainter | HousePainter | Housepainter | Mx4rwQB78ZwpEbGdrcN5Y29ycA |
+| HydrogenCyanide | HydrocyanicAcid | HydrogenCyanide | Mx4rwHZmwJwpEbGdrcN5Y29ycA |
+| MolecularIodine | I2Molecule | IodineMolecule | Mx4rAT0DpCQxQdefwtZXulJUTQ |
+| Narcissus | DaffodilPlant | Narcissus | Mx4rvVigAJwpEbGdrcN5Y29ycA |
+| ProtectiveCovering | Cover_Protector | Cover-Protector | Mx4rv9GQZJwpEbGdrcN5Y29ycA |
+| SlimeMold | Myxomycota | SlimeMold | Mx4rvVj3xJwpEbGdrcN5Y29ycA |
+| TireShop | AutoTireStore | AutoTireStore | Mx4rvVi_vZwpEbGdrcN5Y29ycA |
+| Woodworking | WoodCraft | Woodworking | Mx4rvp6_g5wpEbGdrcN5Y29ycA |
+| Address_LocationDesignator | Address_PhysicalLocationDesignator | Address-PhysicalLocationDesignator | Mx4rvVkKGJwpEbGdrcN5Y29ycA |
+| AerobicPhysiology | AerobicBLO | AerobicBLO | Mx4r_YaGynS6EdaAAACgyZzFrg |
+| Airliner | CommercialAirliner | CommercialAirliner | Mx4r0Z1FHjDhQdiBpokGyffSPA |
+| AnaerobicPhysiology | AnaerobicBLO | AnaerobicBLO | Mx4rLD9NmnS6EdaAAACgyZzFrg |
+| Antihypertensive_Drug | AntihypertensiveDrugSubstance | AntihypertensiveDrugSubstance | Mx4rwP1XR5wpEbGdrcN5Y29ycA |
+| Archaebacteria_Division | Archaea | Archaea | Mx4rwBefgpwpEbGdrcN5Y29ycA |
+| Bankruptcy | BankruptcyProceeding | BankruptcyProceeding | Mx4rwUKUSZwpEbGdrcN5Y29ycA |
+| Biopolymer | BiopolymerMolecule | BiopolymerMolecule | Mx4rvmpwB5wpEbGdrcN5Y29ycA |
+| Bird_digestive_tract | Fowl_digestive_tract | [:OrganismPartTypeFn, :Bird, :DigestiveSystem] | Mx8Ngx4rwKSh9pwpEbGdrcN5Y29ycB4rvVi8SJwpEbGdrcN5Y29ycB4rvVi0GpwpEbGdrcN5Y29ycA |
+| Bomb_Homemade | HomemadeBomb | HomemadeBomb | Mx4r-qe5pvUGQdeQL8Qs94Nclw |
+| ConsumerElectronics | ConsumerElectronicDevice | ConsumerElectronicDevice | Mx4r4rDPYCs8EdiUgAAH6RYvSQ |
+| DengueFever_Virus | DengueFeverVirus | DengueFeverVirus | Mx4rv5ysipwpEbGdrcN5Y29ycA |
+| Diploid | DiploidOrganism | DiploidOrganism | Mx4rOFgaZnTAEdaAAACgyZzFrg |
+| Electrocution | Electrocution_Execution | Electrocution-Execution | Mx4roaoaGrjDEdmAAAACs6hRjg |
+| Enzyme | EnzymeMolecule | EnzymeMolecule | Mx4rvfBoWZwpEbGdrcN5Y29ycA |
+| Exercising_equipment | Exercise_equipment | [:EquipmentTypeForEventTypeFn, :Exercising] | Mx8Ngh4rvczo65wpEbGdrcN5Y29ycB4rvVisApwpEbGdrcN5Y29ycA |
+| Fermented | FermentedStuff | FermentedStuff | Mx4r3vCONnS6EdaAAACgyZzFrg |
+| FoodDrinkAndIngredients | FoodOrDrinkOrIngredient | FoodOrDrinkOrIngredient | Mx4rKsqUwjRYEdqAAAACs2IMmw |
+| Game_of_hockey | Hockey_game | [:GameFn, :Hockey] | Mx8Ngh4rvoxIHZwpEbGdrcN5Y29ycB4rvVjv9ZwpEbGdrcN5Y29ycA |
+| Game_of_soccer | Soccer_game | [:GameFn, :Soccer] | Mx8Ngh4rvoxIHZwpEbGdrcN5Y29ycB4rvVjxhJwpEbGdrcN5Y29ycA |
+| HIVPositive | HIVInfection | HIVInfection | Mx4rwP1W6pwpEbGdrcN5Y29ycA |
+| HantaVirus | Hantavirus | Hantavirus | Mx4rvG5Psq2UEdeWogACs6hPlA |
+| Haploid | HaploidOrganism | HaploidOrganism | Mx4rvd7-xnS_EdaAAACgyZzFrg |
+| Hexaploid | HexaploidOrganism | HexaploidOrganism | Mx4rSjK82HS6EdaAAACgyZzFrg |
+| HistoricHuman | HistoricFigure | HistoricFigure | Mx4rwKQB3pwpEbGdrcN5Y29ycA |
+| JapaneseEncephalitis_Virus | JapaneseEncephalitisVirus | JapaneseEncephalitisVirus | Mx4rvi2ld5wpEbGdrcN5Y29ycA |
+| Kareteka | Karateka | Karateka | Mx4rt9jf9hIXQdeW3dNaa6cGtA |
+| LawSuit | Lawsuit | Lawsuit | Mx4rvVj8upwpEbGdrcN5Y29ycA |
+| LightBulbIncandescent | LightBulb_Incandescent | LightBulb-Incandescent | Mx4rvVjBp5wpEbGdrcN5Y29ycA |
+| Louping_Ill_Virus | LoupingIllVirus | LoupingIllVirus | Mx4rvWydwZwpEbGdrcN5Y29ycA |
+| LymphocyticChoriomeningitis_Virus | LymphocyticChoriomeningitisVirus | LymphocyticChoriomeningitisVirus | Mx4rv_dJG5wpEbGdrcN5Y29ycA |
+| Manufacturer_of_electronics | Electronic_device_manufacturer | [:ManufacturerFn, :ElectronicDevice] | Mx8Ngh4rvkpzWpwpEbGdrcN5Y29ycB4rvViQlZwpEbGdrcN5Y29ycA |
+| Marburg_Virus | MarburgVirus | MarburgVirus | Mx4rwS0NhpwpEbGdrcN5Y29ycA |
+| Measles_Virus | MeaslesVirus | MeaslesVirus | Mx4rt2u-8rYREdeT8QACs6hPlA |
+| MediterraneanSpottedFever_Bacterium | RickettsiaConorii | RickettsiaConorii | Mx4rwIE5IpwpEbGdrcN5Y29ycA |
+| MetaTarsal | Metatarsal | Metatarsal | Mx4rwOQVFZwpEbGdrcN5Y29ycA |
+| Misses__jeans | Jeans_used_by_female_teenagers | [:ArtifactTypeForUserTypeFn, :Jeans, [:FemaleFn, :HumanTeenager]] | Mx8Ngx4rvlk9EZwpEbGdrcN5Y29ycB4rvgHis5wpEbGdrcN5Y29ycB8Ngh4rwQwX_pwpEbGdrcN5Y29ycB4rvViQtJwpEbGdrcN5Y29ycA |
+| Misses__long_pants | Long_pants_used_by_female_teenagers | [:ArtifactTypeForUserTypeFn, :LongPants, [:FemaleFn, :HumanTeenager]] | Mx8Ngx4rvlk9EZwpEbGdrcN5Y29ycB4rvVjdBJwpEbGdrcN5Y29ycB8Ngh4rwQwX_pwpEbGdrcN5Y29ycB4rvViQtJwpEbGdrcN5Y29ycA |
+| Misses__pants | Pair_of_pants_used_by_female_teenagers | [:ArtifactTypeForUserTypeFn, :Pants, [:FemaleFn, :HumanTeenager]] | Mx8Ngx4rvlk9EZwpEbGdrcN5Y29ycB4rwPvIyJwpEbGdrcN5Y29ycB8Ngh4rwQwX_pwpEbGdrcN5Y29ycB4rvViQtJwpEbGdrcN5Y29ycA |
+| MonkeyPox | Monkeypox | Monkeypox | Mx4rwKClDpwpEbGdrcN5Y29ycA |
+| MonkeyPox_Virus | MonkeypoxVirus | MonkeypoxVirus | Mx4rv9SKGJwpEbGdrcN5Y29ycA |
+| Mumps_Virus | MumpsVirus | MumpsVirus | Mx4rt2vmALYREdeT8QACs6hPlA |
+| NCAABasketballTournament_Men | NCAAMensDivision1BasketballChampionshipTournament | NCAAMensDivision1BasketballChampionshipTournament | Mx4rvr2NKpwpEbGdrcN5Y29ycA |
+| NasoPharynx | Nasopharynx | Nasopharynx | Mx4rwUPoDJwpEbGdrcN5Y29ycA |
+| Oropouche_Virus | OropoucheVirus | OropoucheVirus | Mx4rvkLJ45wpEbGdrcN5Y29ycA |
+| OxyphobicPhysiology | OxyphobicBLO | OxyphobicBLO | Mx4rN6ew7HS-EdaAAACgyZzFrg |
+| Polyploid | PolyploidOrganism | PolyploidOrganism | Mx4rxA1EDHS-EdaAAACgyZzFrg |
+| ProteaseInhibitorDrugClass | ProteaseInhibitor | ProteaseInhibitor | Mx4rUKRDPN1OQdacecIas_fL_Q |
+| Rabies_Virus | RabiesVirus | RabiesVirus | Mx4rvifi15wpEbGdrcN5Y29ycA |
+| RiftValleyFever_Virus | RiftValleyFeverVirus | RiftValleyFeverVirus | Mx4rvbP5JZwpEbGdrcN5Y29ycA |
+| Sequel | Sequel_CW | Sequel-CW | Mx4rj5pyBSzGEdiUgwAH6RYvSQ |
+| Solid_plastics | Solid_plastic | [:SolidFn, :Plastic] | Mx8Ngh4rwPzX0JwpEbGdrcN5Y29ycB4rvVj0lpwpEbGdrcN5Y29ycA |
+| Tetraploid | TetraploidOrganism | TetraploidOrganism | Mx4r-i9trnS9EdaAAACgyZzFrg |
+| TouchSensitiveScreen | Touchscreen | Touchscreen | Mx4rvVionJwpEbGdrcN5Y29ycA |
+| Triploid | TriploidOrganism | TriploidOrganism | Mx4rzYVdynS6EdaAAACgyZzFrg |
+| YellowFever_Virus | YellowFeverVirus | YellowFeverVirus | Mx4rwQfSV5wpEbGdrcN5Y29ycA |
 
 # Proposed works
 
