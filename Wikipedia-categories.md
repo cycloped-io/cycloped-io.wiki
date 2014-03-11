@@ -4,5 +4,6 @@ Detailed information about Wikipedia categories processing
 * [[category name simplification]]
 * [[category syntax]]
 * [[category parsing]]
-* [[category mapping]]
+* [[eponymous category linking]] 
 * [identification of semantic parents](/structureddynamics/wikipedia-umbel/wiki/Semantic-parents-in-Wikipedia-category-graph)
+* [[category mapping]]
