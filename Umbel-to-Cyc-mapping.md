@@ -35,6 +35,8 @@ Missing: 195 - https://github.com/structureddynamics/wikipedia-umbel/blob/master
 
 ## Deleted Cyc ids after 2008: 28
 
+Table shows Umbel concepts with mapping to Cyc ids in file `opencyc-2008-06-10.owl`, that are invalid (deleted) in OpenCyc 4.0.
+
 | Umbel | Deleted Cyc id |
 | --- | --- |
 | AlphaAdrenergicBlockingAgent | Mx4rwP3-WJwpEbGdrcN5Y29ycA |
@@ -68,7 +70,9 @@ Missing: 195 - https://github.com/structureddynamics/wikipedia-umbel/blob/master
 
 ## Different automatic mapping to Cyc mapping: 10
 
-Many differences refers to concepts connected with `rewriteOf` relation (directed version of `equals`).
+Table shows Umbel concepts with assigned Cyc terms by automatic mapping, that differ to mapping from OpenCyc. Cyc mapping is applied in result file.
+
+Some differences can refer to concepts connected with `rewriteOf` relation (directed version of `equals`).
 
 | Umbel | Cyc mapping | Automatic mapping |
 | --- | --- | --- |
@@ -85,7 +89,11 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 
 ## Cyc concepts (from 2008 too) with the same name as Umbel concept, but with different mapping
 
-| Umbel | Proposed mapping | Cyc same name concept id | Cyc name currently |
+I tried to find Cyc concepts with the same name as Umbel concepts in `opencyc-2008-06-10.owl`, that its Cyc ids are different to our mapping.
+
+Table shows Umbel concepts with our mapping and mapping found in `opencyc-2008-06-10.owl` (_Cyc same name concept id_). Column `Cyc name currently` refers to Cyc term name in OpenCyc 4.0 - if is different to `Umbel` name, then it means that Cycorp changed it.
+
+| Umbel | Our mapping | Cyc same name concept id | Cyc name currently |
 | --- | --- | --- | --- |
 | AntiRetroviralDrugClass | Mx4rc184Z2TXEd6BxwAhm0kILA (AntiRetroviralDrug) | Mx4rZjyCWN1AQdaJ34NiLn4vKA |  (deleted) |
 | Benadryl | Mx4rlEVnPTKyTM6RlY1fJI6Fbw (Benadryl) | Mx4rwP1Yo5wpEbGdrcN5Y29ycA |  Diphenhydramine |
@@ -111,7 +119,9 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 | ProtectiveCovering | Mx4rv9GQZJwpEbGdrcN5Y29ycA (Cover-Protector) | Mx4rvVkJRJwpEbGdrcN5Y29ycA |  (deleted) |
 | WoodCraft | Mx4rvp6_g5wpEbGdrcN5Y29ycA (Woodworking) | Mx4rwIH3I5wpEbGdrcN5Y29ycA |  (deleted) |
 
-## Among missing - Cyc concepts (from 2008 too) with the same name as Umbel concept
+## Cyc concepts (from 2008 too) with the same name as Umbel concept
+
+It is the same analysis as above, but among our ambiguous and missing mappings.
 
 | Umbel | Cyc same name concept | Cyc name currently |
 | --- | --- | --- |
@@ -132,11 +142,6 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 | MitoticCellDivision | Mx4rv_-6FJwpEbGdrcN5Y29ycA |  (deleted) |
 | Population | Mx4rveBGwJwpEbGdrcN5Y29ycA |  Population-Ecological |
 | StomachSecretionInhibitor | Mx4rvhWpQ5wpEbGdrcN5Y29ycA |  (deleted) |
-
-## Among ambiguous - Cyc concepts (from 2008 too) with the same name as Umbel concept
-
-| Umbel | Cyc same name concept | Cyc name currently |
-| --- | --- | --- |
 | AcrylicResin | Mx4rgA7sdHXLQdeA04J4f56iqg | AcrylicPlastic |
 | Colliding | Mx4rvVj-kJwpEbGdrcN5Y29ycA | Collision |
 | Couple_PairOfPeople | Mx4rvgEOXJwpEbGdrcN5Y29ycA | Couple-Heterosexual |
@@ -145,6 +150,8 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 | Providencia_Genus | Mx4rvqSIo5wpEbGdrcN5Y29ycA | Providencia |
 
 ## Mappings to the same Cyc id
+
+Tables shows pairs of Umbel concepts that have mapping to the same Cyc term. 
 
 | Umbel 1 | Umbel 2 | Cyc name | Cyc id |
 | --- | --- | --- | --- |
@@ -219,6 +226,8 @@ Many differences refers to concepts connected with `rewriteOf` relation (directe
 | **YellowFever_Virus** | **YellowFeverVirus** | YellowFeverVirus | Mx4rwQfSV5wpEbGdrcN5Y29ycA |
 
 ## Changed Cyc names that both exists in Umbel
+
+Table shows Cyc term names, that was changed across OpenCyc versions (have the same Cyc id) and both are present in Umbel ontology.
 
 | Cyc name 2008 | Cyc name 4.0 |
 | --- | --- |
