@@ -35,4 +35,5 @@
 | coveraged by A.Pohl mapping | 2 947 212 |
 | intersection of SD and A.Pohl | 1 995 006 |
 | coveraged by automatic mapping | 3 057 201 |
-| intersection of automatic and A.Pohl | 2713824 |
+| intersection of automatic and A.Pohl | 2 713 824 |
+| coveraged by automatic global mapping | 3 373 746 |
