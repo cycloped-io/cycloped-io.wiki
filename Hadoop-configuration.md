@@ -65,6 +65,9 @@ echo '
 export HADOOP_PREFIX=/usr/local/hadoop
 export JAVA_HOME=/usr/lib/jvm/java-6-openjdk-amd64
 export PATH=$PATH:$HADOOP_PREFIX/bin
+export LC_ALL=en_US.UTF-8
+export LANG=en_US.UTF-8
+export LANGUAGE=en_US.UTF-8
 ' > ~/.bashrc
 ```
 
