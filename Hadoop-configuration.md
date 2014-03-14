@@ -70,6 +70,7 @@ export LANG=en_US.UTF-8
 export LANGUAGE=en_US.UTF-8
 ' > ~/.bashrc
 ```
+**Make sure that the main Hadoop process has the same env. setting!**
 
 ### Hadoop JAVA_HOME
 
