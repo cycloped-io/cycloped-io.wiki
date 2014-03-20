@@ -31,6 +31,8 @@
 | Articles | Count |
 | -------- | ----- |
 | having semantic category | 3 706 266 |
+| having only regular singular categories | 489 725 |
+| having only not regular categories or none | 99 026 |
 | coveraged by SD mapping | 2 004 073 |
 | coveraged by A.Pohl mapping | 2 947 212 |
 | intersection of SD and A.Pohl | 1 995 006 |
