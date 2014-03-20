@@ -5,9 +5,9 @@ are described in [[Finding administrative categories]].
 
 |                           | count  |
 |---------------------------|-------:|
-| administrative categories | 128245 |
+| administrative categories | 157042 |
 | stub categories           | 14668  |
-| **orphaned articles**     | 208717 | 
+| **orphaned articles**     | 208723 | 
 | including                 |        |
 | disambiguation pages      | 187697 |
 | lists                     | 17230  |
