@@ -32,7 +32,7 @@
 | -------- | ----- |
 | having normal category | 3 777 885 |
 | not having normal categories and having at least one regular singular category | 378 739 |
-| having only not regular categories | 209 532 |
+| having only not regular (administrative or stub) categories | 209 532 |
 | having only administrative categories | 208 717 |
 | without categories | 480 |
 | coveraged by SD mapping | 2 004 073 |
