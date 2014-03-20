@@ -30,9 +30,10 @@
 
 | Articles | Count |
 | -------- | ----- |
-| having semantic category | 3 777 885 |
-| having only regular singular categories | 489 725 |
-| having only not regular categories | 98 546 |
+| having normal category | 3 777 885 |
+| not having normal categories and having at least one regular singular category | 378 739 |
+| having only not regular categories | 209 532 |
+| having only administrative categories | 208 717 |
 | without categories | 480 |
 | coveraged by SD mapping | 2 004 073 |
 | coveraged by A.Pohl mapping | 2 947 212 |
