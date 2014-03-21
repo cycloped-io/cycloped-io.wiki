@@ -6,6 +6,7 @@
 | | `clean-categories` | [Cleaning of category names](/structureddynamics/wikipedia-umbel/issues/28) | Extended coverage of the mapping | 
 | | `compound-categories` | [Post-process compound categories](/structureddynamics/wikipedia-umbel/issues/30) | More specific classification for a large part of the articles | 
 | | `review-categories` | [Inspect categories and articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
+| | `pattern-classification` | [Use patterns to classify articles](/structureddynamics/wikipedia-umbel/issues/57) | Extended coverage of the mapping |
 
 ## Current tasks - February/March
 
