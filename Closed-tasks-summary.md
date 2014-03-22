@@ -37,3 +37,11 @@ Loading of the data extracted from Wikipedia to Ruby Object Database.
 * [Ruby installation](/structureddynamics/wikipedia-umbel/wiki/Tools#wiki-ruby-programming-language)
 * [data download](/structureddynamics/wikipedia-umbel/wiki/Download#wiki-ruby-object-database)
 * [using ROD with the data](https://github.com/structureddynamics/wikipedia-umbel/tree/master/rlp)
+
+### Parse Wikipedia SQL dumps
+
+* [ticket](/structureddynamics/wikipedia-umbel/issues/6)
+* [overview](/structureddynamics/wikipedia-umbel/wiki/Overview#wiki-data-extraction)
+* [schema of SQL files](/structureddynamics/wikipedia-umbel/wiki/Wikipedia-dumps)
+* [subproject description](/structureddynamics/wikipedia-umbel/tree/master/sql-parser)
+* [download](/structureddynamics/wikipedia-umbel/wiki/Download#wiki-sql-extraction-results)
