@@ -27,7 +27,7 @@
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
-| [4](/structureddynamics/wikipedia-umbel/issues/4) | `category-parse` | [Parsing of Wikipedia category names with full English parser](/structureddynamics/wikipedia-umbel/issues/4) | category names with proper syntactic heads |
+
 
 
 ## Prepared for a review
@@ -52,6 +52,7 @@
 | [1](/structureddynamics/wikipedia-umbel/issues/1) | `wm-extraction` | [Extraction of Wikipedia data with Wikipedia Miner](/structureddynamics/wikipedia-umbel/issues/1) | CSV files containing [important Wikipedia data](Wikipedia-miner-summary-files) |
 | [6](/structureddynamics/wikipedia-umbel/issues/6), [50](/structureddynamics/wikipedia-umbel/issues/50) | `dump-parse` | [Parse Wikipedia SQL dumps](/structureddynamics/wikipedia-umbel/issues/6) | most accurate category-article links |
 | [2](/structureddynamics/wikipedia-umbel/issues/2) | `wm-load` | [Loading of extracted Wikipedia data to specialized database (ROD)](/structureddynamics/wikipedia-umbel/issues/2) | fast and flexible access to Wikipedia data|
+| [4](/structureddynamics/wikipedia-umbel/issues/4) | `category-parse` | [Parsing of Wikipedia category names with full English parser](/structureddynamics/wikipedia-umbel/issues/4) | category names with proper syntactic heads |
 
 
 ## Backlog
