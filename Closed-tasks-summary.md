@@ -40,6 +40,8 @@ Loading of the data extracted from Wikipedia to Ruby Object Database.
 
 ### Parse Wikipedia SQL dumps
 
+The most authoritative source of various links between Wikipedia pages.
+
 * [ticket](/structureddynamics/wikipedia-umbel/issues/6)
 * [overview](/structureddynamics/wikipedia-umbel/wiki/Overview#wiki-data-extraction)
 * [schema of SQL files](/structureddynamics/wikipedia-umbel/wiki/Wikipedia-dumps)
