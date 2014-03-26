@@ -7,6 +7,7 @@
 | | `compound-categories` | [Post-process compound categories](/structureddynamics/wikipedia-umbel/issues/30) | More specific classification for a large part of the articles | 
 | | `review-categories` | [Inspect categories and articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
 | | `pattern-classification` | [Use patterns to classify articles](/structureddynamics/wikipedia-umbel/issues/57) | Extended coverage of the mapping |
+| | `identify-category-parent` | [Identify parent **semantic** Wikipedia categries](/structureddynamics/wikipedia-umbel/issues/24) | Too specific Wikipedia categories mapped to Umbel concepts |
 
 ## Current tasks - February/March
 
@@ -36,7 +37,6 @@
 |---------|------|--------------|--------|
 | | `combine-category-mappings` | [Combine Wikipedia category-to-Umbel concept mapping from SD and A. Pohl](/structureddynamics/wikipedia-umbel/issues/21) | category-to-concept mapping|
 | | `review-cyc-umbel` | [Review missing concepts in Cyc that are present in Umbel](/structureddynamics/wikipedia-umbel/issues/22) | list of Umbel concepts that should be transfered to Cyc |
-| | `identify-category-parent` | [Identify parent **semantic** Wikipedia categries](/structureddynamics/wikipedia-umbel/issues/24) | Too specific Wikipedia categories mapped to Umbel concepts |
 | | `assign-categories` | [Assign Umbel concept to Wikipedia article based on `combine-mappings` and `indentify-parent`](/structureddynamics/wikipedia-umbel/issues/26) | Wikipedia articles with assigned Umbel concepts | 
 | | `local-mapping` | [Automatically assign Wikipedia categories to Umbel concepts with local heuristics](/structureddynamics/wikipedia-umbel/issues/20) | Extend coverage of manual mapping |
 | | `dbpedia-load` | [Loading of auxiliary DBpedia data to ROD](/structureddynamics/wikipedia-umbel/issues/3) | some important data that are not extracted by WM (see below) |
