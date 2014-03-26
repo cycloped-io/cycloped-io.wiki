@@ -1,15 +1,16 @@
-We want to find category of article by parsing definition in body of article.
+We want to find corresponding Umbel concepts for article by parsing the introductory
+sentences of the articles.
 
-# Resources
+## Resources
 
-## Wikipedia dump
+### Wikipedia dump
 
 Wikipedia creates special dumps for Yahoo "Extracted page abstracts for Yahoo" - 
 http://dumps.wikimedia.org/enwiki/latest/enwiki-latest-abstract.xml
 
-They are using simple cleaning methods using regular expressions (http://www.mediawiki.org/wiki/Extension:ActiveAbstract). It causes lot of errors, because wikitext needs parser.
+They are using simple cleaning methods with regular expressions (http://www.mediawiki.org/wiki/Extension:ActiveAbstract). It causes a lot of errors, because wikitext have to be parsed.
 
-### Example
+#### Example of an error
 
 Cyclophora glomerata - http://en.wikipedia.org/wiki/Cyclophora_glomerata
 ```
@@ -52,32 +53,32 @@ Cyclophora glomerata - http://en.wikipedia.org/wiki/Cyclophora_glomerata
 {{Sterrhinae-stub}}
 ```
 
-Abstract in wikipedia dump:
+Abstract in the Wikipedia dump:
 ```
 | synonyms =
 ```
 
-Regular expression causing error, because of nested `}}` in template:
+The Regular expression is causing the error, because there is a nested `}}` in the template:
 ```php
 $text = preg_replace( '#\\{\\{.*?\\}\\}#s', '', $text ); // template calls
 ```
 
-## DBpedia
+### DBpedia
 
-DBpedia abstracts generated from Wikipedia dump from late March 2013 - http://downloads.dbpedia.org/3.9/en/short_abstracts_en.ttl.bz2
+[DBpedia abstracts generated from Wikipedia dump from late March 2013](http://downloads.dbpedia.org/3.9/en/short_abstracts_en.ttl.bz2)
 
-There is about 20k missing abstracts out of 4M articles (0.5%), half of them are lists and dates related lists of events.
+There is about 20k missing abstracts out of 4M articles (0.5%), half of them are lists and date-related lists of events.
 
-### Examples
+#### Examples
 
-#### Empty abstracts
+##### Empty abstracts
 
 Wiktionary redirects:
 * http://en.wikipedia.org/wiki/Ttul
 * http://en.wikipedia.org/wiki/Account_suicide
 * http://en.wikipedia.org/wiki/LYLAB
 
-Potentially valuable Articles without assigned abstracts:
+Potentially valuable Articles without abstracts:
 * http://en.wikipedia.org/wiki/Forms_of_energy
 * http://en.wikipedia.org/wiki/Coats_of_arms_of_Cyprus
 * http://en.wikipedia.org/wiki/Generalized_Jacobian
@@ -86,7 +87,7 @@ Potentially valuable Articles without assigned abstracts:
 * http://en.wikipedia.org/wiki/A
 * http://en.wikipedia.org/wiki/Anarchism
 
-#### Errors
+##### Errors
 
 Parsed list pages:
 * http://dbpedia.org/page/List_of_anthropologists
@@ -95,7 +96,21 @@ Parsed list pages:
 Others:
 * http://dbpedia.org/resource/Japanese_proverbs
 
-# Method
+## Parsing
+
+### Data preparation
+
+1. [extract_abstracts_from_dbpedia.rb](/structureddynamics/wikipedia-umbel/blob/master/first-sentence-parsing/utils/extract_abstracts_from_dbpedia.rb) reads `short_abstracts_en.ttl` and outputs two files:
+  * `resources` - titles of pages
+  * `abstracts` - abstracts of corresponding pages
+
+2. Find first sentences of abstracts: `java -cp stanford-parser.jar:. Sentences abstracts > abstracts_first`
+
+3. Join corresponding lines in files: `ruby join_lines.rb resources abstracts resources_abstracts.csv`
+
+4. Join corresponding lines in files: `ruby join_lines.rb csv resources_abstracts.csv normal abstracts_first resources_abstracts_first.csv`
+
+### Tokenization
 
 We used Stanford Tokenizer (http://nlp.stanford.edu/downloads/tokenizer.shtml) to divide abstracts into sentences and focus only on first.
 
@@ -128,7 +143,7 @@ Number of sentences not having words mentioned above: 261963 (6.5%).
 
 Tokenizer make errors while determining sentence boundaries. By merging first two sentences in case of not having above words we can reduce this amount to 152279 (3.8%). Other approach may be joining sentences while not having verb in first one.
 
-# Ideas
+### Ideas
 
 * every sentence should end using dot
 * after 'to be' may be some verb, e.g. 'was born'
