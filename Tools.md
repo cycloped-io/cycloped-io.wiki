@@ -16,3 +16,7 @@ rvm use 1.9.2 --default
 ```
 ruby 1.9.2p320 (2012-04-20 revision 35421) [x86_64-linux]
 ```
+
+## Virtuoso installation
+
+
