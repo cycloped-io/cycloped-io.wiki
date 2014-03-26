@@ -286,7 +286,34 @@ are not administrative or lack plural head are excluded) is as follows:
 
 SD mapping turned out to be largely a subset of A. Pohl mapping.
 
-TODO download results of the mapping
+TODO link to results of the mapping - **Work-in-progress**
 
 ## Wikipedia articles
 
+Wikipedia articles are the subject of our classification. These are the Wikipedia pages that live 
+in the default namespace - the pages that most often are visited by Wikipedia users.
+
+The structure of Wikipedia articles (from the point of view of classification) has several important
+features:
+* **first sentence** of an article usually can be treated as the definition of the described object
+* each article should belong to **at least one category**
+* article may include one or more **templates** used to display reference data in standard way (e.g. 
+  references to books)
+* special type of templates - **infoboxes** - are used to describe objects in semi-structured manner,
+  e.g. by providing the date of birth of person as a row in an infobox table.
+
+However, there are many exception, especially with respect to the first sentence:
+* there are **list pages** that only list articles that share some type
+* there are **disambiguation pages** that list objects that share the same name
+* there are **redirect pages** that redirect to canonical name of the object
+* there are **index of and set index** pages, which role is similar to that of categories
+* there are **data pages** that only display data describing given object (e.g. melting temperature of
+  a metal, etc.)
+
+### First sentence
+
+Although it seems that extraction of the first sentence should be fairly straight-forward, the 
+truth is the opposite. Since infobox templates are usually placed at the beginning of the articles,
+one has to parse the templates in order to find the first sentence. Luckily, [DBpedia provides](http://wiki.dbpedia.org/Downloads39#short-abstracts) 
+abstracts for the articles, that don't contain any template-related data. That's why we 
+[use these abstract](first-sentence-parsing) to extract the first sentence of the articles.
