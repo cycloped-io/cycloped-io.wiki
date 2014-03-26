@@ -19,4 +19,5 @@ ruby 1.9.2p320 (2012-04-20 revision 35421) [x86_64-linux]
 
 ## Virtuoso installation
 
-
+The [installation and loading of the data into
+Virtuoso](http://apohllo.pl/blog/virtuoso-installation-in-debian) is provided on Aleksander's blog.
