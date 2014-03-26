@@ -287,3 +287,6 @@ are not administrative or lack plural head are excluded) is as follows:
 SD mapping turned out to be largely a subset of A. Pohl mapping.
 
 TODO download results of the mapping
+
+## Wikipedia articles
+
