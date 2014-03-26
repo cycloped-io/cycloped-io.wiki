@@ -47,3 +47,10 @@ The most authoritative source of various links between Wikipedia pages.
 * [schema of SQL files](/structureddynamics/wikipedia-umbel/wiki/Wikipedia-dumps)
 * [subproject description](/structureddynamics/wikipedia-umbel/tree/master/sql-parser)
 * [download](/structureddynamics/wikipedia-umbel/wiki/Download#wiki-sql-extraction-results)
+
+### Eponymous categories
+
+* [ticket](/structureddynamics/wikipedia-umbel/issues/36)
+* [introduction1](/structureddynamics/wikipedia-umbel/wiki/Overview#wikipedia-categories) and [introduction2](/structureddynamics/wikipedia-umbel/wiki/Overview#linking-eponymous-concepts)
+* [description of the method](/structureddynamics/wikipedia-umbel/wiki/eponymous-category-linking)
+* [download](/structureddynamics/wikipedia-umbel/wiki/Download#eponymous-categories)
