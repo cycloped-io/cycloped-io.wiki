@@ -27,3 +27,8 @@ produced by Wikipedia miner, but converted to plain CSV format.
 
 * [categories with at least one article or subcategory](http://klon.wzks.uj.edu.pl/wiki-types/categories/categories.gz)
 * [all categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/parsed_categories.gz)
+
+## Eponymous categories
+
+* [from templates](http://klon.wzks.uj.edu.pl/wiki-types/eponymous_from_templates.csv.gz)
+* [from article-category name matches](http://klon.wzks.uj.edu.pl/wiki-types/eponymous_from_name.csv.gz)
