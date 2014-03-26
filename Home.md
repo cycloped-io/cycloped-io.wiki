@@ -4,6 +4,7 @@
 * [[closed tasks summary]]
 * [[classification approaches]]
 * [[Wikipedia categories]]
+* [[Wikipedia articles]]
 * [[new ideas]]
 * [[validation]]
 * [[results from 2012]]
