@@ -38,8 +38,18 @@ These heuristics gave **53k new links** vs 73k potential mappings.
 
 ## Source code
 
+In order to find the eponymous links using templates one has to:
+* export categories with **Cat_main** template to a separate file (simple grep on templates.csv in enough)
+* [export values of **Cat_main** template to a separate file](/structureddynamics/wikipedia-umbel/blob/master/rlp/utils/categories/export_eponymous.rb)
+* [load the links to Rod database](/structureddynamics/wikipedia-umbel/blob/master/rlp/utils/load/eponymous.rb)
+
 In order to find the eponymous links using name matching one has to:
-* [find entity names in category names](/wikipedia-umbel/blob/master/compound-categories/utils/find_entities_in_category_names.rb)
+* [find entity names in category names](/structureddynamics/wikipedia-umbel/blob/master/compound-categories/utils/find_entities_in_category_names.rb)
 * [export eponymous matches to different file](/structureddynamics/wikipedia-umbel/blob/master/compound-categories/utils/export_eponymous_categories.rb)
 * [filter and convert the extracted names to common format](/structureddynamics/wikipedia-umbel/blob/master/compound-categories/utils/convert_eponymous.rb)
 * [load the links to Rod database](/structureddynamics/wikipedia-umbel/blob/master/rlp/utils/load/eponymous.rb)
+
+## Results
+
+There are **133059 eponymous categories** in total (that number only covers non-administrative 
+categories with plural and singular heads).
