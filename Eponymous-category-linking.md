@@ -11,7 +11,7 @@ The following templates:
 
 indicate a link between eponymous category and its article.
 
-This method gave ~63k links.
+This method gave **~63k links**.
 
 ## Matching names with redirects
 
@@ -35,3 +35,11 @@ This is why we employed a set of white-list heuristics, indicating that a given 
 * the category name ends with 'people' (e.g. Slovenian people - Slovenes)
 
 These heuristics gave **53k new links** vs 73k potential mappings.
+
+## Source code
+
+In order to find the eponymous links using name matching one has to:
+* [find entity names in category names](/wikipedia-umbel/blob/master/compound-categories/utils/find_entities_in_category_names.rb)
+* [export eponymous matches to different file](/structureddynamics/wikipedia-umbel/blob/master/compound-categories/utils/export_eponymous_categories.rb)
+* [filter and convert the extracted names to common format](/structureddynamics/wikipedia-umbel/blob/master/compound-categories/utils/convert_eponymous.rb)
+* [load the links to Rod database](/structureddynamics/wikipedia-umbel/blob/master/rlp/utils/load/eponymous.rb)
