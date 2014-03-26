@@ -29,6 +29,7 @@
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
 | [36](/structureddynamics/wikipedia-umbel/issues/36) | `review-eponymous` | [Identify eponymous categories (i.e. categories with corresponding article)](/structureddynamics/wikipedia-umbel/issues/36) | Auxiliary data that are used during the mapping of the categories |
+| [3](/structureddynamics/wikipedia-umbel/issues/3) | `dbpedia-load` | [Processing DBpedia data](/structureddynamics/wikipedia-umbel/issues/3) | some important data that are not extracted by WM |
 
 
 ## Prepared for a review
@@ -39,7 +40,6 @@
 | | `review-cyc-umbel` | [Review missing concepts in Cyc that are present in Umbel](/structureddynamics/wikipedia-umbel/issues/22) | list of Umbel concepts that should be transfered to Cyc |
 | | `assign-categories` | [Assign Umbel concept to Wikipedia article based on `combine-mappings` and `indentify-parent`](/structureddynamics/wikipedia-umbel/issues/26) | Wikipedia articles with assigned Umbel concepts | 
 | | `local-mapping` | [Automatically assign Wikipedia categories to Umbel concepts with local heuristics](/structureddynamics/wikipedia-umbel/issues/20) | Extend coverage of manual mapping |
-| | `dbpedia-load` | [Loading of auxiliary DBpedia data to ROD](/structureddynamics/wikipedia-umbel/issues/3) | some important data that are not extracted by WM (see below) |
 | | `sentence-parse` | [Parsing of first sentences in Wikipedia articles](/structureddynamics/wikipedia-umbel/issues/5) | first sentences with most probable category names identified |
 | | `fix-plural-singular` | [Fix plural/singular category name head assignment](/structureddynamics/wikipedia-umbel/issues/29) | Extended coverage of the mapping | 
 
