@@ -20,6 +20,15 @@ SQL dumps. We extract the data using our [own SQL parser](/structureddynamics/wi
 We use [Wikipedia Miner](http://wikipedia-miner.cms.waikato.ac.nz/) (WM) as our secondary extraction framework. Although the program is no longer actively developed, it works quite good. It uses [Apache Hadoop](http://hadoop.apache.org/) to process the data in parallel. Although its [configuration](hadoop-configuration) is not as simple, the speed gains are worth that effort. On the other hand the configuration of WM is [rather simple](wikipedia-miner-configuration). The [output](Download#wikipedia-miner-extraction-results) of the extraction are [CSV files](wikipedia-miner-summary-files), which contain many useful informations. These data are used
 as supplementary source of information, especially about stats concerning link usage.
 
+We also use [DBpedia](http://dbpedia.org) as a source of auxiliary data. Since the extracted data
+are provided on regular base we do not run the DBpedia extraction framework, but use ready-made
+[data dumps](http://wiki.dbpedia.org/Downloads39) (v. 3.9) in a form of RDF-triples. In some
+cases we use the data directly, e.g. by parsing the RDF dumps with 
+[Ruby tools for RDF](https://github.com/ruby-rdf/rdf). 
+In the case of larger data sets we use [Virtuoso server](http://virtuoso.openlinksw.com/). 
+Its installation is described on 
+[external tools](/structureddynamics/wikipedia-umbel/wiki/Tools#virtuoso-installation) page.
+
 ## Data storage
 
 We use two means for storing data processed during the mapping:
