@@ -53,3 +53,11 @@ In order to find the eponymous links using name matching one has to:
 
 There are **133059 eponymous categories** in total (that number only covers non-administrative 
 categories with plural and singular heads).
+
+That number can be determined in Rod console as follows:
+
+```ruby
+count = 0
+Category.each{|cat| count += 1 unless cat.eponymous_concepts.empty? }
+puts count
+```
