@@ -111,7 +111,8 @@ It should be noted, that not all categories, that have their respective articles
 the same way. The canonical way is via "Cat_main" template. But many categories only indicate
 the link via some introductory text in the category description (e.g. [Ship 
 classes](http://en.wikipedia.org/wiki/Category:Ship_classes)) or via sorting position of the 
-covered articles (e.g. [Powerships](http://en.wikipedia.org/wiki/Category:Ship_classes)).
+covered articles (e.g. [Powerships](http://en.wikipedia.org/wiki/Category:Ship_classes)). That's
+why we also find article names within category names to establish new eponymy links.
 
 ### Administrative categories removal
 
