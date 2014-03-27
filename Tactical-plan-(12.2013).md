@@ -3,7 +3,6 @@
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
 | | `map-missing-categories` | [Manualy/semi-automatically map missing Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
-| | `clean-categories` | [Cleaning of category names](/structureddynamics/wikipedia-umbel/issues/28) | Extended coverage of the mapping | 
 | | `compound-categories` | [Post-process compound categories](/structureddynamics/wikipedia-umbel/issues/30) | More specific classification for a large part of the articles | 
 | | `review-categories` | [Inspect categories and articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
 | | `pattern-classification` | [Use patterns to classify articles](/structureddynamics/wikipedia-umbel/issues/57) | Extended coverage of the mapping |
@@ -30,7 +29,7 @@
 |---------|------|--------------|--------|
 | [36](/structureddynamics/wikipedia-umbel/issues/36) | `review-eponymous` | [Identify eponymous categories (i.e. categories with corresponding article)](/structureddynamics/wikipedia-umbel/issues/36) | Auxiliary data that are used during the mapping of the categories |
 | [3](/structureddynamics/wikipedia-umbel/issues/3) | `dbpedia-load` | [Processing DBpedia data](/structureddynamics/wikipedia-umbel/issues/3) | some important data that are not extracted by WM |
-
+| [53](/structureddynamics/wikipedia-umbel/issues/53) [54](/structureddynamics/wikipedia-umbel/issues/54) | `clean-categories` | [Cleaning of category names](/structureddynamics/wikipedia-umbel/issues/28) | Extended coverage of the mapping | 
 
 ## Prepared for a review
 
