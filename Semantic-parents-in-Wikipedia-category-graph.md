@@ -20,12 +20,34 @@ previous approach.
 
 ## Algorithm
 
+### Compound category names with 'and'
+
+There is 33850 regular category names with 'and'. We have improved algorithm to identify both heads, e.g. _Buildings and structures_.
+
+Algorithm needs to differ categories with one and two head nouns, e.g.:
+* _Military **units** and **formations**_ 
+* _Oil and gas **companies**_
+
+It is done by selecting nouns, that are in plural form.
+
+| Categories | Count |
+| --- | --- |
+| have 'and' not in prepositional phrase | 27198 | 
+| have identified plural head noun | 26473 |
+| identified 2 heads | 19038 |
+| identified 1 head | 2904 |
+
+```bash
+category-mapping$ ruby utils/fix_ands.rb
+```
+
+### Finding semantic parents
+
 For every Wikipedia category-parent relationship:
 
 1. Find candidate Cyc terms for the child category.
 2. Find candidate Cyc terms for the parent category.
-3. If any Cyc candidate term of the child category is in relation of generalization (genls) to 
-   a Cyc candidate term for the parent category, then it is a semantic relationship. 
+3. If any Cyc candidate term of the child category and a Cyc candidate term for the parent category are in relation of generalization (genls; both directions), then it is a semantic relationship. 
 
 ```bash
 category-mapping$ ruby utils/find_semantic_parents.rb -o semantic_parents.csv
