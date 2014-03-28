@@ -179,6 +179,10 @@ Having noun phrase as tree we go down using head mark.
 If results of all the methods were the same and at least two methods give results, it was assumed that the head is identified correctly, which applies to the majority of categories, i.e. 867417 (95%).
 [old 980k](http://klon.wzks.uj.edu.pl/wiki-types/categories/sentences_agreed.gz).
  
+### Multiple heads
+
+Some category names have more than one noun head, e.g. _Buildings and structures_. Algorithm uses heads identified by above methods. If they are connected by `(CC and)` or `(, ,)` then are assumed as heads. After that are selected only in plural form.
+
 ## Final notes
 
 Stanford Parser does not seem to be best suited for the task of finding the (plural) head none of 
