@@ -7,6 +7,7 @@
 | | `review-categories` | [Inspect categories and articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
 | | `pattern-classification` | [Use patterns to classify articles](/structureddynamics/wikipedia-umbel/issues/57) | Extended coverage of the mapping |
 | | `identify-category-parent` | [Identify parent **semantic** Wikipedia categries](/structureddynamics/wikipedia-umbel/issues/24) | Too specific Wikipedia categories mapped to Umbel concepts |
+| [3](/structureddynamics/wikipedia-umbel/issues/3) | `dbpedia-load` | [Processing DBpedia data](/structureddynamics/wikipedia-umbel/issues/3) | some important data that are not extracted by WM |
 
 ## Current tasks - February/March
 
@@ -27,7 +28,7 @@
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
-| [3](/structureddynamics/wikipedia-umbel/issues/3) | `dbpedia-load` | [Processing DBpedia data](/structureddynamics/wikipedia-umbel/issues/3) | some important data that are not extracted by WM |
+
 
 ## Prepared for a review
 
