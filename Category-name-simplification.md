@@ -39,4 +39,4 @@ Special treatment of categories with:
 
 * [conjunction](/structureddynamics/wikipedia-umbel/issues/51)
 * [numbers](/structureddynamics/wikipedia-umbel/issues/53)
-* [slash](/structureddynamics/wikipedia-umbel/issues/54) - these are administrative categories probably
+* [slash](/structureddynamics/wikipedia-umbel/issues/54)
