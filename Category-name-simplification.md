@@ -33,10 +33,10 @@ Simplified categories:
 
 [Statistics regarding category names](https://github.com/structureddynamics/wikipedia-umbel/wiki/Category-parsing-statistics-2013)
 
-## TODO
+## Other improvements
 
 Special treatment of categories with:
 
 * [conjunction](/structureddynamics/wikipedia-umbel/issues/51)
-* [year](/structureddynamics/wikipedia-umbel/issues/53) (or other digits)
+* [numbers](/structureddynamics/wikipedia-umbel/issues/53)
 * [slash](/structureddynamics/wikipedia-umbel/issues/54) - these are administrative categories probably
