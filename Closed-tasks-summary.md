@@ -57,6 +57,6 @@ The most authoritative source of various links between Wikipedia pages.
 
 ### Cleaning of category names
 
-* tickets [numbers](/structureddynamics/wikipedia-umbel/issues/53) and [administrative category extension](/structureddynamics/wikipedia-umbel/issues/54)
+* tickets: [numbers](/structureddynamics/wikipedia-umbel/issues/53) and [administrative category extension](/structureddynamics/wikipedia-umbel/issues/54)
 * [description](/structureddynamics/wikipedia-umbel/wiki/Category-name-simplification)
 * [statistics](/structureddynamics/wikipedia-umbel/wiki/Category-parsing-statistics-2013#word-statistics-in-category-names-with-incorrectly-identified-heads) (rationale)
