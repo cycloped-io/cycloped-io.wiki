@@ -3,6 +3,7 @@
 The structure of these files is based on [Hadoop-CSV dumps](Wikipedia-miner-summary-files) 
 produced by Wikipedia miner, but converted to plain CSV format.
 
+* [pages.csv](http://klon.wzks.uj.edu.pl/wiki-types/dumps/pages.csv.gz)
 * [articleParents.csv](http://klon.wzks.uj.edu.pl/wiki-types/dumps/articleParents.csv.gz)
 * [categoryParents.csv](http://klon.wzks.uj.edu.pl/wiki-types/dumps/categoryParents.csv.gz)
 * [childArticles.csv](http://klon.wzks.uj.edu.pl/wiki-types/dumps/childArticles.csv.gz)
