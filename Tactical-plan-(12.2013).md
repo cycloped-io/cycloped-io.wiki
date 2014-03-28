@@ -27,7 +27,6 @@
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
-| [36](/structureddynamics/wikipedia-umbel/issues/36) | `review-eponymous` | [Identify eponymous categories (i.e. categories with corresponding article)](/structureddynamics/wikipedia-umbel/issues/36) | Auxiliary data that are used during the mapping of the categories |
 | [3](/structureddynamics/wikipedia-umbel/issues/3) | `dbpedia-load` | [Processing DBpedia data](/structureddynamics/wikipedia-umbel/issues/3) | some important data that are not extracted by WM |
 
 ## Prepared for a review
@@ -51,7 +50,7 @@
 | [2](/structureddynamics/wikipedia-umbel/issues/2) | `wm-load` | [Loading of extracted Wikipedia data to specialized database (ROD)](/structureddynamics/wikipedia-umbel/issues/2) | fast and flexible access to Wikipedia data|
 | [4](/structureddynamics/wikipedia-umbel/issues/4) | `category-parse` | [Parsing of Wikipedia category names with full English parser](/structureddynamics/wikipedia-umbel/issues/4) | category names with proper syntactic heads |
 | [53](/structureddynamics/wikipedia-umbel/issues/53) [54](/structureddynamics/wikipedia-umbel/issues/54) | `clean-categories` | [Cleaning of category names](/structureddynamics/wikipedia-umbel/issues/28) | Extended coverage of the mapping | 
-
+| [36](/structureddynamics/wikipedia-umbel/issues/36) | `review-eponymous` | [Identify eponymous categories (i.e. categories with corresponding article)](/structureddynamics/wikipedia-umbel/issues/36) | Auxiliary data that are used during the mapping of the categories |
 
 ## Backlog
 
