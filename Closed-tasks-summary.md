@@ -54,3 +54,9 @@ The most authoritative source of various links between Wikipedia pages.
 * [introduction1](/structureddynamics/wikipedia-umbel/wiki/Overview#wikipedia-categories) and [introduction2](/structureddynamics/wikipedia-umbel/wiki/Overview#linking-eponymous-concepts)
 * [description of the method](/structureddynamics/wikipedia-umbel/wiki/eponymous-category-linking)
 * [download](/structureddynamics/wikipedia-umbel/wiki/Download#eponymous-categories)
+
+### Cleaning of category names
+
+* tickets [numbers](/structureddynamics/wikipedia-umbel/issues/53) and [administrative category extension](/structureddynamics/wikipedia-umbel/issues/54)
+* [description](/structureddynamics/wikipedia-umbel/wiki/Category-name-simplification)
+* [statistics](/structureddynamics/wikipedia-umbel/wiki/Category-parsing-statistics-2013#word-statistics-in-category-names-with-incorrectly-identified-heads) (rationale)
