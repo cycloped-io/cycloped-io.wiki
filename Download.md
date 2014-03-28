@@ -31,6 +31,10 @@ produced by Wikipedia miner, but converted to plain CSV format.
 
 ## Eponymous categories
 
+Description:
+* first file: `category_id`, `article_name`
+* second file (samples): `category_id`, `category_name`
+
 * [from templates](http://klon.wzks.uj.edu.pl/wiki-types/eponymous_from_templates.csv.gz), 
   [sample of category names](http://klon.wzks.uj.edu.pl/wiki-types/category_names_for_eponymous_from_templates.csv.gz)
 * [from article-category name matches](http://klon.wzks.uj.edu.pl/wiki-types/eponymous_from_name.csv.gz),
