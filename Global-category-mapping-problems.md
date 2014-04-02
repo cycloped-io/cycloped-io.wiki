@@ -55,3 +55,16 @@ _Operating systems_ has child _Operating system families_, which is non semantic
 However it is marked as semantic, because **family** is a **system**.
 
 In this case semantic relation should be removed, but it might be impossible to detect automatically. 
+
+# 1st phase
+
+For each category we have propositions of Cyc terms with support values from local heuristics. The second used resource is semantic parents.
+
+We propagate support values of Cyc terms to the top of categories. Every category stores sum of consistent children support values. Propagation is made if:
+* parent category is generalization of child
+* child category is generalization of parent if parent Cyc term was chosen by partial category name
+
+To manage this task the graph of categories is sorted topologically and reversed.
+
+# 2nd phase
+
