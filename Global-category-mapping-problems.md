@@ -62,9 +62,12 @@ For each category we have propositions of Cyc terms with support values from loc
 
 We propagate support values of Cyc terms to the top of categories. Every category stores sum of consistent children support values. Propagation is made if:
 * parent category is generalization of child
-* child category is generalization of parent if parent Cyc term was chosen by partial category name
+* child category is generalization of parent
 
 To manage this task the graph of categories is sorted topologically and reversed.
 
 # 2nd phase
 
+Algorithm is similar to previous one, but we start from top. For each category we choose Cyc term with the highest sum of support values. If category has semantic parents, the Cyc term needs to be consistent with them:
+* parent category is generalization of child
+* child category is generalization of parent if parent Cyc term was chosen by partial category name
