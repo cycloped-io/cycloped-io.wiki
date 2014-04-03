@@ -1,3 +1,22 @@
+## Automatic mapping with local heuristics (3)
+
+Differences vs (2) (check [ticket](/structureddynamics/wikipedia-umbel/issues/51) for details):
+* categories with multiple heads are mapped to generalization (with filtering)
+* Cyc candidates for parents with multiple heads are concatenated
+* 8 Wikipedia editions are consulted for evidences
+
+|  Categories                 | count | percent |
+|-----------------------------|------:|--------:|
+|  Total (non-administrative & plural head)                   | 644489 | 100.0%  |
+|  Unambig. mapped                                            | 104171 | 16.2%  |
+|  Not mapped (no name match)                                 | 49025 | 7.6%  |
+|  Not disambiguated (name match, no local disambiguation)    | 476551 | 73.9%  |
+|  Ambiguous (multiple results)                               | 14742 | 2.3%  |
+|  With instances (instance h. was employed)                  | 32964 | 5.1%  |
+|  With ambig. instances:                                     | 408 | 0.1%  |
+|  Unique disamb. cyc terms:                                  | 4192 | |
+|  Unique cyc terms:                                          | 9340 | |
+
 ## Automatic mapping with local heuristics (2)
 
 Differences vs (1) (check [ticket](/structureddynamics/wikipedia-umbel/issues/40) for details):
