@@ -74,7 +74,7 @@ To manage this task the graph of categories is sorted topologically and reversed
 
 Algorithm is similar to previous one, but we start from top. For each category we choose Cyc term with the highest sum of support values. If category has semantic parents, the Cyc term needs to be consistent with them:
 * parent category is generalization of child
-* child category is generalization of parent if parent Cyc term was chosen by partial category name
+* child category is generalization of parent if child Cyc term was chosen by partial category name
 
 ### Potential problem
 
