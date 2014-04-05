@@ -76,6 +76,21 @@ Algorithm is similar to previous one, but we start from top. For each category w
 * parent category is generalization of child
 * child category is generalization of parent if child Cyc term was chosen by partial category name
 
+### Algorithm
+
+1. If no Cyc candidates, then inherit from parent with the highest support.
+2. If one valid (with parents) Cyc candidate, then assign it.
+3. If more than one valid candidate:
+  * all have support == 0, then inherit from parent with the highest support.
+  * have support > 0, then assign that with the highest support.
+4. If all candidates do not have semantic parent mappings, then they are roots:
+  * if some have support > 0, then assign that with the highest support
+  * if only one candidate, then assign it.
+5. If candidates are valid with part of parents:
+  * have support > 0, then assign that with the highest support (semantic relations should be removed)
+  * all have support == 0, then inherit from parent with the highest support.
+6. If all candidates are invalid with all parents, then inherit from parent with the highest support.
+
 ### Potential problem
 
 Wrongly identified semantic parent can block Cyc term assignment (because of no generalization rule).
