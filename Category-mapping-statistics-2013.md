@@ -23,8 +23,8 @@ Article coverage (number of articles that will receive at least on type based on
 |--------------|-------:|---:|
 | All articles | 4366636 | 100% |
 | Covered articles | 3461252 | 79.3% |
-| Articles excluding lists, disambiguation pages, etc | 4179926 | 95.7% |
-| Covered articles (excluding lists) | 3461252 | 82.8% |
+| Articles excluding lists, disambiguation pages, etc |  (est.) 4179926 | 95.7% |
+| Covered articles (excluding lists, etc.) |  (est.) 3461252 | 82.8% |
 
 ## Automatic mapping with local heuristics (2)
 
@@ -88,5 +88,5 @@ Article coverage (number of articles that will receive at least on type based on
 |--------------|-------:|---:|
 | All articles | 4366636 | 100% |
 | Covered articles | 3409903 | 78.1% |
-| Articles excluding lists, disambiguation pages, etc | 4179926 | 95.7% |
-| Covered articles (excluding lists) | 3409903 | 81.6% |
+| Articles excluding lists, disambiguation pages, etc |  (est.) 4179926 | 95.7% |
+| Covered articles (excluding lists, etc.) | (est.) 3409903 | 81.6% |
