@@ -17,7 +17,7 @@ Differences vs (2) (check [ticket](/structureddynamics/wikipedia-umbel/issues/51
 |  Unique disamb. cyc terms:                                  | 4192 | |
 |  Unique cyc terms:                                          | 9340 | |
 
-Article coverage: 
+Article coverage (number of articles that will receive at least on type based on the mapping): 
 
 | Article type | count | % |
 |--------------|-------|---|
