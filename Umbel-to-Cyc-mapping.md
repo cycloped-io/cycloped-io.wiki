@@ -25,11 +25,21 @@ Added Umbel concepts in v. 1.04: 80 - https://github.com/structureddynamics/wiki
 4. Check Cyc 2008 ontology for the same name concepts
 5. Check if Umbel name was added in v. 1.04
 
-Mapped: 26072 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_cyc_mapping.csv
+# Results
 
-Ambiguous: 24 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/ambiguous_umbel_mappings.csv
+Mapped: 26072 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping.csv
 
-Missing: 195 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/not_present_in_cyc.csv
+Ambiguous: 24 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_ambiguous.csv
+
+Missing: 195 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_missing.csv
+
+## Cyc to Umbel
+
+If one Cyc ID have more than one Umbel concept, then we choose:
+* not underscored
+* Umbel concept, that is the same as Cyc term name
+
+Cyc to Umbel: 25992 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/cyc_to_umbel_mapping.csv
 
 # Stats
 
