@@ -20,7 +20,7 @@ Differences vs (2) (check [ticket](/structureddynamics/wikipedia-umbel/issues/51
 Article coverage (number of articles that will receive at least on type based on the mapping): 
 
 | Article type | count | % |
-|--------------|-------|---|
+|--------------|-------:|---:|
 | All articles | 4366636 | 100% |
 | Covered articles | 3461252 | 79.3% |
 | Articles excluding lists, disambiguation pages, etc | 4179926 | 95.7% |
