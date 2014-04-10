@@ -17,6 +17,15 @@ Differences vs (2) (check [ticket](/structureddynamics/wikipedia-umbel/issues/51
 |  Unique disamb. cyc terms:                                  | 4192 | |
 |  Unique cyc terms:                                          | 9340 | |
 
+Article coverage: 
+
+| Article type | count | % |
+|--------------|-------|---|
+| All articles | 4366636 | 100% |
+| Covered articles | 3461252 | 79.3% |
+| Articles excluding lists, disambiguation pages, etc | 4179926 | 95.7% |
+| Covered articles (excluding lists) | 3461252 | 82.8% |
+
 ## Automatic mapping with local heuristics (2)
 
 Differences vs (1) (check [ticket](/structureddynamics/wikipedia-umbel/issues/40) for details):
