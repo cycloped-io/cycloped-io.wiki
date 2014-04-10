@@ -70,3 +70,6 @@ Original mapping algorithm
 | intersection AA and MA                   |       | 1935  |
 | intersection AA and MSD                  |       | 1167  |
 | intersection AA and (MA or MSD)          |       | 2360  |
+
+## Automatic mapping with global heuristics
+
