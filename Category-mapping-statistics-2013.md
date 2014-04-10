@@ -82,3 +82,11 @@ Original mapping algorithm
 
 ## Automatic mapping with global heuristics
 
+Article coverage (number of articles that will receive at least on type based on the mapping): 
+
+| Article type | count | % |
+|--------------|-------:|---:|
+| All articles | 4366636 | 100% |
+| Covered articles | 3409903 | 78.1% |
+| Articles excluding lists, disambiguation pages, etc | 4179926 | 95.7% |
+| Covered articles (excluding lists) | 3409903 | 81.6% |
