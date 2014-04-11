@@ -54,4 +54,10 @@ Count: 2140
 
 ## Cross validation
 
+The comparison between the mappings:
+
+```bash
+category-mapping$ ./utils/compare_mappings.rb -a first_mapping.csv -b second_mapping.csv -c conflicts.csv -i intersection.csv -d missing_in_first.csv -e missing_in_second.csv
+```
+
 Cross validation results are discussed on separate [page containing merging results](manual-mapping-results-2014).
