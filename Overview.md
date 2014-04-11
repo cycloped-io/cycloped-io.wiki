@@ -248,14 +248,26 @@ The mapping of categories to Cyc/Umbel concept can be done by:
 * manually or semi-automatically mapping Wikipedia categories to Umbel concepts
 * automatically mapping these categories to Umbel concepts
 
+#### Manual mapping 
+
 In previous approaches the first strategy was used. As a result we have two files
 * A. Pohl mapping between Wikipedia categories and Cyc concepts
 * SD mapping between Wikipedia Categories and Umbel concepts
 
 These mappings partly overlap, but there are also some differences. The primary
 being the fact, that neither Cyc nor Umbel has a full mapping to the other.
-So the we had to [rebuild the mapping between Cyc and Umbel](TODO) and 
-[review the differences](/structureddynamics/wikipedia-umbel/issues/22).
+So the we had to rebuild the mapping between Cyc and Umbel
+[review the differences](Umbel Cyc mapping).
+
+Based on the mapping between Cyc and Umbel we were able to convert both mappings into 
+one format and [combine the results](merging of manual mappings). 
+The resulting mapping serves as a [manual reference 
+mapping](Manual mapping results 2014) between Wikipedia categories and Cyc concepts.
+
+SD mapping turned out to be largely a subset of A. Pohl mapping. There were also some conflicts 
+detected and resolved. [Download the final manual mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/manual_reference_mapping.csv)
+
+#### Automatic mapping
 
 The problem with the manual mapping is that it's not scalable. It requires substantial amount
 of work, still only several thousands of distinct concepts (approx. 2-3) were mapped to Wikipedia
@@ -283,10 +295,6 @@ are not administrative or lack plural head are excluded) is as follows:
 * 78% using manual A. Pohl mapping
 * 81% using automatic mapping with local heuristic
 * 89% using both
-
-SD mapping turned out to be largely a subset of A. Pohl mapping.
-
-TODO link to results of the mapping - **Work-in-progress**
 
 ## Wikipedia articles
 
