@@ -41,3 +41,11 @@ Eponymous categories:
   [sample of category names](http://klon.wzks.uj.edu.pl/wiki-types/category_names_for_eponymous_from_templates.csv.gz)
 * [from article-category name matches](http://klon.wzks.uj.edu.pl/wiki-types/eponymous_from_name.csv.gz),
   [sample of category names](http://klon.wzks.uj.edu.pl/wiki-types/category_names_for_eponymous_from_names.csv.gz)
+
+## Wikipedia article abstracts
+
+These data are split into two files in order to simplify the processing by Stanford Parser (it 
+only consumes the second file)
+
+* [names of articles](http://klon.wzks.uj.edu.pl/wiki-types/resources.txt.gz)
+* [abstracts of articles](http://klon.wzks.uj.edu.pl/wiki-types/abstracts.txt.gz)
