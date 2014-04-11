@@ -27,6 +27,12 @@ classify the articles, that belong to the respective categories.
 * [Filtered SD mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/SD_umbel_wiki_cyc_filtered.csv)
 * [SD mapping converted to common format](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/sd_categories_to_cyc.csv)
 
+Conversion from Umbel to Cyc:
+```bash
+category-mapping$ utils/convert_umbel_mappings_to_cyc.rb -f wikipediaCategories.n3 -m manual_umbel_wiki_cyc.csv -e missing.csv [-p port] [-h host]
+```
+
+
 Filtering of the data:
 ```bash
 category-mapping$ ./utils/filter_sd_mapping.rb -f mapping.csv -o filtered_mapping.csv
