@@ -320,11 +320,11 @@ abstracts for the articles, that don't contain any template-related data. That's
 
 As a definition, the first sentence usually indicates the type of an entity, e.g.:
 
-* Michael Joseph Jackson (August 29, 1958 – June 25, 2009) was an American **singer-songwriter**,   
+* *Michael Joseph Jackson* (August 29, 1958 – June 25, 2009) was an American **singer-songwriter**,   
   **actor**, and **businessman**. 
-* In a zoological context, a spine is a hard, needle-like **anatomical structure**.
-* Audi AG is a German **automobile manufacturer** that designs, engineers, manufactures and distributes 
+* In a zoological context, a *spine* is a hard, needle-like **anatomical structure**.
+* *Audi AG* is a German **automobile manufacturer** that designs, engineers, manufactures and distributes 
   automobiles. 
-* Neuroscience is the **scientific study** of the nervous system.
+* *Neuroscience* is the **scientific study** of the nervous system.
 
 That information may be used to identify the Umbel concept that classifies the entity in question.
