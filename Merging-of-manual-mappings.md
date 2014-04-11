@@ -27,6 +27,16 @@ classify the articles, that belong to the respective categories.
 * [Filtered SD mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/SD_umbel_wiki_cyc_filtered.csv)
 * [SD mapping converted to common format](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/sd_categories_to_cyc.csv)
 
+Filtering of the data:
+```bash
+category-mapping$ ./utils/filter_sd_mapping.rb -f mapping.csv -o filtered_mapping.csv
+```
+
+Conversion of the data to common format:
+```bash
+category-mapping$ ./utils/convert_sd_mapping.rb -f mapping.csv -o converted_mapping.csv
+```
+
 Count: 1388
 
 ## A. Pohl mapping
