@@ -1,7 +1,7 @@
 ## Cross-validation of SD and A. Pohl mappings
 
 [Intersection](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/intersection_categories_to_cyc.csv) (category-wise) of these manual mappings gives 887 entries. 
-109 among them were [inconsistent](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/conflicts_category_wise.csv). These conflicts were [resolved manually](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/conflicts_resolution.csv). 
+109 among them were [inconsistent](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/conflicts_category_wise.csv) (conflicting entries are in-lined below). These conflicts were [resolved manually](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/conflicts_resolution.csv). 
 
 A. Pohl mapping [missed 501 mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/missing_in_apohl.csv) from SD. These mappings [were reviewed](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/missing_in_apohl_reviewed.csv). 
 
