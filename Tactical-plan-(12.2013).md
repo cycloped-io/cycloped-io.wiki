@@ -13,8 +13,6 @@
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
 | | `identify-lists` | [Identify Wikipedia list pages](/structureddynamics/wikipedia-umbel/issues/46) | List of list pages in Wikiepdia |
-| | `map-lists` | [Map list pages to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/47) | Wikipedia list page to concept mapping |
-| | `assign-lists` | [Assign list-based Umbel concept](/structureddynamics/wikipedia-umbel/issues/48) | Wikipedia articles with assigned concepts (via lists) |
 | | `identify-disambig` | [Identify Wikipedia disambiguation pages](/structureddynamics/wikipedia-umbel/issues/49) | List of disambiguation pages in Wikipedia |
 
 ## Ready for a review
@@ -72,6 +70,8 @@
 | | `infobox-mapping` | [Review and mapping of infoboxes to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/43) | direct mapping of infoboxes that will be used in article classification |
 | | `infobox-assign` | [Assign infobox-based concepts to articles](/structureddynamics/wikipedia-umbel/issues/44) | Articles with Umbel concepts assigned (via infoboxes)
 | | `dbpedia-mapping` | [Review and mapping of DBpedia types to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/45) | direct mapping of DBpedia types to Umbel concepts |
+| | `map-lists` | [Map list pages to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/47) | Wikipedia list page to concept mapping |
+| | `assign-lists` | [Assign list-based Umbel concept](/structureddynamics/wikipedia-umbel/issues/48) | Wikipedia articles with assigned concepts (via lists) |
 | | `text-classifier` | Train a text classifier for SuperTypes | Text-only classification for articles | 
 | | `assign-super-type` | Assign SuperType for poorly-developed articles | Extended coverage of classification |
 | | `super-type-resolution` | Select specific reference concepts for poorly-developed articles | Improved depth of classification |
