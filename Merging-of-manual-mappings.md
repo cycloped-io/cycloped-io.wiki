@@ -24,6 +24,8 @@ Therefore there are mappings to Wikipedia categories, that are non-conceptual
 (i.e. topic categories, like car). They were removed from the mapping since they are not used to
 classify the articles, that belong to the respective categories.
 
+
+* [SD mapping converted to Cyc](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/manual_umbel_wiki_cyc.csv)
 * [Filtered SD mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/SD_umbel_wiki_cyc_filtered.csv)
 * [SD mapping converted to common format](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/sd_categories_to_cyc.csv)
 
