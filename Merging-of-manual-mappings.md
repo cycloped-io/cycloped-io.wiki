@@ -44,4 +44,4 @@ Count: 2140
 
 ## Cross validation
 
-Cross validation is discussed on separate [page containing merging results](manual-mapping-results-2014).
+Cross validation results are discussed on separate [page containing merging results](manual-mapping-results-2014).
