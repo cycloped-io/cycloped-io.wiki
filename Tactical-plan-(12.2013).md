@@ -29,13 +29,14 @@
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
 | [3](/structureddynamics/wikipedia-umbel/issues/3) | `dbpedia-load` | [Processing DBpedia data](/structureddynamics/wikipedia-umbel/issues/3) | some important data that are not extracted by WM |
+| [21](/structureddynamics/wikipedia-umbel/issues/21) | `combine-category-mappings` | [Combine Wikipedia category-to-Umbel concept mapping from SD and A. Pohl](/structureddynamics/wikipedia-umbel/issues/21) | category-to-concept mapping|
+
 
 
 ## Prepared for a review
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
-| | `combine-category-mappings` | [Combine Wikipedia category-to-Umbel concept mapping from SD and A. Pohl](/structureddynamics/wikipedia-umbel/issues/21) | category-to-concept mapping|
 | | `review-cyc-umbel` | [Review missing concepts in Cyc that are present in Umbel](/structureddynamics/wikipedia-umbel/issues/22) | list of Umbel concepts that should be transfered to Cyc |
 | | `assign-categories` | [Assign Umbel concept to Wikipedia article based on `combine-mappings` and `indentify-parent`](/structureddynamics/wikipedia-umbel/issues/26) | Wikipedia articles with assigned Umbel concepts | 
 | | `local-mapping` | [Automatically assign Wikipedia categories to Umbel concepts with local heuristics](/structureddynamics/wikipedia-umbel/issues/20) | Extend coverage of manual mapping |
