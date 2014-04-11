@@ -17,17 +17,25 @@ between current version of Cyc and Umbel. The problem stems from the fact, that 
 Umbel uses only English names as identifiers of Cyc concepts, why external IDs should have been used.
 That's why we have to first [establish mappings between Cyc and Umbel](Mapping-between-Cyc-and-Umbel).
 
-
-
 # SD mapping
 
-This mapping uses relations "correspondsTo", which is not equivalent of "sameAs". Therefore mappings to Wikipedia categories, that are not in plural, were omitted - left 1356 mappings.
+This mapping uses "correspondsTo" predicate, which is not equivalent of "sameAs". 
+Therefore there are mappings to Wikipedia categories, that are non-conceptual 
+(i.e. topic categories, like car). They were removed from the mapping since they are not used to
+classify the articles, that belong to the respective categories.
 
-https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/SD_umbel_wiki_cyc_filtered.csv
+[Filtered SD mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/SD_umbel_wiki_cyc_filtered.csv)
 
 # A. Pohl mapping
 
-https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/wikipedia_category_cyc_mapping.csv
+APohl mapping establishes correspondence between Wikipedia categories and Cyc collections. 
+In some cases the correspondence is not strict, since a category may be mapped to a more
+general concept. The rational is that we wish to assign the type (i.e. Cyc/Umbel concept) to the
+articles in that category and providing a more general type, if the exact type is missing seems to
+be a sound idea. Still, if we wish to create a mapping via "sameAs" OWL predicate, such mappings should
+be ommited.
+
+[APohl mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/wikipedia_category_cyc_mapping.csv)
 
 Count: 2028
 
