@@ -5,6 +5,7 @@
 * [[classification approaches]]
 * [[Wikipedia categories]]
 * [[Wikipedia articles]]
+* [[Umbel/Cyc mapping]]
 * [[new ideas]]
 * [[validation]]
 * [[results from 2012]]
