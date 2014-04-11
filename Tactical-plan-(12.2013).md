@@ -6,19 +6,12 @@
 | | `compound-categories` | [Post-process compound categories](/structureddynamics/wikipedia-umbel/issues/30) | More specific classification for a large part of the articles | 
 | | `review-categories` | [Inspect categories and articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
 | | `pattern-classification` | [Use patterns to classify articles](/structureddynamics/wikipedia-umbel/issues/57) | Extended coverage of the mapping |
-| | `identify-category-parent` | [Identify parent **semantic** Wikipedia categries](/structureddynamics/wikipedia-umbel/issues/24) | Too specific Wikipedia categories mapped to Umbel concepts |
 
 
 ## Current tasks - February/March
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
-| | `sentence-disambiguate` | [Disambiguation of expressions identified in `sentence-parse` against Umbel concepts](/structureddynamics/wikipedia-umbel/issues/31) | Wikipedia articles with assigned Umbel concepts (via first sent.) |
-| | `review-sentence` | [Review mapping of sentence heads to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/32) | Identification of popular heads that were not mapped | 
-| | `map-missing-sentence` | [Map most popular sentence heads to Umbel types](/structureddynamics/wikipedia-umbel/issues/33) | Extend coverage of `sentence-disambiguate` | 
-| | `infobox-mapping` | [Review and mapping of infoboxes to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/43) | direct mapping of infoboxes that will be used in article classification |
-| | `infobox-assign` | [Assign infobox-based concepts to articles](/structureddynamics/wikipedia-umbel/issues/44) | Articles with Umbel concepts assigned (via infoboxes)
-| | `dbpedia-mapping` | [Review and mapping of DBpedia types to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/45) | direct mapping of DBpedia types to Umbel concepts |
 | | `identify-lists` | [Identify Wikipedia list pages](/structureddynamics/wikipedia-umbel/issues/46) | List of list pages in Wikiepdia |
 | | `map-lists` | [Map list pages to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/47) | Wikipedia list page to concept mapping |
 | | `assign-lists` | [Assign list-based Umbel concept](/structureddynamics/wikipedia-umbel/issues/48) | Wikipedia articles with assigned concepts (via lists) |
@@ -42,6 +35,8 @@
 | | `local-mapping` | [Automatically assign Wikipedia categories to Umbel concepts with local heuristics](/structureddynamics/wikipedia-umbel/issues/20) | Extend coverage of manual mapping |
 | | `sentence-parse` | [Parsing of first sentences in Wikipedia articles](/structureddynamics/wikipedia-umbel/issues/5) | first sentences with most probable category names identified |
 | | `fix-plural-singular` | [Fix plural/singular category name head assignment](/structureddynamics/wikipedia-umbel/issues/29) | Extended coverage of the mapping | 
+| | `identify-category-parent` | [Identify parent **semantic** Wikipedia categries](/structureddynamics/wikipedia-umbel/issues/24) | Too specific Wikipedia categories mapped to Umbel concepts |
+
 
 ## Done
 
@@ -71,6 +66,12 @@
 | | `semi-validation` | Validation of the results obtained in `conflict-resolution` | precision/recall metrics of the results |
 | | `semi-final-stats` | Compute coverage and precision statistics and error analysis for the mapping effort | Progress report |
 | **May** | | | |
+| | `sentence-disambiguate` | [Disambiguation of expressions identified in `sentence-parse` against Umbel concepts](/structureddynamics/wikipedia-umbel/issues/31) | Wikipedia articles with assigned Umbel concepts (via first sent.) |
+| | `review-sentence` | [Review mapping of sentence heads to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/32) | Identification of popular heads that were not mapped | 
+| | `map-missing-sentence` | [Map most popular sentence heads to Umbel types](/structureddynamics/wikipedia-umbel/issues/33) | Extend coverage of `sentence-disambiguate` | 
+| | `infobox-mapping` | [Review and mapping of infoboxes to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/43) | direct mapping of infoboxes that will be used in article classification |
+| | `infobox-assign` | [Assign infobox-based concepts to articles](/structureddynamics/wikipedia-umbel/issues/44) | Articles with Umbel concepts assigned (via infoboxes)
+| | `dbpedia-mapping` | [Review and mapping of DBpedia types to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/45) | direct mapping of DBpedia types to Umbel concepts |
 | | `text-classifier` | Train a text classifier for SuperTypes | Text-only classification for articles | 
 | | `assign-super-type` | Assign SuperType for poorly-developed articles | Extended coverage of classification |
 | | `super-type-resolution` | Select specific reference concepts for poorly-developed articles | Improved depth of classification |
