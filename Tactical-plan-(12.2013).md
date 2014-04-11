@@ -2,7 +2,7 @@
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
-| | `map-missing-categories` | [Manualy/semi-automatically map missing Wikipedia categories](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
+| | `map-missing-categories` | [Apply global heuristics](/structureddynamics/wikipedia-umbel/issues/27) | Coverage of article mapping extended |
 | | `compound-categories` | [Post-process compound categories](/structureddynamics/wikipedia-umbel/issues/30) | More specific classification for a large part of the articles | 
 | | `review-categories` | [Inspect categories and articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
 | | `pattern-classification` | [Use patterns to classify articles](/structureddynamics/wikipedia-umbel/issues/57) | Extended coverage of the mapping |
