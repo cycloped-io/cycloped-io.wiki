@@ -43,7 +43,7 @@ Count: 2028
 
 ## Cross-validation of SD and A. Pohl mappings
 
-Intersection (category-wise) of these manual mappings gives 765 entries. 66 among them are inconsistent:
+Intersection (Cyc concept-wise) of these manual mappings gives 765 entries. 66 among them are inconsistent:
 
 | Cyc ID | Cyc name | SD | A.Pohl |
 | --- | --- | --- | --- |
