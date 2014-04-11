@@ -8,7 +8,7 @@ In order to achieve the above goal, the Wikipedia data has to be properly proces
 * [[Wikipedia dumps]]
 * [Wikipedia Miner](http://wikipedia-miner.cms.waikato.ac.nz)
 * [DBpedia extraction framework](/dbpedia/dbpedia)
-* [YAGO extraction framework] - probably not available for public
+* YAGO extraction framework - probably not available for public
 * [Wikiprep](http://www.cs.technion.ac.il/~gabr/resources/code/wikiprep/)
 * [wmlib](https://pypi.python.org/pypi/mwlib)
 * [Wikidata](http://www.wikidata.org/wiki/Wikidata:Main_Page) (this does not allow for extraction, but stores the Wikipedia-relevant data in structured format)
