@@ -26,6 +26,8 @@ classify the articles, that belong to the respective categories.
 
 [Filtered SD mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/SD_umbel_wiki_cyc_filtered.csv)
 
+Count: 1356 
+
 # A. Pohl mapping
 
 APohl mapping establishes correspondence between Wikipedia categories and Cyc collections. 
@@ -39,9 +41,9 @@ be ommited.
 
 Count: 2028
 
-# Validation of SD and A. Pohl mappings
+## Cross-validation of SD and A. Pohl mappings
 
-Intersection of these manual mapping gives 765 entries. 66 among them are inconsistent:
+Intersection (category-wise) of these manual mappings gives 765 entries. 66 among them are inconsistent:
 
 | Cyc ID | Cyc name | SD | A.Pohl |
 | --- | --- | --- | --- |
