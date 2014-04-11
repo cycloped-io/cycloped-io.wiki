@@ -8,7 +8,7 @@
 | | `pattern-classification` | [Use patterns to classify articles](/structureddynamics/wikipedia-umbel/issues/57) | Extended coverage of the mapping |
 
 
-## Current tasks - February/March
+## Current tasks - April
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
