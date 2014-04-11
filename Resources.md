@@ -10,6 +10,12 @@ The primary file is "pages-articles.xml.bz2"
 
 e.g. http://dumps.wikimedia.org/enwiki/20131001/enwiki-20131001-pages-articles.xml.bz2
 
+### DBpedia
+
+* [dumps](http://wiki.dbpedia.org/Downloads39)
+* [ontology](http://mappings.dbpedia.org/index.php/Main_Page)
+* [SPARQL endpoint](http://dbpedia.org/sparql)
+
 ### Cyc - DBpedia ontology mapping
 
 * from sw.opencyc.org 
