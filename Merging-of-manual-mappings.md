@@ -10,7 +10,12 @@ any manually created resources with automatically created resources, so in the l
 they should only be kept for reference. Still at present they are used to create the category-based 
 type assignment for the Wikipedia articles.
 
+## Cyc to Umbel mapping
 
+Although these mappings are very close to each other, the problem is that there is no definitive mapping 
+between current version of Cyc and Umbel. The problem stems from the fact, that although based on Cyc,
+Umbel uses only English names as identifiers of Cyc concepts, why external IDs should have been used.
+That's why we have to first [establish mappings between Cyc and Umbel](Mapping-between-Cyc-and-Umbel).
 
 ## OpenCyc
 
