@@ -261,11 +261,11 @@ So the we had to rebuild the mapping between Cyc and Umbel
 
 Based on the mapping between Cyc and Umbel we were able to convert both mappings into 
 one format and [combine the results](merging of manual mappings). 
-The resulting mapping serves as a [manual reference 
-mapping](Manual mapping results 2014) between Wikipedia categories and Cyc concepts.
+SD mapping [turned out](Manual mapping results 2014) to be largely a subset of A. Pohl 
+mapping. There were also some conflicts detected and resolved. 
+The [resulting mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/manual_reference_mapping.csv) serves as a manual reference mapping between Wikipedia 
+categories and Cyc concepts.
 
-SD mapping turned out to be largely a subset of A. Pohl mapping. There were also some conflicts 
-detected and resolved. [Download the final manual mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/manual_reference_mapping.csv)
 
 #### Automatic mapping
 
