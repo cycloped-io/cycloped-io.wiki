@@ -1,4 +1,18 @@
-# OpenCyc
+## Introduction
+
+As a result of previous research efforts Structured Dynamics and Aleksander Pohl constructed manual mapping between:
+* Wikipedia categories and Umbel concepts (SD)
+* Wikipedia categories and Cyc concepts (APonl)
+
+These mappings are used to validate the results of automatic mapping between Wikipedia categories
+and Umbel types. They can also serve as an additional source of mappings, but the aim is to replace
+any manually created resources with automatically created resources, so in the long perspective 
+they should only be kept for reference. Still at present they are used to create the category-based 
+type assignment for the Wikipedia articles.
+
+
+
+## OpenCyc
 
 http://sw.opencyc.org/downloads/opencyc_owl_downloads_v4/opencyc-latest.owl.gz
 
