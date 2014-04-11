@@ -1,4 +1,4 @@
-# Automatic mapping based on Umbel name and label
+## Automatic mapping based on Umbel name and label
 
 `category-mapping$ ruby utils/compare_with_cyc.rb -f names.csv -m mapping.csv -e missing.csv -a ambiguous.csv`
 
@@ -16,7 +16,7 @@ Cyc mapping to Umbel 2008: 18455 - http://www.cyc.com/sites/default/files/downlo
 
 Added Umbel concepts in v. 1.04: 80 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/added_to_umbel.txt
 
-# Approach
+## Approach
 
 1. Apply Cyc mapping
 2. Apply Cyc mapping 2008
@@ -25,7 +25,7 @@ Added Umbel concepts in v. 1.04: 80 - https://github.com/structureddynamics/wiki
 4. Check Cyc 2008 ontology for the same name concepts
 5. Check if Umbel name was added in v. 1.04
 
-# Results
+## Results
 
 Mapped: 26072 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping.csv
 
@@ -33,7 +33,7 @@ Ambiguous: 24 - https://github.com/structureddynamics/wikipedia-umbel/blob/maste
 
 Missing: 195 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_missing.csv
 
-## Cyc to Umbel
+### Cyc to Umbel
 
 If one Cyc ID have more than one Umbel concept, then we choose:
 * not underscored
@@ -41,9 +41,9 @@ If one Cyc ID have more than one Umbel concept, then we choose:
 
 Cyc to Umbel: 25992 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/cyc_to_umbel_mapping.csv
 
-# Stats
+## Stats
 
-## Deleted Cyc ids after 2008: 28
+### Deleted Cyc ids after 2008: 28
 
 Table shows Umbel concepts with mapping to Cyc ids in file `opencyc-2008-06-10.owl`, that are invalid (deleted) in OpenCyc 4.0.
 
@@ -78,7 +78,7 @@ Table shows Umbel concepts with mapping to Cyc ids in file `opencyc-2008-06-10.o
 | StomachSecretionInhibitor | Mx4rvhWpQ5wpEbGdrcN5Y29ycA |
 | WoodCraft | Mx4rwIH3I5wpEbGdrcN5Y29ycA |
 
-## Different automatic mapping to Cyc mapping: 10
+### Different automatic mapping to Cyc mapping: 10
 
 Table shows Umbel concepts with assigned Cyc terms by automatic mapping, that differ to mapping from OpenCyc. Cyc mapping is applied in result file.
 
@@ -97,7 +97,7 @@ Some differences can refer to concepts connected with `rewriteOf` relation (dire
 | TCP_packet | [:TransportLayerProtocolFn, :TransmissionControlProtocol] | Packet-TCP |
 | Tea | [:StuffFn, [:LeafFn, :TeaPlant]] | Tea-Beverage |
 
-## Cyc concepts (from 2008 too) with the same name as Umbel concept, but with different mapping
+### Cyc concepts (from 2008 too) with the same name as Umbel concept, but with different mapping
 
 I tried to find Cyc concepts with the same name as Umbel concepts in `opencyc-2008-06-10.owl`, that its Cyc ids are different to our mapping.
 
@@ -129,7 +129,7 @@ Table shows Umbel concepts with our mapping and mapping found in `opencyc-2008-0
 | ProtectiveCovering | Mx4rv9GQZJwpEbGdrcN5Y29ycA (Cover-Protector) | Mx4rvVkJRJwpEbGdrcN5Y29ycA |  (deleted) |
 | WoodCraft | Mx4rvp6_g5wpEbGdrcN5Y29ycA (Woodworking) | Mx4rwIH3I5wpEbGdrcN5Y29ycA |  (deleted) |
 
-## Cyc concepts (from 2008 too) with the same name as Umbel concept
+### Cyc concepts (from 2008 too) with the same name as Umbel concept
 
 It is the same analysis as above, but among our ambiguous and missing mappings.
 
@@ -159,7 +159,7 @@ It is the same analysis as above, but among our ambiguous and missing mappings.
 | Proteus_Genus | Mx4rvYScMpwpEbGdrcN5Y29ycA | Proteus-BacteriumGenus |
 | Providencia_Genus | Mx4rvqSIo5wpEbGdrcN5Y29ycA | Providencia |
 
-## Mappings to the same Cyc id
+### Mappings to the same Cyc id
 
 Tables shows pairs of Umbel concepts that have mapping to the same Cyc term. 
 
@@ -235,7 +235,7 @@ Tables shows pairs of Umbel concepts that have mapping to the same Cyc term.
 | Triploid | TriploidOrganism | TriploidOrganism | Mx4rzYVdynS6EdaAAACgyZzFrg |
 | **YellowFever_Virus** | **YellowFeverVirus** | YellowFeverVirus | Mx4rwQfSV5wpEbGdrcN5Y29ycA |
 
-## Changed Cyc names that both exists in Umbel
+### Changed Cyc names that both exists in Umbel
 
 Table shows Cyc term names, that was changed across OpenCyc versions (have the same Cyc id) and both are present in Umbel ontology.
 
@@ -293,6 +293,6 @@ Table shows Cyc term names, that was changed across OpenCyc versions (have the s
 | Triploid | TriploidOrganism |
 | YellowFever_Virus | YellowFeverVirus |
 
-# Proposed works
+## Proposed works
 
 Check parents after mapping. It will increase number of ambiguous mappings.
