@@ -300,10 +300,10 @@ features:
 * article may include one or more **templates** used to display reference data in standard way (e.g. 
   references to books)
 * special type of templates - **infoboxes** - are used to describe objects in semi-structured manner,
-  e.g. by providing the date of birth of person as a row in an infobox table.
+  e.g. by providing the date of birth of a person as a row in an infobox table.
 
-However, there are many exception, especially with respect to the first sentence:
-* there are **list pages** that only list articles that share some type
+However, there are many exceptions, especially with respect to the first sentence:
+* there are **list pages** that only list articles that share a type
 * there are **disambiguation pages** that list objects that share the same name
 * there are **redirect pages** that redirect to canonical name of the object
 * there are **index of and set index** pages, which role is similar to that of categories
@@ -312,8 +312,19 @@ However, there are many exception, especially with respect to the first sentence
 
 ### First sentence
 
-Although it seems that extraction of the first sentence should be fairly straight-forward, the 
+Although it seems that extraction of the first sentences should be fairly straight-forward, the 
 truth is the opposite. Since infobox templates are usually placed at the beginning of the articles,
 one has to parse the templates in order to find the first sentence. Luckily, [DBpedia provides](http://wiki.dbpedia.org/Downloads39#short-abstracts) 
 abstracts for the articles, that don't contain any template-related data. That's why we 
-[use these abstract](first-sentence-parsing) to extract the first sentence of the articles.
+[use these abstracts](first-sentence-parsing) to extract the first sentence of the articles.
+
+As a definition, the first sentence usually indicates the type of an entity, e.g.:
+
+* Michael Joseph Jackson (August 29, 1958 – June 25, 2009) was an American **singer-songwriter**,   
+  **actor**, and **businessman**. 
+* In a zoological context, a spine is a hard, needle-like **anatomical structure**.
+* Audi AG is a German **automobile manufacturer** that designs, engineers, manufactures and distributes 
+  automobiles. 
+* Neuroscience is the **scientific study** of the nervous system.
+
+That information may be used to identify the Umbel concept that classifies the entity in question.
