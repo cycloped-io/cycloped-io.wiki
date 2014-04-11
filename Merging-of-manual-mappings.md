@@ -17,7 +17,7 @@ between current version of Cyc and Umbel. The problem stems from the fact, that 
 Umbel uses only English names as identifiers of Cyc concepts, why external IDs should have been used.
 That's why we have to first [establish mappings between Cyc and Umbel](Umbel-to-Cyc-mapping).
 
-# SD mapping
+## SD mapping
 
 This mapping uses "correspondsTo" predicate, which is not equivalent of "sameAs". 
 Therefore there are mappings to Wikipedia categories, that are non-conceptual 
@@ -29,7 +29,7 @@ classify the articles, that belong to the respective categories.
 
 Count: 1388
 
-# A. Pohl mapping
+## A. Pohl mapping
 
 APohl mapping establishes correspondence between Wikipedia categories and Cyc collections. 
 In some cases the correspondence is not strict, since a category may be mapped to a more
