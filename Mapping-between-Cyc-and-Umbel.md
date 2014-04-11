@@ -4,9 +4,11 @@ We use [OpenCyc v.4](http://sw.opencyc.org/downloads/opencyc_owl_downloads_v4/op
 [Umbel v.1.0.5]()
 
 Problems: some Cyc mappings on the semantic web endpoin (sw.opencyc.org) end with and
-underscore '_' e.g. [a](http://sw.opencyc.org/concept/Mx8Ngh4rwBtg95wpEbGdrcN5Y29ycB4rwUOJDJwpEbGdrcN5Y29ycA), which is a bug.
+underscore '_' e.g. [sexist](http://sw.opencyc.org/concept/Mx8Ngh4rwBtg95wpEbGdrcN5Y29ycB4rwUOJDJwpEbGdrcN5Y29ycA), which is a bug on the OpenCyc side.
 
 ## Errors
+
+**Description needed!**
 
 | Cyc | Umbel | ? |
 |-----|-------|---|
@@ -14,6 +16,8 @@ underscore '_' e.g. [a](http://sw.opencyc.org/concept/Mx8Ngh4rwBtg95wpEbGdrcN5Y2
 | SportsCompetition | SportsCompetition | OK |
 
 ## Needs review?
+
+**Description needed!**
 
 | Cyc | Umbel | Existing Cyc term with the same name as Umbel | Existing Umbel term with the same name as Cyc |
 |---|---|---|---|
