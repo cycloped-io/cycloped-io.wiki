@@ -42,16 +42,6 @@ be ommited.
 
 Count: 2140
 
-## Cross-validation of SD and A. Pohl mappings
+## Cross validation
 
-[Intersection](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/intersection_categories_to_cyc.csv) (category-wise) of these manual mappings gives 887 entries. 
-109 among them were [inconsistent](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/conflicts_category_wise.csv). These conflicts were [resolved manually](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/conflicts_resolution.csv). 
-
-A. Pohl mapping [missed 501 mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/missing_in_apohl.csv) from SD. These mappings [were reviewed](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/missing_in_apohl_reviewed.csv). 
-
-SD mapping [missed 1253 mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/missing_in_sd.csv) from A. Pohl mapping. 
-
-All these results were merged into one file yielding [2572 mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/manual_reference_mapping.csv), which are used 
-as reference mapping. They are used to measure the performance of the automatic mapping and
-serve as supplementary mapping information.
-
+Cross validation is discussed on separate [page containing merging results].
