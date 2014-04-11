@@ -49,3 +49,7 @@ only consumes the second file)
 
 * [names of articles](http://klon.wzks.uj.edu.pl/wiki-types/resources.txt.gz)
 * [abstracts of articles](http://klon.wzks.uj.edu.pl/wiki-types/abstracts.txt.gz)
+
+## Wikipedia Categories - Cyc/Umbel concpts
+
+* [merged manual mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/manual_reference_mapping.csv) - Wikipedia Categories - Cyc concepts
