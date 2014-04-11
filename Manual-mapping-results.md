@@ -8,7 +8,7 @@ A. Pohl mapping [missed 501 mappings](https://github.com/structureddynamics/wiki
 SD mapping [missed 1253 mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/missing_in_sd.csv) from A. Pohl mapping. 
 
 All these results were merged into one file yielding [2572 mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/manual_reference_mapping.csv), which are used 
-as reference mapping. They are used to measure the performance of the automatic mapping and
+as a reference mapping. They are used to measure the performance of the automatic mapping and
 serve as supplementary mapping information.
 
 ## Conflicts between SD and A. Pohl mappings category-wise
