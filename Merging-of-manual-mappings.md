@@ -38,7 +38,7 @@ Filtering of the data:
 category-mapping$ ./utils/filter_sd_mapping.rb -f mapping.csv -o filtered_mapping.csv
 ```
 
-Conversion of the data to common format:
+Conversion of the data to [[common mapping format]]:
 ```bash
 category-mapping$ ./utils/convert_sd_mapping.rb -f mapping.csv -o converted_mapping.csv
 ```
