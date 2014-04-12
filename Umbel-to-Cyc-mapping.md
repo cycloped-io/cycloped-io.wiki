@@ -28,6 +28,8 @@ We use other resources to improve results. The first one is OpenCyc version from
 
 `category-mapping$ ruby utils/cyc_umbel/analyse_automatic_mapping.rb`
 
+Also potential problems are identified and showed below.
+
 ### Used resources
 
 Cyc mapping to Umbel: 18470 - http://www.cyc.com/sites/default/files/downloads/opencyc-latest.owl.gz
@@ -52,7 +54,7 @@ If one Cyc ID have more than one Umbel concept, then we choose:
 
 Cyc to Umbel: 25992 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/cyc_to_umbel_mapping.csv
 
-## Stats
+## Identified potential problems
 
 ### Deleted Cyc ids after 2008: 28
 
