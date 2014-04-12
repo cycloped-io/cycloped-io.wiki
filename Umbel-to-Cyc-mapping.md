@@ -1,25 +1,23 @@
+We use Cyc knowledge and engine in algorithms, so the final step is to map Cyc concpets to Umbel.
+
 ## Automatic mapping based on Umbel name and label
+
+Umbel ontology is based on Cyc. Most of the concept names are the same, so string matching is usually enough. Another used resource is label of Umbel concept. 
+
+We use [OpenCyc v.4](http://sw.opencyc.org/downloads/opencyc_owl_downloads_v4/opencyc-latest.owl.gz) and 
+[Umbel v.1.05](https://github.com/structureddynamics/UMBEL/releases/tag/version-1.05).
 
 `category-mapping$ ruby utils/compare_with_cyc.rb -f names.csv -m mapping.csv -e missing.csv -a ambiguous.csv`
 
 Mapped: 25875
 
-Ambiguous: 123
-
 Missing: 293
 
-***
+Ambiguous: 123
 
-Cyc mapping to Umbel: 18470 - http://www.cyc.com/sites/default/files/downloads/opencyc-latest.owl.gz
+## Improve results and identify problems
 
-Cyc mapping to Umbel 2008: 18455 - http://www.cyc.com/sites/default/files/downloads/opencyc-2008-06-10.owl.gz
-
-Added Umbel concepts in v. 1.04: 80 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/added_to_umbel.txt
-
-## Approach
-
-We use [OpenCyc v.4](http://sw.opencyc.org/downloads/opencyc_owl_downloads_v4/opencyc-latest.owl.gz) and 
-[Umbel v.1.05](https://github.com/structureddynamics/UMBEL/releases/tag/version-1.05).
+We use other resources to improve results. The first one is OpenCyc version from 2008. It can be used to determine Umbel concepts, that were removed or changed names. The other resource is list of Umbel concepts in Umbel version 1.04, that may lack in Cyc.
 
 1. Apply Cyc mapping
 2. Apply Cyc mapping 2008
@@ -27,6 +25,14 @@ We use [OpenCyc v.4](http://sw.opencyc.org/downloads/opencyc_owl_downloads_v4/op
 3. Automatic mapping
 4. Check Cyc 2008 ontology for the same name concepts
 5. Check if Umbel name was added in v. 1.04
+
+### Used resources
+
+Cyc mapping to Umbel: 18470 - http://www.cyc.com/sites/default/files/downloads/opencyc-latest.owl.gz
+
+Cyc mapping to Umbel 2008: 18455 - http://www.cyc.com/sites/default/files/downloads/opencyc-2008-06-10.owl.gz
+
+Added Umbel concepts in v. 1.04: 80 - https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/added_to_umbel.txt
 
 ## Results
 
