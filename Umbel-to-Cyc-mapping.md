@@ -7,7 +7,7 @@ Umbel ontology is based on Cyc. Most of the concept names are the same, so strin
 We use [OpenCyc v.4](http://sw.opencyc.org/downloads/opencyc_owl_downloads_v4/opencyc-latest.owl.gz) and 
 [Umbel v.1.05](https://github.com/structureddynamics/UMBEL/releases/tag/version-1.05).
 
-`category-mapping$ ruby utils/compare_with_cyc.rb -f names.csv -m mapping.csv -e missing.csv -a ambiguous.csv`
+`category-mapping$ ruby utils/cyc_umbel/compare_with_cyc.rb -f names.csv -m mapping.csv -e missing.csv -a ambiguous.csv`
 
 Mapped: 25875
 
@@ -25,6 +25,8 @@ We use other resources to improve results. The first one is OpenCyc version from
 3. Automatic mapping
 4. Check Cyc 2008 ontology for the same name concepts
 5. Check if Umbel name was added in v. 1.04
+
+`category-mapping$ ruby utils/cyc_umbel/analyse_automatic_mapping.rb`
 
 ### Used resources
 
