@@ -296,12 +296,19 @@ Table shows Cyc term names, that was changed across OpenCyc versions (have the s
 
 ### OpenCyc 4.0 mappings to Umbel conflicts
 
-Cyc terms, that map to the same Umbel concept:
+#### Links to Umbel
+
+Problems: some Cyc mappings on the semantic web endpoint (sw.opencyc.org) end with and
+underscore '_' e.g. [sexist](http://sw.opencyc.org/concept/Mx8Ngh4rwBtg95wpEbGdrcN5Y29ycB4rwUOJDJwpEbGdrcN5Y29ycA), which is a bug on the OpenCyc side.
+
+#### Cyc terms, that map to the same Umbel concept
 
 | Cyc | Umbel | Decision |
 |-----|-------|---|
 | SportSeason | SportsCompetition | Cyc SportSeason should map to Umbel SportSeason |
 | SportsCompetition | SportsCompetition | It is ok |
+
+#### Probably wrong mapped
 
 There are some Cyc terms, that map to Umbel concepts, however exist another Umbel concept with the same name as Cyc term and vice versa.
 
