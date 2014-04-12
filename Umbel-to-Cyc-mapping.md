@@ -18,6 +18,9 @@ Added Umbel concepts in v. 1.04: 80 - https://github.com/structureddynamics/wiki
 
 ## Approach
 
+We use [OpenCyc v.4](http://sw.opencyc.org/downloads/opencyc_owl_downloads_v4/opencyc-latest.owl.gz) and 
+[Umbel v.1.05](https://github.com/structureddynamics/UMBEL/releases/tag/version-1.05).
+
 1. Apply Cyc mapping
 2. Apply Cyc mapping 2008
   * if Cyc id is not valid currently then it means that concept was deleted
