@@ -110,6 +110,8 @@ Some differences can refer to concepts connected with `rewriteOf` relation (dire
 | TCP_packet | [:TransportLayerProtocolFn, :TransmissionControlProtocol] | Packet-TCP |
 | Tea | [:StuffFn, [:LeafFn, :TeaPlant]] | Tea-Beverage |
 
+Mike made a decision to accept automatic mapping versions, except Mushroom and Tea (parent is BiologicalLivingObject). 
+
 ### Cyc concepts (from 2008 too) with the same name as Umbel concept, but with different mapping
 
 I tried to find Cyc concepts with the same name as Umbel concepts in `opencyc-2008-06-10.owl`, that its Cyc ids are different to our mapping.
@@ -343,4 +345,4 @@ There are some Cyc terms, that map to Umbel concepts, however exist another Umbe
 
 ## Proposed works
 
-Check parents after mapping. It will increase number of ambiguous mappings.
+Check parents after mapping. It will increase number of ambiguous/missing mappings.
