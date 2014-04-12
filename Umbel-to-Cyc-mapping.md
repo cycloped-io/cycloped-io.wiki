@@ -17,7 +17,7 @@ Ambiguous: 123
 
 ## Improve results and identify problems
 
-We use other resources to improve results. The first one is OpenCyc version from 2008. It can be used to determine Umbel concepts, that were removed or changed names. The other resource is list of Umbel concepts added in Umbel version 1.04, that Cyc may lacks.
+We use other resources to improve results. The first one is OpenCyc version from 2008. It can be used to determine Umbel concepts, that were removed or their names were changed. The other resource is a list of Umbel concepts added in Umbel version 1.04, that Cyc may lacks.
 
 1. Apply Cyc mapping
 2. Apply Cyc mapping 2008
