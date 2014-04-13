@@ -7,13 +7,13 @@ Differences vs (2) (check [ticket](/structureddynamics/wikipedia-umbel/issues/51
 
 |  Categories                 | count | percent |
 |-----------------------------|------:|--------:|
-|  Total (non-administrative & plural head)                   | 644489 | 100.0%  |
-|  Unambig. mapped                                            | 104171 | 16.2%  |
-|  Not mapped (no name match)                                 | 49025 | 7.6%  |
-|  Not disambiguated (name match, no local disambiguation)    | 476551 | 73.9%  |
-|  Ambiguous (multiple results)                               | 14742 | 2.3%  |
-|  With instances (instance h. was employed)                  | 32964 | 5.1%  |
-|  With ambig. instances:                                     | 408 | 0.1%  |
+|  Total (non-administrative & plural head)                   | 616143 | 100.0%  |
+|  Unambig. mapped                                            | 97325 | 15.8%  |
+|  Not mapped (no name match)                                 | 46636 | 7.6%  |
+|  Not disambiguated (name match, no local disambiguation)    | 458302 | 74.4%  |
+|  Ambiguous (multiple results)                               | 13880 | 2.3%  |
+|  With instances (instance h. was employed)                  | 30344 | 4.9%  |
+|  With ambig. instances:                                     | 399 | 0.1%  |
 |  Unique disamb. cyc terms:                                  | 4192 | |
 |  Unique cyc terms:                                          | 9340 | |
 
