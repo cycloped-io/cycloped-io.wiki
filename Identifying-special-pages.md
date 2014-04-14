@@ -2,6 +2,8 @@ We identify special pages, e.g. lists, disambiguation pages, to count articles c
 
 ## Lists
 
+Task: [Identify Wikipedia list pages](https://github.com/structureddynamics/wikipedia-umbel/issues/46)
+
 We mark articles as lists when:
 * belong to categories with name matching `(^L|\bl)ists\b` 
 * its names match `(^L|\bl)ist of\b`
@@ -18,6 +20,8 @@ http://ceur-ws.org/Vol-1064/Paulheim_Extending_DBpedia.pdf claims to find 586k l
 * _Alexander Graham Bell_ is in category _Incomplete lists from June 2009_.
 
 ## Disambiguation pages
+
+Task: [Identify Wikipedia disambiguation pages](https://github.com/structureddynamics/wikipedia-umbel/issues/49)
 
 We mark articles as disambiguation pages when:
 * belong to category _All disambiguation pages_
