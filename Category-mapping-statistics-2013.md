@@ -99,9 +99,10 @@ Original mapping algorithm
 
 Article coverage (number of articles that will receive at least on type based on the mapping): 
 
-|  count | % (total) | % (excl. lists etc.) |
-|----------|----------:|---------------------:|
-| 3409903 | 79.7% | 83.3% |
+| disambiguation method | count | % (total) | % (excl. lists etc.) |
+|-----------------------|----------|----------:|---------------------:|
+| 1-supported           | 3409903  |     79.7% | 83.3% |
+
 
 Precision/recall of mapping
 
