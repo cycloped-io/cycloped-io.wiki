@@ -112,3 +112,4 @@ Precision/recall of mapping
 | 1-supported              | 96.2%     | 68.0%  | 79.7%     |
 | 1-supported, n-supported | 94.9%     | 70.5%  | 80.9%     |
 | all                      | 93.7%     | 84.1%  | 88.6%     |
+| all (close match)        | 98.2%     | 84.1%  | 90.6%     |
