@@ -6,7 +6,8 @@
 | | `compound-categories` | [Post-process compound categories](/structureddynamics/wikipedia-umbel/issues/30) | More specific classification for a large part of the articles | 
 | | `review-categories` | [Inspect categories and articles that lack Umbel concept assignment](/structureddynamics/wikipedia-umbel/issues/23) | Identification of Wikipedia categories that were not mapped to Umbel concepts | 
 | | `pattern-classification` | [Use patterns to classify articles](/structureddynamics/wikipedia-umbel/issues/57) | Extended coverage of the mapping |
-
+| | `dbpedia-mapping` | [Review and mapping of DBpedia types to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/45) | direct mapping of DBpedia types to Umbel concepts |
+| | `dbpedia-assign` | [Assign DBpedia types-based concepts to articles](/structureddynamics/wikipedia-umbel/issues/62) | Articles with Umbel concepts assigned (via DBpedia) |
 
 ## Current tasks - April
 
@@ -69,7 +70,6 @@
 | | `map-missing-sentence` | [Map most popular sentence heads to Umbel types](/structureddynamics/wikipedia-umbel/issues/33) | Extend coverage of `sentence-disambiguate` | 
 | | `infobox-mapping` | [Review and mapping of infoboxes to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/43) | direct mapping of infoboxes that will be used in article classification |
 | | `infobox-assign` | [Assign infobox-based concepts to articles](/structureddynamics/wikipedia-umbel/issues/44) | Articles with Umbel concepts assigned (via infoboxes)
-| | `dbpedia-mapping` | [Review and mapping of DBpedia types to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/45) | direct mapping of DBpedia types to Umbel concepts |
 | | `map-lists` | [Map list pages to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/47) | Wikipedia list page to concept mapping |
 | | `assign-lists` | [Assign list-based Umbel concept](/structureddynamics/wikipedia-umbel/issues/48) | Wikipedia articles with assigned concepts (via lists) |
 | | `text-classifier` | Train a text classifier for SuperTypes | Text-only classification for articles | 
@@ -84,7 +84,5 @@
 | | | Use cross-lingual data to identify prominent categories and mapping improvement | |
 | | | Use cross-lingual data to extend mapping coverage | |
 | | | parse stub-like categories | |
-| | `dbpedia-assign` | Assign DBpedia types-based concepts to articles | Articles with Umbel concepts assigned (via DBpedia) |
-
 
 
