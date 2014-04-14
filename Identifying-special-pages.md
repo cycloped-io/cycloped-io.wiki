@@ -18,3 +18,12 @@ http://ceur-ws.org/Vol-1064/Paulheim_Extending_DBpedia.pdf claims to find 586k l
 * _Alexander Graham Bell_ is in category _Incomplete lists from June 2009_.
 
 ## Disambiguation pages
+
+We mark articles as disambiguation pages when:
+* belong to category _All disambiguation pages_
+
+### Results
+
+Disambiguation pages from category "All disambiguation pages": 196648
+
+Disambiguation pages from other categories with "disambiguation pages" in name: 41
