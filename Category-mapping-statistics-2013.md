@@ -102,6 +102,7 @@ Article coverage (number of articles that will receive at least on type based on
 | disambiguation method | count | % (total) | % (excl. lists etc.) |
 |-----------------------|----------|----------:|---------------------:|
 | 1-supported           | 3409903  |     79.7% | 83.3% |
+| all                   | 3654219  |     83.7% | 87.4% |
 
 
 Precision/recall of mapping
