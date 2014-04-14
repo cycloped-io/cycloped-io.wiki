@@ -8,14 +8,15 @@ Differences vs (2) (check [ticket](/structureddynamics/wikipedia-umbel/issues/51
 |  Categories                 | count | percent |
 |-----------------------------|------:|--------:|
 |  Total (non-administrative & plural head)                   | 616143 | 100.0%  |
-|  Unambig. mapped                                            | 97325 | 15.8%  |
+|  Unambig. mapped                                            | 143961 | 23.4%  |
 |  Not mapped (no name match)                                 | 46636 | 7.6%  |
-|  Not disambiguated (name match, no local disambiguation)    | 458302 | 74.4%  |
+|  Not disambiguated (name match, no local disambiguation)    | 411666 | 66.8%  |
 |  Ambiguous (multiple results)                               | 13880 | 2.3%  |
 |  With instances (instance h. was employed)                  | 30344 | 4.9%  |
 |  With ambig. instances:                                     | 399 | 0.1%  |
 |  Unique disamb. cyc terms:                                  | 4192 | |
 |  Unique cyc terms:                                          | 9340 | |
+
 
 Article coverage (number of articles that will receive at least on type based on the mapping): 
 
@@ -38,9 +39,9 @@ Differences vs (1) (check [ticket](/structureddynamics/wikipedia-umbel/issues/40
 |  Categories                 | count | percent |
 |-----------------------------|------:|--------:|
 |  Total (non-administrative & plural head)                   | 627669 | 100.0%  |
-|  Unambig. mapped                                            | 88664 | 14.1%  |
+|  Unambig. mapped                                            | 133409 | 21.3%  |
 |  Not mapped (no name match)                                 | 44745 | 7.1%  |
-|  Not disambiguated (name match, no local disambiguation)    | 489340 | 78.0%  |
+|  Not disambiguated (name match, no local disambiguation)    | 444595 | 70.8%  |
 |  Ambiguous (multiple results)                               | 4920 | 0.8%  |
 |  With instances (instance h. was employed)                  | 27454 | 4.4%  |
 |  With ambig. instances:                                     | 111 | 0.0%  |
@@ -55,9 +56,9 @@ Original mapping algorithm
 | Categories         |  count |
 |--------------------|-------:|
 | Total (non-administrative & plural head)                | 583401 |
-| Unambiguously  mapped                                   | 62584 |
+| Unambiguously  mapped                                   | 102794 |
 | Not mapped (no name match)                              | 40210 |
-| Not disambiguated (name match, no local disambiguation) | 432244 |
+| Not disambiguated (name match, no local disambiguation) | 392034 |
 | Ambiguous (multiple results)                            | 48363 |
 | With instance heuristic                                 | 26574 |
 |  With ambiguous instance heuristic                      | 1135 |
@@ -84,12 +85,14 @@ Original mapping algorithm
 
 ### Aggregated results
 
-|  Categories                 | count | percent |
+
+
+|  Categories                 | count | percent ||  Categories                 | count | percent |
 |-----------------------------|------:|--------:|
 |  Total (non-administrative & plural head)                   | 616139 | 100.0%  |
-|  Unambig. mapped                                            | 106061 | 17.2%  |
+|  Unambig. mapped                                            | 152697 | 24.8%  |
 |  Not mapped (no name match)                                 | 46636 | 7.6%  |
-|  Not disambiguated (name match, no local disambiguation)    | 447858 | 72.7%  |
+|  Not disambiguated (name match, no local disambiguation)    | 401222 | 65.1%  |
 |  Ambiguous (multiple results)                               | 15584 | 2.5%  |
 |  With instances (instance h. was employed)                  | 40991 | 6.7%  |
 |  With ambig. instances:                                     | 1053 | 0.2%  |
