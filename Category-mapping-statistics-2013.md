@@ -105,8 +105,8 @@ Article coverage (number of articles that will receive at least on type based on
 
 Precision/recall of mapping
 
-| disambiguation method | precision | recall | f-measure |
-|-----------------------|----------:|-------:|----------:|
-| unique-supported      | 96.3%     | 68.8%  | 80.2%     |
-| multiple-supported    | 95.1%     | 74.3%  | 83.4%     |
-
+| disambiguation method    | precision | recall | f-measure |
+|--------------------------|----------:|-------:|----------:|
+| 1-supported              | 96.2%     | 68.0%  | 79.7%     |
+| 1-supported, n-supported | 94.9%     | 70.5%  | 80.9%     |
+| all                      | 93.7%     | 84.1%  | 88.6%     |
