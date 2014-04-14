@@ -87,7 +87,7 @@ Original mapping algorithm
 
 
 
-|  Categories                 | count | percent ||  Categories                 | count | percent |
+|  Categories                 | count | percent |
 |-----------------------------|------:|--------:|
 |  Total (non-administrative & plural head)                   | 616139 | 100.0%  |
 |  Unambig. mapped                                            | 152697 | 24.8%  |
