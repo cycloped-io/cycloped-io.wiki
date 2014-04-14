@@ -99,9 +99,9 @@ Original mapping algorithm
 
 Article coverage (number of articles that will receive at least on type based on the mapping): 
 
-|  | count | % (total) | % (excl. lists etc.) |
+|  count | % (total) | % (excl. lists etc.) |
 |----------|----------:|---------------------:|
-| Covered articles | 3409903 | 79.7% | 83.3% |
+| 3409903 | 79.7% | 83.3% |
 
 Category coverage (measured against manual mapping)
 
