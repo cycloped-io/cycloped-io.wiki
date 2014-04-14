@@ -103,9 +103,10 @@ Article coverage (number of articles that will receive at least on type based on
 |----------|----------:|---------------------:|
 | 3409903 | 79.7% | 83.3% |
 
-Category coverage (measured against manual mapping)
+Precision/recall of mapping
 
-| precision | recall | f-measure |
-|----------:|-------:|----------:|
-| 96.2%     | 68.8%  | 80.2%     |
+| disambiguation method | precision | recall | f-measure |
+|-----------------------|----------:|-------:|----------:|
+| unique-supported      | 96.3%     | 68.8%  | 80.2%     |
+| multiple-supported    | 95.1%     | 74.3%  | 83.4%     |
 
