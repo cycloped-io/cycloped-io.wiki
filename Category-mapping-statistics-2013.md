@@ -80,7 +80,21 @@ Original mapping algorithm
 | intersection AA and MSD                  |       | 1167  |
 | intersection AA and (MA or MSD)          |       | 2360  |
 
-## Automatic mapping with global heuristics
+## Automatic mapping with global heuristics (1)
+
+### Aggregated results
+
+|  Categories                 | count | percent |
+|-----------------------------|------:|--------:|
+|  Total (non-administrative & plural head)                   | 616139 | 100.0%  |
+|  Unambig. mapped                                            | 106061 | 17.2%  |
+|  Not mapped (no name match)                                 | 46636 | 7.6%  |
+|  Not disambiguated (name match, no local disambiguation)    | 447858 | 72.7%  |
+|  Ambiguous (multiple results)                               | 15584 | 2.5%  |
+|  With instances (instance h. was employed)                  | 40991 | 6.7%  |
+|  With ambig. instances:                                     | 1053 | 0.2%  |
+|  Unique disamb. cyc terms:                                  | 4203 | |
+|  Unique cyc terms:                                          | 9342 | |
 
 Article coverage (number of articles that will receive at least on type based on the mapping): 
 
