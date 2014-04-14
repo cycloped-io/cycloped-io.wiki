@@ -1,0 +1,20 @@
+We identify special pages, e.g. lists, disambiguation pages, to count articles coverage by mapped categories. Also lists are important source of classification.
+
+## Lists
+
+We mark articles as lists when:
+* belong to categories with name matching `(^L|\bl)ists\b` 
+* its names match `(^L|\bl)ist of\b`
+
+### Results
+
+116199 articles are identified as lists.
+
+### Problems
+
+http://ceur-ws.org/Vol-1064/Paulheim_Extending_DBpedia.pdf claims to find 586k lists.
+
+33k articles do not have `list` in name. There are positives and negatives, e.g.:
+* _Alexander Graham Bell_ is in category _Incomplete lists from June 2009_.
+
+## Disambiguation pages
