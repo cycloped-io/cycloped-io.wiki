@@ -83,9 +83,7 @@ Original mapping algorithm
 
 ## Automatic mapping with global heuristics (1)
 
-### Aggregated results
-
-
+### Aggregated results (1-st phase)
 
 |  Categories                 | count | percent |
 |-----------------------------|------:|--------:|
@@ -101,9 +99,13 @@ Original mapping algorithm
 
 Article coverage (number of articles that will receive at least on type based on the mapping): 
 
-| Article type | count | % |
-|--------------|-------:|---:|
-| All articles | 4366636 | 100% |
-| Covered articles | 3409903 | 78.1% |
-| Articles excluding lists, disambiguation pages, etc |  (est.) 4179926 | 95.7% |
-| Covered articles (excluding lists, etc.) | (est.) 3409903 | 81.6% |
+|  | count | % (total) | % (excl. lists etc.) |
+|----------|----------:|---------------------:|
+| Covered articles | 3409903 | 79.7% | 83.3% |
+
+Category coverage (measured against manual mapping)
+
+| precision | recall | f-measure |
+|----------:|-------:|----------:|
+| 96.2%     | 68.8%  | 80.2%     |
+
