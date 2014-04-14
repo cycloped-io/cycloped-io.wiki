@@ -31,3 +31,15 @@ We mark articles as disambiguation pages when:
 Disambiguation pages from category "All disambiguation pages": 196648
 
 Disambiguation pages from other categories with "disambiguation pages" in name: 41
+
+## Indexes and outlines
+
+Task: [Identify index pages](https://github.com/structureddynamics/wikipedia-umbel/issues/64)
+
+We mark articles as indexes or outlines pages when:
+* belong to categories with name matching `^(Indexes|Outlines) of\b` 
+* its names match `^(Index of .* (articles|games)|Outline of)\b`
+
+### Results
+
+1260 pages are identified as indexes or outlines.
