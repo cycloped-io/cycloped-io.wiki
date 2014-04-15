@@ -8,4 +8,4 @@ These are results for a Wikipedia dump from 10.2013 and experiments carried out 
 * [[Category mapping statistics 2013]] - statistics for Wikipedia category to Cyc/Umbel concept mapping
 * [[Category parsing statistics 2013]] - statistics for Wikipedia category names parsing
 * [[Manual mapping results 2014]] - result of merging SD manual mapping with A. Pohl manual mapping
-* [[Umbel to Cyc mapping results 2014]]
+* [[Cyc Umbel mapping results 2014]]
