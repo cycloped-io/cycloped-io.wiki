@@ -55,3 +55,9 @@ only consumes the second file)
 * [merged manual mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/manual_reference_mapping.csv) - Wikipedia Categories - Cyc concepts
 
 ## Cyc-Umbel mapping
+
+[Automatic mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping.csv) 26072
+
+[Ambiguous mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_ambiguous.csv) 24
+
+[Concepts missing in Cyc](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_missing.csv) 195
