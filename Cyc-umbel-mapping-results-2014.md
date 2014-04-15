@@ -1,4 +1,4 @@
-[Methodology]()
+[Methodology](Umbel-to-Cyc-mapping)
 
 ### Deleted Cyc ids after 2008: 28
 
