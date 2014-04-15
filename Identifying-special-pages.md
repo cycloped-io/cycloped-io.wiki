@@ -32,14 +32,15 @@ Disambiguation pages from category "All disambiguation pages": 196648
 
 Disambiguation pages from other categories with "disambiguation pages" in name: 41
 
-## Indexes and outlines
+## Indexes, outlines, glossaries and data pages
 
-Task: [Identify index pages](https://github.com/structureddynamics/wikipedia-umbel/issues/64)
+Task: [Identify index pages](https://github.com/structureddynamics/wikipedia-umbel/issues/64), [Identify data pages](https://github.com/structureddynamics/wikipedia-umbel/issues/65)
 
-We mark articles as indexes or outlines pages when:
-* belong to categories with name matching `^(Indexes|Outlines) of\b` 
-* its names match `^(Index of .* (articles|games)|Outline of)\b`
+We mark articles when:
+* belong to categories with name matching `^(Indexes|Outlines|Glossaries) of\b` 
+* its names match `^(Index of .* (articles|games)|Outline of|Glossary of)\b`
+* its names match `\(data page\)`
 
 ### Results
 
-1260 pages are identified as indexes or outlines.
+1704 pages are identified as indexes, outlines, glossaries or data pages.
