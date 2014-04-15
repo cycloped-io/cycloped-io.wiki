@@ -20,7 +20,7 @@
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
-| [59](/structureddynamics/wikipedia-umbel/issues/59)  | `umbel-cyc-mapping` | [Map Cyc concepts to Umbel concept](/structureddynamics/wikipedia-umbel/issues/59) | Mapping between Cyc and Umbel concepts |
+| [59](/structureddynamics/wikipedia-umbel/issues/59)  | `umbel-cyc-mapping` | [Map Cyc concepts to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/59) | Mapping between Cyc and Umbel concepts |
 
 
 ## Prepared for a review
