@@ -1,19 +1,22 @@
-We use Cyc knowledge and engine in algorithms, so the final step is to map Cyc concpets to Umbel.
+We use Cyc knowledge and engine in algorithms, so we need a mapping between Cyc and Umbel, to convert
+the results into Umbel terminology.
 
-## Automatic mapping based on Umbel name and label
+## Automatic mapping based on Umbel concept names and labels
 
-Umbel ontology is based on Cyc. Most of the concept names are the same, so string matching is usually enough. Another used resource is label of Umbel concept. 
+Umbel ontology is based on Cyc. Most of the concept names are the same, so string matching is usually enough. Another resource used are labels of Umbel concept. 
 
 We use [OpenCyc v.4](http://sw.opencyc.org/downloads/opencyc_owl_downloads_v4/opencyc-latest.owl.gz) and 
 [Umbel v.1.05](https://github.com/structureddynamics/UMBEL/releases/tag/version-1.05).
 
+The following script produces the automatic mapping:
+
 `category-mapping$ ruby utils/cyc_umbel/compare_with_cyc.rb -f names.csv -m mapping.csv -e missing.csv -a ambiguous.csv`
 
-Mapped: 25875
-
-Missing: 293
-
-Ambiguous: 123
+|Concepts|Count|
+|--------|----:|
+| Mapped | 25875 |
+| Missing| 293 |
+| Ambiguous| 123 |
 
 ## Improve results and identify problems
 
