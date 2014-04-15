@@ -20,7 +20,7 @@
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
-| [3](/structureddynamics/wikipedia-umbel/issues/3) | `dbpedia-load` | [Processing DBpedia data](/structureddynamics/wikipedia-umbel/issues/3) | some important data that are not extracted by WM |
+| [59](/structureddynamics/wikipedia-umbel/issues/59)  | `umbel-cyc-mapping` | [Map Cyc concepts to Umbel concept](/structureddynamics/wikipedia-umbel/issues/59) | Mapping between Cyc and Umbel concepts |
 
 
 ## Prepared for a review
@@ -47,6 +47,8 @@
 | [53](/structureddynamics/wikipedia-umbel/issues/53) [54](/structureddynamics/wikipedia-umbel/issues/54) | `clean-categories` | [Cleaning of category names](/structureddynamics/wikipedia-umbel/issues/28) | Extended coverage of the mapping | 
 | [36](/structureddynamics/wikipedia-umbel/issues/36) | `review-eponymous` | [Identify eponymous categories (i.e. categories with corresponding article)](/structureddynamics/wikipedia-umbel/issues/36) | Auxiliary data that are used during the mapping of the categories |
 | [21](/structureddynamics/wikipedia-umbel/issues/21) | `combine-category-mappings` | [Combine Wikipedia category-to-Umbel concept mapping from SD and A. Pohl](/structureddynamics/wikipedia-umbel/issues/21) | category-to-concept mapping|
+| [3](/structureddynamics/wikipedia-umbel/issues/3) | `dbpedia-load` | [Processing DBpedia data](/structureddynamics/wikipedia-umbel/issues/3) | some important data that are not extracted by WM |
+
 
 ## Backlog
 
