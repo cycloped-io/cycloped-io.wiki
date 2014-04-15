@@ -2,6 +2,29 @@
 
 The aim of this project is providing classification for Wikipedia articles. This classification should identify for each valuable Wikipedia article at least one concept from Umbel, that is a semantic category of the article. Since Wikipedia contains descriptions of both individuals and collections, this relation is interpreted as `isa` (instance-of) or `genls` (generalization) relation. The classification will also provide ontological types for the articles (i.e. individual/collection distinction) so the relation can be properly interpreted.
 
+## Cyc and Umbel
+
+[Cyc](http://cycorp.com/cyc) ontology is a long-running effort of creating an ontology that will capture
+common-sense knowledge and allow for making sophisticated inferences using that knowledge.
+[Umbel](http://umbel.org) is a more light-weight ontology, that is based on Cyc. It doesn't contain
+all the concepts that are present in Cyc (especially instances) and doesn't come with a sophisticated
+inference engine, but is also fully open and easier to work with.
+
+The effort is primarily geared towards creation of classification of the Wikipedia articles into Umbel.
+This will give the ontology the instances of the concepts. But due to the fact, that Cyc is equipped
+with the sophisticated inference engine with extensible API, we use Cyc as a primary resource during
+the mapping effort. 
+
+There are some problems, however. First of all there is no official mapping between Cyc concepts
+and Umbel concepts. Although they share names, some changes done both to Umbel and Cyc caused
+these ontologies to slightly diverge. So we have to [recreate the mapping](Umbel-to-Cyc-mapping).
+What is more some new concepts should be introduced both to Umbel and Cyc and any inconsistencies
+should be removed. The next version of Umbel will be supplemented with the official Cyc-Umbel mapping
+and we expect that no similar issues will arise in future.
+
+When the mapping is available we will always produce results that use both Cyc and Umbel terminology,
+since the translation between them should be straight-forward.
+
 ## Data extraction
 
 In order to achieve the above goal, the Wikipedia data has to be properly processed. There are many sources of classification information in Wikipedia articles. But there are also many projects aimed at extraction of the relevant data:
