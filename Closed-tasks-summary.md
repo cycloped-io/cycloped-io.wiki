@@ -60,3 +60,11 @@ The most authoritative source of various links between Wikipedia pages.
 * tickets: [numbers](/structureddynamics/wikipedia-umbel/issues/53) and [administrative category extension](/structureddynamics/wikipedia-umbel/issues/54)
 * [description](/structureddynamics/wikipedia-umbel/wiki/Category-name-simplification)
 * [statistics](/structureddynamics/wikipedia-umbel/wiki/Category-parsing-statistics-2013#word-statistics-in-category-names-with-incorrectly-identified-heads) (rationale)
+
+### Combine manual mappings of Wikipedia categories
+
+* [ticket](/structureddynamics/wikipedia-umbel/issues/21)
+* [introduction](/structureddynamics/wikipedia-umbel/wiki/Overview#category-mapping)
+* [description](/structureddynamics/wikipedia-umbel/wiki/merging of manual mappings)
+* [results](/structureddynamics/wikipedia-umbel/wiki/Manual-mapping-results-2014)
+* [download](/structureddynamics/wikipedia-umbel/wiki/Download#wikipedia-categories---cycumbel-concpts)
