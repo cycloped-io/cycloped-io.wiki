@@ -53,3 +53,5 @@ only consumes the second file)
 ## Wikipedia Categories - Cyc/Umbel concpts
 
 * [merged manual mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/manual_reference_mapping.csv) - Wikipedia Categories - Cyc concepts
+
+## Cyc-Umbel mapping
