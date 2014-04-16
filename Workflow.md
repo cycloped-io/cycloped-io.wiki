@@ -11,21 +11,21 @@ workflow looks as follows:
 * task is created both in **issues** and on the **task list**
 * task list references the issue
 * when a work on the task is started its moved to **in progress** 
-  section of the [current tasks](tactical plan (12.2013))
+  section of the [current tasks](tactical plan (12.2013)#in-progress)
 * usually these tasks need some experimentation - until the task is finished the intermediate results
   should be linked from [results](results-from-2013-2014) page
 * when the tasks gets close to be finished it is moved to the **prepared for review** section in
-  [current tasks](tactical plan (12.2013))
+  [current tasks](tactical plan (12.2013)#prepared-for-a-review)
 * then the task has to be documented:
   * in the [[overview]] - to form a large picture of the process
   * on (usually) a separate page with a link from the **documentation** section at the [homepage](/structureddynamics/wikipedia-umbel/wiki)
   * on a page with link from [results](results-from-2013-2014) with final/intermediate results 
     that are useful for inspection (e.g. stats, etc.)
   * in [[download]] - any consumable and valuable files produced during the task
-* when it's done it is moved to **ready for review** section in [current tasks](tactical plan (12.2013))
+* when it's done it is moved to **ready for review** section in [current tasks](tactical plan (12.2013)#ready-for-a-review)
 * then it is reviewed by Mike - he is the only person responsible for closing these tasks
 * when the task gets closed, the relevant pieces has to be linked both in the issue and in the
-  [[closed tasks summary]] page
+  [[closed tasks summary]] page and the task is moved to done section in [current tasks](tactical plan (12.2013)#done)
 
 As a result, the outcome of the task is available both in [results](results-from-2013-2014) and 
 [[download]] sections, but they are different. The results are useful for reference, e.g. for 
