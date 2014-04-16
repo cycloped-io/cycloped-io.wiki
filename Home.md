@@ -1,5 +1,6 @@
-* [[overview]]
-* [[goals]]
+* Introduction
+** [[overview]]
+** [[goals]]
 * [current tasks](tactical plan (12.2013))
 * [[closed tasks summary]]
 * [[classification approaches]]
