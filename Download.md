@@ -1,4 +1,24 @@
-## SQL extraction results
+## Final results 
+
+### Mapping
+
+#### Wikipedia Categories - Cyc concepts
+
+* [merged manual mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/manual_reference_mapping.csv) - Wikipedia Categories - Cyc concepts
+
+## Itermediate results
+
+### Mapping
+
+### Cyc-Umbel mapping
+
+* [Automatic mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping.csv) 26072
+* [Ambiguous mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_ambiguous.csv) 24
+* [Concepts missing in Cyc](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_missing.csv) 195
+
+### Other
+
+#### SQL extraction results
 
 The structure of these files is based on [Hadoop-CSV dumps](Wikipedia-miner-summary-files) 
 produced by Wikipedia miner, but converted to plain CSV format.
@@ -11,25 +31,25 @@ produced by Wikipedia miner, but converted to plain CSV format.
 * [templates.csv](http://klon.wzks.uj.edu.pl/wiki-types/dumps/templates.csv.gz)
 * [translations.csv](http://klon.wzks.uj.edu.pl/wiki-types/dumps/translations.csv.gz)
 
-## Wikipedia Miner extraction results
+#### Wikipedia Miner extraction results
 
 * [aggregated results from October 2013](http://klon.wzks.uj.edu.pl/wiki-types/wikipedia-20131019.tar.bz2)
 
-## Ruby object database
+#### Ruby object database
 
 * [en-wiki-2013](http://klon.wzks.uj.edu.pl/wiki-types/rlp/en-2013.tar.gz)
 
-## Wikipedia administrative categories
+#### Wikipedia administrative categories
 
 * [administrative categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/administrative.csv.gz)
 * [stub categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/stubs.csv.gz)
 
-## Category name parsing 
+#### Category name parsing 
 
 * [categories with at least one article or subcategory](http://klon.wzks.uj.edu.pl/wiki-types/categories/categories.gz)
 * [all categories](http://klon.wzks.uj.edu.pl/wiki-types/categories/parsed_categories.gz)
 
-## Eponymous categories
+#### Eponymous categories
 
 Description:
 * first file: `category_id`, `article_name`
@@ -42,20 +62,10 @@ Eponymous categories:
 * [from article-category name matches](http://klon.wzks.uj.edu.pl/wiki-types/eponymous_from_name.csv.gz),
   [sample of category names](http://klon.wzks.uj.edu.pl/wiki-types/category_names_for_eponymous_from_names.csv.gz)
 
-## Wikipedia article abstracts
+#### Wikipedia article abstracts
 
 These data are split into two files in order to simplify the processing by Stanford Parser (it 
 only consumes the second file)
 
 * [names of articles](http://klon.wzks.uj.edu.pl/wiki-types/resources.txt.gz)
 * [abstracts of articles](http://klon.wzks.uj.edu.pl/wiki-types/abstracts.txt.gz)
-
-## Wikipedia Categories - Cyc/Umbel concpts
-
-* [merged manual mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/manual_reference_mapping.csv) - Wikipedia Categories - Cyc concepts
-
-## Cyc-Umbel mapping
-
-* [Automatic mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping.csv) 26072
-* [Ambiguous mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_ambiguous.csv) 24
-* [Concepts missing in Cyc](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_missing.csv) 195
