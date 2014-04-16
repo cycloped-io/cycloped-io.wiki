@@ -12,7 +12,7 @@ workflow looks as follows:
 * task list references the issue
 * usually these tasks need some experimentation - until the task is finished the intermediate results
   should be linked from [results](results-from-2013-2014) page
-* when a proper handling of the task is discovered the task has to documented:
+* when a proper handling of the task is discovered the task has to be documented:
   * in the [[overview]] - to form a large picture of the process
   * on (usually) a separate page with a link from the **documentation** section at the [homepage](/structureddynamics/wikipedia-umbel/wiki)
   * on a page with link from [results](results-from-2013-2014) with final/intermediate results 
