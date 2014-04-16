@@ -24,7 +24,8 @@ http://ceur-ws.org/Vol-1064/Paulheim_Extending_DBpedia.pdf claims to find 586k l
 * _Antipope_ contains list in one sections and therefore is in list category
 * _John Keats_ is in category _Literature lists_ (this was fixed in the current
   Wikipedia)
-* _Moscow_ 
+* _Moscow_ is in category _Incomplete lists from July 2010_ (this was fixed in the current
+  Wikipedia)
 
 So far we mark all of them as lists. However some disambiguation pages are marked as lists, so the next set should have higher priority.
 
