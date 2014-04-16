@@ -1,4 +1,5 @@
-We identify special pages, e.g. lists, disambiguation pages, to count articles coverage by mapped categories. Also lists are important source of classification.
+We identify special pages, e.g. lists, disambiguation pages, that are excluded from the classification.
+On the other hand lists and disambiguation pages are an important source of classification information.
 
 ## Lists
 
