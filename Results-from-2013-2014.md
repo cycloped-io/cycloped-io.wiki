@@ -9,3 +9,4 @@ These are results for a Wikipedia dump from 10.2013 and experiments carried out 
 * [[Category parsing statistics 2013]] - statistics for Wikipedia category names parsing
 * [[Manual mapping results 2014]] - result of merging SD manual mapping with A. Pohl manual mapping
 * [[Cyc Umbel mapping results 2014]]
+* [[Special Wikipedia pages 2014]] - lists, disambiguation pages and similar
