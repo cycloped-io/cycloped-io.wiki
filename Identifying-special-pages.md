@@ -18,7 +18,10 @@ We mark articles as lists when:
 http://ceur-ws.org/Vol-1064/Paulheim_Extending_DBpedia.pdf claims to find 586k lists.
 
 33k articles do not have `list` in name. There are positives and negatives, e.g.:
-* _Alexander Graham Bell_ is in category _Incomplete lists from June 2009_.
+* _Alexander Graham Bell_ is in category _Incomplete lists from June 2009_ (this was fixed in  the current
+  Wikipedia).
+
+So far we mark all of them as lists.
 
 ## Disambiguation pages
 
