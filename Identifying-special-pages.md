@@ -6,12 +6,12 @@ On the other hand lists and disambiguation pages are an important source of clas
 Task: [Identify Wikipedia list pages](https://github.com/structureddynamics/wikipedia-umbel/issues/46)
 
 We mark articles as lists when:
-* belong to categories with name matching `(^L|\bl)ists\b` 
-* its names match `(^L|\bl)ist of\b`
+* they belong to categories with a name matching `(^L|\bl)ists\b` 
+* their name matches `(^L|\bl)ist of\b`
 
 ### Results
 
-116199 articles are identified as lists.
+**116199** articles are identified as lists.
 
 ### Problems
 
@@ -25,23 +25,23 @@ http://ceur-ws.org/Vol-1064/Paulheim_Extending_DBpedia.pdf claims to find 586k l
 Task: [Identify Wikipedia disambiguation pages](https://github.com/structureddynamics/wikipedia-umbel/issues/49)
 
 We mark articles as disambiguation pages when:
-* belong to category _All disambiguation pages_
+* they belong to category _All disambiguation pages_
 
 ### Results
 
-Disambiguation pages from category "All disambiguation pages": 196648
+Disambiguation pages from category "All disambiguation pages": **196648**
 
-Disambiguation pages from other categories with "disambiguation pages" in name: 41
+Disambiguation pages from other categories with "disambiguation pages" in name: **41**
 
 ## Indexes, outlines, glossaries and data pages
 
 Task: [Identify index pages](https://github.com/structureddynamics/wikipedia-umbel/issues/64), [Identify data pages](https://github.com/structureddynamics/wikipedia-umbel/issues/65)
 
 We mark articles when:
-* belong to categories with name matching `^(Indexes|Outlines|Glossaries) of\b` 
-* its names match `^(Index of .* (articles|games)|Outline of|Glossary of)\b`
-* its names match `\(data page\)`
+* they belong to categories with a name matching `^(Indexes|Outlines|Glossaries) of\b` 
+* its name matches `^(Index of .* (articles|games)|Outline of|Glossary of)\b`
+* its name matches `\(data page\)`
 
 ### Results
 
-1704 pages are identified as indexes, outlines, glossaries or data pages.
+**1704** pages are identified as indexes, outlines, glossaries or data pages.
