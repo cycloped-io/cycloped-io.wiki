@@ -6,7 +6,6 @@
   * [[closed tasks summary]]
 * Ideas
   * [[classification approaches]]
-  * [[new ideas]]
   * [[validation]]
   * [[papers]]
   * [[publication]]
