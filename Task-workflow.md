@@ -19,4 +19,4 @@ workflow looks as follows:
     that are useful for inspection (e.g. stats, etc.)
   * in [[download]] - any consumable and valuable files produced during the task
 * when the task gets closed, the relevant pieces has to be linked both in the issue and in the
-  [[closed task summary]] page
+  [[closed tasks summary]] page
