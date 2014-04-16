@@ -13,8 +13,7 @@
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
-| | `identify-lists` | [Identify Wikipedia list pages](/structureddynamics/wikipedia-umbel/issues/46) | List of list pages in Wikiepdia |
-| | `identify-disambig` | [Identify Wikipedia disambiguation pages](/structureddynamics/wikipedia-umbel/issues/49) | List of disambiguation pages in Wikipedia |
+| [46](/structureddynamics/wikipedia-umbel/issues/) [49](/structureddynamics/wikipedia-umbel/issues/) [64](/structureddynamics/wikipedia-umbel/issues/) [65](/structureddynamics/wikipedia-umbel/issues/65) | `identify-special` | [Identify Wikipedia special pages](/structureddynamics/wikipedia-umbel/issues/73) | List of list pages in Wikiepdia |
 
 ## Ready for a review
 
