@@ -12,7 +12,7 @@
 * Documentation
   * [[Wikipedia categories]]
   * [[Wikipedia articles]]
-  * [[Mapping]]
+  * [[mapping]]
 * Data
   * [[data formats]]
   * [external resources](resources)
