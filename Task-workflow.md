@@ -14,7 +14,7 @@ workflow looks as follows:
   should be linked from [results](results-from-2013-2014) page
 * when a proper handling of the task is discovered the task has to documented:
   * in the [[overview]] - to form a large picture of the process
-  * on (usually) a separate page with a link from the **documentation** section at the [[homepage]]
+  * on (usually) a separate page with a link from the **documentation** section at the [homepage](/structureddynamics/wikipedia-umbel/wiki)
   * on a page with link from [results](results-from-2013-2014) with final/intermediate results 
     that are useful for inspection (e.g. stats, etc.)
   * in [[downloads]] - any consumable and valuable files produced during the task
