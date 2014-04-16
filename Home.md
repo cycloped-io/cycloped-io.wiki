@@ -2,9 +2,9 @@
   * [[overview]]
   * [[goals]]
 * Process
+  * [[workflow]]
   * [current tasks](tactical plan (12.2013))
   * [[closed tasks summary]]
-  * [[task workflow]]
 * Ideas
   * [[classification approaches]]
   * [[validation]]
