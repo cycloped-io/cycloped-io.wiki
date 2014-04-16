@@ -1,1 +1,0 @@
-* [[Umbel to Cyc mapping]] - will be split into parts
