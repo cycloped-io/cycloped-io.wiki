@@ -4,13 +4,18 @@
 
 #### Wikipedia Categories - Cyc concepts
 
+The mappings between Wikipedia na Cyc manually created by SD and A. Pohl and manually merged.
+They are used to verify the precision and recall (wrt categories) of the
+automatic mapping algorithms. They are also used as a supplementary source of mappings for the 
+classification.
+
 * [merged manual mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/manual_reference_mapping.csv) - Wikipedia Categories - Cyc concepts
 
 ## Itermediate results
 
 ### Mapping
 
-### Cyc-Umbel mapping
+#### Cyc-Umbel mapping
 
 * [Automatic mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping.csv) 26072
 * [Ambiguous mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_ambiguous.csv) 24
