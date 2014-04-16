@@ -1,7 +1,7 @@
 ## Introduction
 
 There are two main kinds of tasks:
-* major tasks - directly connected with the goal of the research, listed in the [[current tasks]]
+* major tasks - directly connected with the goal of the research, listed in the [current tasks](tactical plan (12.2013))
 * minor tasks - issues documented only on the [issues](structureddynamics/wikipedia-umbel/issues) page
 
 ## Major tasks
