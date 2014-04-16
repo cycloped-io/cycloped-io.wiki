@@ -341,6 +341,10 @@ However, there are many exceptions, especially with respect to the first sentenc
 * there are **data pages** that only display data describing given object (e.g. melting temperature of
   a metal, etc.)
 
+Since these pages are not regular Wikipedia pages, we wish to classify, we 
+[exclude them](Identifying-special-pages) in the classification process. They are also excluded from
+the coverage statistics (but this should be always indicated in the description).
+
 ### First sentence
 
 Although it seems that extraction of the first sentences should be fairly straight-forward, the 
