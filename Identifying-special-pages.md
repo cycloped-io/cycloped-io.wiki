@@ -48,3 +48,8 @@ We mark articles when:
 ### Results
 
 **1704** pages are identified as indexes, outlines, glossaries or data pages.
+
+
+## Summary
+
+The results are summarized at the [results page](Special-Wikipedia-pages-2014)
