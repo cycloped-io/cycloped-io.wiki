@@ -17,6 +17,6 @@ workflow looks as follows:
   * on (usually) a separate page with a link from the **documentation** section at the [homepage](/structureddynamics/wikipedia-umbel/wiki)
   * on a page with link from [results](results-from-2013-2014) with final/intermediate results 
     that are useful for inspection (e.g. stats, etc.)
-  * in [[downloads]] - any consumable and valuable files produced during the task
+  * in [[download]] - any consumable and valuable files produced during the task
 * when the task gets closed, the relevant pieces has to be linked both in the issue and in the
   [closed task summaries] page
