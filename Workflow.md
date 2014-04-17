@@ -22,6 +22,8 @@ workflow looks as follows:
   * on a page with link from [results](results-from-2013-2014) with final/intermediate results 
     that are useful for inspection (e.g. stats, etc.)
   * in [[download]] - any consumable and valuable files produced during the task
+  * every script created for the task has to be documented in the Readme.md of the relevant subproject
+  * every piece of data loaded to repo has to be documented in the Readme.md of the relevant subproject
 * when it's done it is moved to **ready for review** section in [current tasks](tactical plan (12.2013)#ready-for-a-review)
 * then it is reviewed by Mike - he is the only person responsible for closing these tasks
 * when the task gets closed, the relevant pieces has to be linked both in the issue and in the
