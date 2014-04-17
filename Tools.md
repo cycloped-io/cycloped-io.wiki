@@ -1,3 +1,11 @@
+## Wikipedia Miner
+
+As an input Wikipedia Miner requires Wikipedia Dump 
+
+* [[Hadoop configuration]]
+* [[Wikipedia miner configuration]]
+* [[Wikipedia Miner summary files]]
+
 ## Stanford Parser
 
 * Stanford Parser - http://nlp.stanford.edu/software/lex-parser.shtml
