@@ -37,9 +37,3 @@ However there are a lot sql files, which may have additional information.
 ### Wikitionary
 
 Need statistics how many articles are linked to Wiktionary. There is about 21226 entries with tag "proper noun": http://en.wiktionary.org/wiki/Category:English_proper_nouns
-
-### Wikipedia Miner
-
-* [[Hadoop configuration]]
-* [[Wikipedia miner configuration]]
-* [[Wikipedia Miner summary files]]
