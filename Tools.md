@@ -1,6 +1,6 @@
 ## Wikipedia Miner
 
-As an input Wikipedia Miner requires Wikipedia Dump 
+As an input Wikipedia Miner requires [Wikipedia Dump](Resources#wikipedia-dumps)
 
 * [[Hadoop configuration]]
 * [[Wikipedia miner configuration]]
