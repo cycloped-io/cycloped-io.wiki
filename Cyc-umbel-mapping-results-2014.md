@@ -267,7 +267,7 @@ underscore '_' e.g. [sexist](http://sw.opencyc.org/concept/Mx8Ngh4rwBtg95wpEbGdr
 | SportSeason | SportsCompetition | Cyc SportSeason should map to Umbel SportSeason |
 | SportsCompetition | SportsCompetition | It is ok |
 
-#### Probably wrong mapped
+#### Probably wrongly mapped
 
 There are some Cyc terms, that map to Umbel concepts, however exist another Umbel concept with the same name as Cyc term and vice versa.
 
