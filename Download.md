@@ -15,7 +15,7 @@ classification.
 
 ### Mapping
 
-#### Cyc-Umbel mapping
+#### Umbel reference concepts - Cyc concepts mapping
 
 This is the mapping between Cyc concepts and Umbel reference concepts. Although Umbel is based
 on Cyc, both of the ontologies diverged during the past several years, so we need them to know
