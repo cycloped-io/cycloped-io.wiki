@@ -13,7 +13,7 @@
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
-| [46](/structureddynamics/wikipedia-umbel/issues/) [49](/structureddynamics/wikipedia-umbel/issues/) [64](/structureddynamics/wikipedia-umbel/issues/) [65](/structureddynamics/wikipedia-umbel/issues/65) | `identify-special` | [Identify Wikipedia special pages](/structureddynamics/wikipedia-umbel/issues/73) | List of list pages in Wikiepdia |
+| [46](/structureddynamics/wikipedia-umbel/issues/) [49](/structureddynamics/wikipedia-umbel/issues/) [64](/structureddynamics/wikipedia-umbel/issues/) [65](/structureddynamics/wikipedia-umbel/issues/65) | `identify-special` | [Identify Wikipedia special pages](/structureddynamics/wikipedia-umbel/issues/73) | List of special pages in Wikipedia that should be excluded from classification |
 
 ## Ready for a review
 
