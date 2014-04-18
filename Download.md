@@ -2,7 +2,7 @@
 
 ### Mapping
 
-#### Wikipedia Categories - Cyc concepts
+#### Manual mapping between Wikipedia Categories and Cyc concepts
 
 The mappings between Wikipedia na Cyc manually created by SD and A. Pohl and manually merged.
 They are used to verify the precision and recall (wrt categories) of the
