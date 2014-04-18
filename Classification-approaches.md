@@ -54,6 +54,30 @@ There are several sources of candidate semantic categories:
     * religion
     * leisure activities
 
+### Fuzzy mapping / systematic polysemy
+
+This is a new idea, not implemented yet.
+
+The main idea is to not assign single mapping to individual Wikipedia categories. Especially 
+high level categories are ambiguous in the sense, that they contain resources of contradicting
+types. Cyc usually reports both types as candidates for the mapping and they both receive non-zero
+support. So far, during the mapping procedure we select only on "valid" mapping. 
+In could be better to keep both mappings (these applies to all mappings with non-zero support if 
+there are such, and all mappings if there are no mapping with non-zero support). 
+
+During the article type assignment phase the articles would receive all types with the appropriate
+weights and when deciding which types should be kept, the assignments would be partitioned into
+non-conflicting groups and each group would receive the support of its elements. Only then
+the final decision would be made. What is more, we would be able to account for contradicting
+but connected groups, like in the case of institutions (building vs. community). 
+
+This idea may be applied in simplified manner, when only one mapping is selected, but its support
+(or weight) is kept. Personally I (Aleksander) think that the weight should be computed as log
+of the support the mapping received during the disambiguation. There is a problem of 
+providing weights for mappings that come from different sources (DBpeida, etc.) In such cases (i.e. 
+manual or semi-manual mappings) we could assign average weights of automatic mappings
+reaching the best performance.
+
 ### Use logistic regression text classifier (new idea)
 
 Nothman et al. in paper ("Learning multilingual named entity recognition from Wikipedia") regarding multilingual NER consider 3 approaches towards coars-grained entity classification:
