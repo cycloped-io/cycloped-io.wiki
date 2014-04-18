@@ -17,9 +17,16 @@ classification.
 
 #### Umbel reference concepts - Cyc concepts mapping
 
-This is the mapping between Cyc concepts and Umbel reference concepts. Although Umbel is based
+This is the mapping between Cyc concepts and Umbel reference concepts. We use that mapping since
+we use Cyc as the reference resource (thanks to its inference engine, etc.), but the final classification
+should have links to Umbel. So this mapping will be used to convert the classification results to 
+Umbel terminology.
+
+Although Umbel is based
 on Cyc, both of the ontologies diverged during the past several years, so we need them to know
-what are the differences and eventually bridge the occurring gaps.
+what are the differences and eventually bridge the occurring gaps. 
+
+These are not final results, since the ambiguities has to be resolved.
 
 * [Automatic mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping.csv) 26072 mappings created automatically - the concepts exist in both
   ontologies
