@@ -22,7 +22,7 @@ See also these [195 concepts missing in Cyc](https://github.com/structureddynami
 These should be communicated to Cycorp (see also #69).
 
 ### C. Remove Outdated or Duplicate UMBEL Concepts
-To be completed.
+There are [24 ambiguous mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_ambiguous.csv) that are ambiguous and need manual resolution.
 
 ### D. Rename UMBEL Concepts as Appropriate
 To be completed.
