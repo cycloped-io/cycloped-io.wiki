@@ -52,13 +52,13 @@ All newly identified UMBEL concepts need to be matched against OpenCyc. If there
 
 There are three main steps associated with updating the Cyc concepts.
 
-#### Update Existing Mappings
+#### 1. Update Existing Mappings
 Where UMBEL assignments changed due to steps above, collate these changes for communication to Cycorp for its own Cyc-UMBEL mappings.
 
-#### Add New Mappings
+#### 2. Add New Mappings
 **ANY** of the efforts above that result in adding a new UMBEL concept needs to be inspected in relation to existing OpenCyc concepts. If those exist, a listing of new UMBEL mappings to existing OpenCyc concepts needs to be assembled and the UMBEL concept needs to be annotated appropriately. This listing of new mappings needs to be communicated to Cycorp (issue [#69](https://github.com/structureddynamics/wikipedia-umbel/issues/69)).
 
-#### Communicate Missing Potential Mappings
+#### 3. Communicate Missing Potential Mappings
 **ANY** of the efforts above that result in adding a new UMBEL concept needs to be inspected in relation to existing OpenCyc concepts. If an existing OpenCyc concept does not exist, this listing needs to be communicated to Cycorp (issue [#69](https://github.com/structureddynamics/wikipedia-umbel/issues/69)).
 
 In many of these instances, the gap likely occurs because there is a functional concept in OpenCyc, but not a true concept. If so and that is known, that fact should also be collected and communicated to Cycorp.
