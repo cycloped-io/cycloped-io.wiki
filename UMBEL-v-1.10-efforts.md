@@ -27,6 +27,7 @@ Also, missing Cyc concepts need to be summarized based on the efforts associated
 * Census classes mapping [insert file here](http://example.com)
 * Census properties mapping [insert file here](http://example.com).
 
+These also need to be communicated to Cycorp (issue [#69](https://github.com/structureddynamics/wikipedia-umbel/issues/69)).
 ### C. Remove Outdated or Duplicate UMBEL Concepts
 There are [24 ambiguous mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_ambiguous.csv) that are ambiguous and need manual resolution.
 
