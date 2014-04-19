@@ -4,7 +4,7 @@ These are the accumulated steps necessary in order to produce a final UMBEL v 1.
 
 **NOTE:** Unless otherwise noted, all items in this section are the responsibility of Structured Dynamics.
 
-## A. General Presentation Items
+### A. General Presentation Items
 Insofar as possible, the following items should be completed from a presentation standpoint:
 * Complete definitions from OpenCyc
     * Notify Cycorp if missing
@@ -12,11 +12,18 @@ Insofar as possible, the following items should be completed from a presentation
 * Inclusion of permanent Cyc ID for each Resource Concept
 * Selective addition of new prefLabel where the OpenCyc English label is obscure.
 
-## B. Remove Outdated or Duplicate UMBEL Concepts
+### B. Identify Missing Cyc Concepts
+These are concepts in UMBEL, exclusive of attribute characterizations or SuperTypes, that are not shown in OpenCyc.
+
+See the mappings for about 200 UUMBEL concepts (https://github.com/structureddynamics/wikipedia-umbel/wiki/cyc-umbel-mapping-results-2014) with their accompanying statistics (https://github.com/structureddynamics/wikipedia-umbel/wiki/cyc-umbel-mapping-results-2014#stats).
+
+These should be communicated to Cycorp (see also #69).
+
+### C. Remove Outdated or Duplicate UMBEL Concepts
 To be completed.
 
-## C. Rename UMBEL Concepts as Appropriate
+### D. Rename UMBEL Concepts as Appropriate
 To be completed.
 
-## D. Add New UMBEL Concepts
+### E. Add New UMBEL Concepts
 To be completed.
