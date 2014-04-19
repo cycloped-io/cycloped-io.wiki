@@ -12,7 +12,10 @@ Insofar as possible, the following items should be completed from a presentation
 * Inclusion of permanent Cyc ID for each Resource Concept
 * Selective addition of new prefLabel where the OpenCyc English label is obscure.
 
-### B. Correct Existing UMBEL Concepts
+### B. Complete Initial Mappings
+The completion of issue [#72](https://github.com/structureddynamics/wikipedia-umbel/issues/72) will signal the update of the initial mappings between Wikipedia, OpenCyc and UMBEL. That will trigger the need to update UMBEL itself, according to the steps below.
+
+### C. Correct Existing UMBEL Concepts
 Existing UMBEL concepts may be duplicates, refer to older versions of OpenCyc, have incorrect mappings to OpenCyc, or other errors. Before proceeding to any additions to UMBEL, these existing problems need to be corrected.
 
 Firstly, this entire page needs to be reviewed: https://github.com/structureddynamics/wikipedia-umbel/wiki/cyc-umbel-mapping-results-2014.
@@ -26,7 +29,7 @@ See these [195 concepts missing in Cyc](https://github.com/structureddynamics/wi
 #### Rename UMBEL Concepts as Appropriate
 To be completed.
 
-### C. Add New UMBEL Concepts
+### D. Add New UMBEL Concepts
 New UMBEL concepts arise from two circumstances: first, Wikipedia categories that are missing in UMBEL; and, second, mappings to external sources that indicate missing concepts. The specific external sources are schema.org, DBpedia ontology, and the Census ontology under development by SD.
 
 In the first circumstance, the sources of information come from issue [#23](https://github.com/structureddynamics/wikipedia-umbel/issues/23) and issue [#27](https://github.com/structureddynamics/wikipedia-umbel/issues/23).
@@ -47,7 +50,7 @@ All newly identified UMBEL concepts need to be matched against OpenCyc. If there
 * altLabels
 * editor note annotation indicating no present match in OpenCyc.
 
-### D. Update Cyc Concepts
+### E. Update Cyc Concepts
 **NOTE:** By definition, certain Attributes Ontology categories or SuperTypes are unique to UMBEL and (likely) have no counterparts in Cyc. These concepts are excluded from the remaining considerations in this section. 
 
 There are three main steps associated with updating the Cyc concepts.
