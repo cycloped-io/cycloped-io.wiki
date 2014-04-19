@@ -15,11 +15,17 @@ Insofar as possible, the following items should be completed from a presentation
 ### B. Identify Missing Cyc Concepts
 These are concepts in UMBEL, exclusive of attribute characterizations or SuperTypes, that are not shown in OpenCyc.
 
-See the mappings for about 200 UMBEL concepts (https://github.com/structureddynamics/wikipedia-umbel/wiki/cyc-umbel-mapping-results-2014) with their accompanying statistics (https://github.com/structureddynamics/wikipedia-umbel/wiki/cyc-umbel-mapping-results-2014#stats).
+Firstly, this entire page needs to be reviewed: https://github.com/structureddynamics/wikipedia-umbel/wiki/cyc-umbel-mapping-results-2014.
 
-See also these [195 concepts missing in Cyc](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_missing.csv) that are present in UMBEL. These may have been dropped in Cyc with appropriate adjustments needed in UMBEL.
+See these [195 concepts missing in Cyc](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_missing.csv) that are present in UMBEL. These may have been dropped in Cyc with appropriate adjustments needed in UMBEL.
 
-These should be communicated to Cycorp (see also #69).
+Also, missing Cyc concepts need to be summarized based on the efforts associated with the Attributes Ontology creation:
+* DBpedia classes mapping [insert file here](http://example.com)
+* DBpedia properties mapping [insert file here](http://example.com)
+* schema.org classes mapping [insert file here](http://example.com)
+* schema.org properties mapping [insert file here](http://example.com)
+* Census classes mapping [insert file here](http://example.com)
+* Census properties mapping [insert file here](http://example.com).
 
 ### C. Remove Outdated or Duplicate UMBEL Concepts
 There are [24 ambiguous mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_ambiguous.csv) that are ambiguous and need manual resolution.
