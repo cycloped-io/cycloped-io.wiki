@@ -17,6 +17,8 @@ These are concepts in UMBEL, exclusive of attribute characterizations or SuperTy
 
 See the mappings for about 200 UUMBEL concepts (https://github.com/structureddynamics/wikipedia-umbel/wiki/cyc-umbel-mapping-results-2014) with their accompanying statistics (https://github.com/structureddynamics/wikipedia-umbel/wiki/cyc-umbel-mapping-results-2014#stats).
 
+See also these [195 concepts missing in Cyc](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_missing.csv) that are present in UMBEL. These may have been dropped in Cyc with appropriate adjustments needed in UMBEL.
+
 These should be communicated to Cycorp (see also #69).
 
 ### C. Remove Outdated or Duplicate UMBEL Concepts
