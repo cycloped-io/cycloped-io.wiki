@@ -36,6 +36,14 @@ These are not final results, since some ambiguities still has to be resolved.
 * [Cyc to Umbel mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/cyc_to_umbel_mapping.csv) 25992 - the difference wrt Umbel to Cyc comes from the fact, that some Cyc
   term have more than one mapping to Umbel concept. This file lacks such ambiguities.
 
+#### DBpedia ontology classes - Umbel reference concepts
+
+TODO
+
+#### DBpedia ontology classes - Cyc concepts
+
+TODO
+
 ### Other
 
 #### SQL extraction results
