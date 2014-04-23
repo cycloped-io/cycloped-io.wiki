@@ -28,12 +28,15 @@ what are the differences and eventually bridge the occurring gaps.
 
 These are not final results, since some ambiguities still has to be resolved.
 
-* [Umbel to Cyc automatic mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping.csv) 26072 mappings created automatically - the concepts exist in both
+* [Umbel to Cyc automatic mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping.csv) - **26072** mappings created automatically - the concepts exist in both
   ontologies
-* [Ambiguous mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_ambiguous.csv) 24 mappings that are ambiguous and need manual resolution
-* [Concepts missing in Cyc](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_missing.csv) 195 concepts that are present in Umbel, but are missing
+* [Ambiguous mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_ambiguous.csv) - 
+  **24** mappings that are ambiguous and need manual resolution
+* [Concepts missing in Cyc](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping_missing.csv) - 
+  **195** concepts that are present in Umbel, but are missing
   in Cyc, some of them might have been removed, while some of the need to be transfered to Cyc.
-* [Cyc to Umbel mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/cyc_to_umbel_mapping.csv) 25992 - the difference wrt Umbel to Cyc comes from the fact, that some Cyc
+* [Cyc to Umbel mapping](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/cyc_to_umbel_mapping.csv) - **25992** - the difference wrt Umbel to
+  Cyc comes from the fact, that some Cyc
   term have more than one mapping to Umbel concept. This file lacks such ambiguities.
 
 #### DBpedia ontology classes - Umbel reference concepts
