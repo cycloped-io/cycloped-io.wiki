@@ -26,7 +26,7 @@ Although Umbel is based
 on Cyc, both of the ontologies diverged during the past several years, so we need them to know
 what are the differences and eventually bridge the occurring gaps. 
 
-These are not final results, since the ambiguities has to be resolved.
+These are not final results, since some ambiguities still has to be resolved.
 
 * [Umbel to Cyc automatic mappings](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/umbel_to_cyc_mapping.csv) 26072 mappings created automatically - the concepts exist in both
   ontologies
