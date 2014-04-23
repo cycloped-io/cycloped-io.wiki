@@ -42,11 +42,18 @@ DBpedia uses Wikipedia infoboxes exclusively to provide types for DBpedia resour
 no reason to replicate that procedure here, we use the final products of DBpedia as input to our
 algorithms. This mapping is used to convert type assignments from DBpedia to Umbel. 
 
-* [DBpedia ontology - Umbel mappings](/structureddynamics/wikipedia-umbel/blob/master/dbpedia-mapping/data/sd_dbpedia_class_mapping_annotated.csv)
+* [DBpedia ontology - Umbel mappings](/structureddynamics/wikipedia-umbel/blob/master/dbpedia-mapping/data/sd_dbpedia_class_mapping_annotated.csv) - annotated mappings from DBpedia to Umbel
 
 #### DBpedia ontology classes - Cyc concepts
 
-TODO
+Since Cyc terms are used internally in the whole process, we also provide mappings between DBpedia
+classes and Cyc terms. 
+
+* [DBpedia ontology - Cyc mappings (old)](/structureddynamics/wikipedia-umbel/blob/master/dbpedia-mapping/data/apohl_dbpedia_class_cyc_mapping.csv) - A. Pohl mapping from previous research. Used to compare
+  current mappings with the old ones.
+* [DBpedia ontology - Cyc mappings (old) - missing](/structureddynamics/wikipedia-umbel/blob/master/dbpedia-mapping/data/apohl_dbpedia_class_cyc_mapping.csv) - mappings missing in the previous research.
+* [DBpedia ontology - Cyc mappings](/structureddynamics/wikipedia-umbel/blob/master/dbpedia-mapping/data/sd_dbpedia_class_cyc_mapping.csv) - mapping created on the basis of new DBpedia - Umbel mapping 
+  and Umbel - Cyc mapping.
 
 ### Other
 
