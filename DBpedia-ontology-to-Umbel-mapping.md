@@ -17,6 +17,12 @@ Statistics shows occurrences of conflicting Cyc collection pairs, that are assig
 * [Mapping-based Types](https://github.com/structureddynamics/wikipedia-umbel/blob/master/dbpedia-mapping/data/pair_conflicts.csv)
 * [Mapping-based Types (Heuristic)](https://github.com/structureddynamics/wikipedia-umbel/blob/master/dbpedia-mapping/data/pair_conflicts_heuristic.csv)
 
+Columns:
+* Collection 1
+* Collection 2
+* how many articles have assigned Collection 1 and Collection 2
+* relation (i.e. isa, typeGenls) between collections if exists
+
 ### Problems (some)
 
 Wrong mapping:
