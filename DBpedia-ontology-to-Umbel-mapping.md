@@ -17,7 +17,7 @@ Pair conflicts statistics:
 * [Mapping-based Types](https://github.com/structureddynamics/wikipedia-umbel/blob/master/dbpedia-mapping/data/pair_conflicts.csv)
 * [Mapping-based Types (Heuristic)](https://github.com/structureddynamics/wikipedia-umbel/blob/master/dbpedia-mapping/data/pair_conflicts_heuristic.csv)
 
-### Problems
+### Problems (some)
 
 Wrong mapping:
 * Eukaryote should be mapped to EukaryoticOrganism, not EukaryoticCell
