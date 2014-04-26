@@ -13,6 +13,23 @@ For each article we check if its types are disjoint using OpenCyc.
 | Mapping-based Types | 477310 | 3243477 |
 | Mapping-based Types (Heuristic) | 52148 | 618842 |
 
+### Problems
+
+Wrong mapping:
+* Eukaryote should be mapped to EukaryoticOrganism, not EukaryoticCell
+* Album should be mapped to Album-CW, not Album-IBO
+* Single should be mapped to SingleRecording-CW, not MusicSingle
+* TelevisionShow should be mapped to TVShow-CW, not TVShow-IBT
+* Infrastructure should be mapped to InfrastructureProduct, not Facility_Construct
+
+typeGenls relations:
+* typeGenls BiologicalSpecies Animal
+
+Other:
+* Person | RoyalFamily - RoyalFamily is set of Persons
+* FictionalCharacter | Person - FictionalCharacter includes animals
+* Cartoon | ConceptualWork - error in Cyc?
+
 #### Mapping-based Types pair conflicts
 
 | Term 1 | Term 2 | Count | Description |
