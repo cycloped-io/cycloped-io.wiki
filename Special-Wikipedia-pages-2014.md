@@ -5,4 +5,4 @@
 | Data, outlines, etc. | 1704 |
 | **Total special pages** | **314551** |
 | Total pages | 4366636 | 
-| **Total non-special pages | **4052085** |
+| **Total non-special pages** | **4052085** |
