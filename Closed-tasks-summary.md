@@ -87,3 +87,11 @@ There are also other task, especially [72](/structureddynamics/wikipedia-umbel/i
 * [task description](/structureddynamics/wikipedia-umbel/wiki/Umbel-to-Cyc-mapping)
 * [results](/structureddynamics/wikipedia-umbel/wiki/cyc-umbel-mapping-results-2014)
 * [download](/structureddynamics/wikipedia-umbel/wiki/Download#umbel-reference-concepts---cyc-concepts-mapping)
+
+### Automatic mapping of categories using local heuristics
+
+* [ticket](/structureddynamics/wikipedia-umbel/issues/20)
+* [overview](/structureddynamics/wikipedia-umbel/wiki/Overview#automatic-mapping)
+* [description](/structureddynamics/wikipedia-umbel/wiki/Automatic-category-mapping#local-heuristics)
+* [statistics](/structureddynamics/wikipedia-umbel/wiki/Category-mapping-statistics-2013#local-support)
+* [download](/structureddynamics/wikipedia-umbel/wiki/Download#wikipedia-categories---cyc-concepts-automatic-mapping)
