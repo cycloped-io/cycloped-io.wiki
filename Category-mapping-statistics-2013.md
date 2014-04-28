@@ -1,4 +1,6 @@
-## Automatic mapping with local heuristics (3)
+## Local support
+
+### 3rd edition of the algorithm
 
 Differences vs (2) (check [ticket](/structureddynamics/wikipedia-umbel/issues/51) for details):
 * categories with multiple heads are mapped to the generalization of the heads
@@ -26,7 +28,7 @@ Article coverage (number of articles that will receive at least on type based on
 | Articles excluding [special wikipedia pages](special-wikipedia-pages-2014) | 4052085 | 92.8% |
 | Covered articles (excluding lists, etc.) |  (est.) 3461252 | 85.4% |
 
-## Automatic mapping with local heuristics (2)
+### 2nd edition of the algorithm
 
 Differences vs (1) (check [ticket](/structureddynamics/wikipedia-umbel/issues/40) for details):
 * select only most specific collections
@@ -48,7 +50,7 @@ Differences vs (1) (check [ticket](/structureddynamics/wikipedia-umbel/issues/40
 |  Unique cyc terms:                                          | 9551 | |
 
 
-## Automatic mapping with local heuristics (1)
+### 1st edition of the algorithm
 
 Original mapping algorithm
 
