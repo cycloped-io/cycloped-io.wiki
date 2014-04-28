@@ -15,7 +15,7 @@ We mark articles as lists when:
 rlp$ ruby utils/special_pages/identify_lists.rb -o list_pages.csv
 ```
 
-**116199** articles are identified as lists.
+**116199** articles are identified as [lists](https://github.com/structureddynamics/wikipedia-umbel/blob/master/rlp/data/special_pages/list_pages.csv).
 
 ### Problems
 
@@ -47,6 +47,8 @@ We mark articles as disambiguation pages when:
 rlp$ ruby utils/special_pages/identify_disambiguation_pages.rb -o disambiguation_pages.csv
 ```
 
+[Disambiguation pages](https://github.com/structureddynamics/wikipedia-umbel/blob/master/rlp/data/special_pages/disambiguation_pages.csv).
+
 Disambiguation pages from category "All disambiguation pages": **196648**
 
 Disambiguation pages from other categories with "disambiguation pages" in name: **41**
@@ -66,7 +68,7 @@ We mark articles when:
 rlp$ ruby utils/special_pages/identify_indexes.rb -o indexes_outlines_glossaries_data.csv
 ```
 
-**1704** pages are identified as indexes, outlines, glossaries or data pages.
+**1704** pages are identified as [indexes, outlines, glossaries or data pages](https://github.com/structureddynamics/wikipedia-umbel/blob/master/rlp/data/special_pages/indexes_outlines_glossaries_data.csv).
 
 
 ## Summary
