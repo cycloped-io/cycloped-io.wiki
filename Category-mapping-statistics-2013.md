@@ -25,8 +25,10 @@ Article coverage (number of articles that will receive at least on type based on
 |--------------|-------:|---:|
 | All articles | 4366636 | 100% |
 | Covered articles | 3461252 | 79.3% |
-| Articles excluding [special wikipedia pages](special-wikipedia-pages-2014) | 4052085 | 92.8% |
-| Covered articles (excluding lists, etc.) |  (est.) 3461252 | 85.4% |
+| Articles excluding [special Wikipedia pages](special-wikipedia-pages-2014) | 4052085 | 92.8% |
+| Covered articles (excluding special Wikipedia pages) |  (est.) 3461252 | 85.4% |
+| Regular articles with at least one category with plural head | 3700010 | 84.7% |
+| Covered articles (regurlar  & at lest 1 plural category) | (est.) 3461252 | 93.5% |
 
 ### 2nd edition of the algorithm
 
