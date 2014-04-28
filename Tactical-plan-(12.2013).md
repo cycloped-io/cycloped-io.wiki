@@ -9,6 +9,8 @@
 | | `dbpedia-mapping` | [Review and mapping of DBpedia types to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/45) | direct mapping of DBpedia types to Umbel concepts |
 | | `dbpedia-assign` | [Assign DBpedia types-based concepts to articles](/structureddynamics/wikipedia-umbel/issues/62) | Articles with Umbel concepts assigned (via DBpedia) |
 | | `consolidate-datasets` | [Consolidate datasets](/structureddynamics/wikipedia-umbel/issues/71) | All  produced data are better documented |
+| | `complete-mappings` | [Complete initial mapping](/structureddynamics/wikipedia-umbel/issues/72) | Final mapping files will be posted |
+
 
 
 ## Current tasks - April
