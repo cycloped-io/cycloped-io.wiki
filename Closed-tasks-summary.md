@@ -80,6 +80,8 @@ The most authoritative source of various links between Wikipedia pages.
 
 ### Map Cyc concepts to Umbel concepts (and vice-versa)
 
+There are also other task, especially [72](/structureddynamics/wikipedia-umbel/issues/72) aimed at fixing the problems in the mapping.
+
 * [ticket](/structureddynamics/wikipedia-umbel/issues/59)
 * [introduction](/structureddynamics/wikipedia-umbel/wiki/Overview#cyc-and-umbel)
 * [task description](/structureddynamics/wikipedia-umbel/wiki/Umbel-to-Cyc-mapping)
