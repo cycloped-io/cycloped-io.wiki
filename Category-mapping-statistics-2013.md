@@ -100,7 +100,7 @@ Original mapping algorithm
 |  Unique disamb. cyc terms:                                  | 4203 | |
 |  Unique cyc terms:                                          | 9342 | |
 
-Article coverage (number of articles that will receive at least on type based on the mapping): 
+Article coverage (number of articles that will receive at least one type based on the mapping): 
 
 | disambiguation method | count | % (total) | % (excl. lists etc.) |
 |-----------------------|----------|----------:|---------------------:|
