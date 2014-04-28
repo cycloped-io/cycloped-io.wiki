@@ -60,7 +60,9 @@ classes and Cyc terms.
 
 #### Wikipedia categories - Cyc concepts automatic mapping
 
-The automatic mapping
+The automatic mapping between Wikipedia categories and Cyc concepts:
+
+* [local support results](structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/automatic_mapping/local_support.csv) - results of the mapping with local heuristic applied
 
 ### Extraction
 
