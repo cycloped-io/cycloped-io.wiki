@@ -1,12 +1,12 @@
 ## Automatic mapping with local heuristics (3)
 
 Differences vs (2) (check [ticket](/structureddynamics/wikipedia-umbel/issues/51) for details):
-* categories with multiple heads are mapped to generalization (with filtering)
+* categories with multiple heads are mapped to the generalization of the heads
 * Cyc candidates for parents with multiple heads are concatenated
 * 8 Wikipedia editions are consulted for evidences
 
-|  Categories                 | count | percent |
-|-----------------------------|------:|--------:|
+|  Categories                                                 | count | percent |
+|-------------------------------------------------------------|------:|--------:|
 |  Total (non-administrative & plural head)                   | 616143 | 100.0%  |
 |  Unambig. mapped                                            | 143961 | 23.4%  |
 |  Not mapped (no name match)                                 | 46636 | 7.6%  |
@@ -17,15 +17,14 @@ Differences vs (2) (check [ticket](/structureddynamics/wikipedia-umbel/issues/51
 |  Unique disamb. cyc terms:                                  | 4192 | |
 |  Unique cyc terms:                                          | 9340 | |
 
-
 Article coverage (number of articles that will receive at least on type based on the mapping): 
 
 | Article type | count | % |
 |--------------|-------:|---:|
 | All articles | 4366636 | 100% |
 | Covered articles | 3461252 | 79.3% |
-| Articles excluding lists, disambiguation pages, etc |  (est.) 4179926 | 95.7% |
-| Covered articles (excluding lists, etc.) |  (est.) 3461252 | 82.8% |
+| Articles excluding [special wikipedia pages](special-wikipedia-pages-2014) | 4052085 | 92.8% |
+| Covered articles (excluding lists, etc.) |  (est.) 3461252 | 85.4% |
 
 ## Automatic mapping with local heuristics (2)
 
