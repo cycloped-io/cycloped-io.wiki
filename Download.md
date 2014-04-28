@@ -58,7 +58,11 @@ classes and Cyc terms.
 * [DBpedia ontology - Cyc mappings](/structureddynamics/wikipedia-umbel/blob/master/dbpedia-mapping/data/sd_dbpedia_class_cyc_mapping.csv) - mapping created on the basis of new DBpedia - Umbel mapping 
   and Umbel - Cyc mapping. Uses Cyc external ids.
 
-### Other
+#### Wikipedia categories - Cyc concepts
+
+TODO
+
+### Extraction
 
 #### SQL extraction results
 
@@ -80,6 +84,8 @@ produced by Wikipedia miner, but converted to plain CSV format.
 #### Ruby object database
 
 * [en-wiki-2013](http://klon.wzks.uj.edu.pl/wiki-types/rlp/en-2013.tar.gz)
+
+### Wikipedia categories
 
 #### Wikipedia administrative categories
 
@@ -103,6 +109,8 @@ Eponymous categories:
   [sample of category names](http://klon.wzks.uj.edu.pl/wiki-types/category_names_for_eponymous_from_templates.csv.gz)
 * [from article-category name matches](http://klon.wzks.uj.edu.pl/wiki-types/eponymous_from_name.csv.gz),
   [sample of category names](http://klon.wzks.uj.edu.pl/wiki-types/category_names_for_eponymous_from_names.csv.gz)
+
+### Wikipedia articles
 
 #### Wikipedia article abstracts
 
