@@ -25,7 +25,7 @@
 
 | Issues | Code |  Description | Result |
 |---------|------|--------------|--------|
-| | `local-mapping` | [Automatically assign Wikipedia categories to Umbel concepts with local heuristics](/structureddynamics/wikipedia-umbel/issues/20) | Extend coverage of manual mapping |
+| [20](/structureddynamics/wikipedia-umbel/issues/20) | `local-mapping` | [Automatically assign Wikipedia categories to Umbel concepts with local heuristics](/structureddynamics/wikipedia-umbel/issues/20) | Extend coverage of manual mapping |
 
 
 ## Prepared for a review
