@@ -11,11 +11,16 @@ We mark articles as lists when:
 
 ### Results
 
+```bash
+rlp$ ruby utils/special_pages/identify_lists.rb -o list_pages.csv
+```
+
 **116199** articles are identified as lists.
 
 ### Problems
 
-http://ceur-ws.org/Vol-1064/Paulheim_Extending_DBpedia.pdf claims to find 586k lists.
+http://ceur-ws.org/Vol-1064/Paulheim_Extending_DBpedia.pdf claims to find 586k lists. They used: http://en.wikipedia.org/w/index.php?title=Special:Search&limit=500&offset=0&ns0=1&search=%22^list+of%22 This includes redirects and among them regular articles with some lists in body.
+
 
 33k articles do not have `list` in name. There are positives and negatives, e.g.:
 * _Alexander Graham Bell_ is in category _Incomplete lists from June 2009_ (this was fixed in the current
@@ -38,6 +43,10 @@ We mark articles as disambiguation pages when:
 
 ### Results
 
+```bash
+rlp$ ruby utils/special_pages/identify_disambiguation_pages.rb -o disambiguation_pages.csv
+```
+
 Disambiguation pages from category "All disambiguation pages": **196648**
 
 Disambiguation pages from other categories with "disambiguation pages" in name: **41**
@@ -52,6 +61,10 @@ We mark articles when:
 * its name matches `\(data page\)`
 
 ### Results
+
+```bash
+rlp$ ruby utils/special_pages/identify_indexes.rb -o indexes_outlines_glossaries_data.csv
+```
 
 **1704** pages are identified as indexes, outlines, glossaries or data pages.
 
