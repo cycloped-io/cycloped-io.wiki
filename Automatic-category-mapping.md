@@ -91,7 +91,8 @@ different precision.
 
 ### Results
 
-The [results of the local support computation](Category-mapping-statistics-2013#local-support) are discussed on a separate wiki page.
+The [statistics of the local support computation](Category-mapping-statistics-2013#local-support) are available in statistics section. The [results of local support
+computation](Download#wikipedia-categories---cyc-concepts) are available in the download section.
 
 ## Global support
 
