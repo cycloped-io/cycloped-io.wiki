@@ -58,9 +58,9 @@ classes and Cyc terms.
 * [DBpedia ontology - Cyc mappings](/structureddynamics/wikipedia-umbel/blob/master/dbpedia-mapping/data/sd_dbpedia_class_cyc_mapping.csv) - mapping created on the basis of new DBpedia - Umbel mapping 
   and Umbel - Cyc mapping. Uses Cyc external ids.
 
-#### Wikipedia categories - Cyc concepts
+#### Wikipedia categories - Cyc concepts automatic mapping
 
-TODO
+The automatic mapping
 
 ### Extraction
 
