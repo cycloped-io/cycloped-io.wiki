@@ -301,23 +301,44 @@ mapping is done in two steps:
 * using [local heuristics](/structureddynamics/wikipedia-umbel/wiki/Category-mapping#wiki-local-heuristics)
 * using [global (taxonomy-wide) heuristics](/structureddynamics/wikipedia-umbel/wiki/Category-mapping#wiki-global-heuristics)
 
-The first step is targeted at individual categories - we generate the list of candidate mappings,
+##### Local support
+
+The first step - [local support computation](automatic category mapping#local-heuristics) -
+ is targeted at individual categories - we generate the list of candidate mappings,
 then we filter out the concepts that don't fulfill certain requirements (e.g. are not Cyc collections
 or are not mapped to nouns) and then try to disambiguate the mapping, by computing the match
 between *local* neighborhood of the Wikipedia category and the corresponding Cyc concept. 
+The match is verified by checking if the there is `genls` relation between child and parent
+categories as well as `isa` relation between articles that belong to the category. 
+All such relations are counted and treated as **support** of the candidate mapping.
 
-Then we apply the global (taxonomy-wide) heuristic (this is work-in-progress). The algorithm tries
+##### Global support
+
+Then we compute [global support](Automatic-category-mapping#global-support) for 
+the candidate mappings. We go bottom up in the category tree
+aggregating the support for each candidate mapping separately. As a result at higher levels of the
+hierarchy the support for given interpretation might be much higher than computed solely on the
+basis of local heuristic.
+
+##### Global heuristic
+
+At the end we apply a [global (taxonomy-wide) heuristic](Automatic-category-mapping#global-heuristics). 
+The algorithm tries
 to disambiguate and map the Wikipedia categories taking into account each Wikipedia taxonomy 
 (established via semantic parents). In that case, the score for the whole set of categories in one
 taxonomy is more relevant that the scores assigned to each of the categories using local heuristic.
 It also allows for establishing mapping for categories, that have zero score according to local 
-heuristic. So far this procedure was not applied.
+heuristic. 
 
-Current articles coverage (using semantic parent relationships; articles lacking categories that
-are not administrative or lack plural head are excluded) is as follows:
-* 78% using manual A. Pohl mapping
-* 81% using automatic mapping with local heuristic
-* 89% using both
+##### Final notes
+
+It should be noted, however, that global heuristic may not give better results than the mapping
+based solely on local or global support. This is due to the fact, that the semantic parentship
+is pretty loose relation while the algorithm is pretty restrictive and removes all inconsistent
+mapping immediately, making some of the valid mappings to disappear.
+
+At present it is not known which of the methods gives the best results, so each one is used
+to assign the category-based Umbel concepts to the Wikipedia articels.
 
 ## Wikipedia articles
 
