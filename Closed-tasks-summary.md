@@ -77,3 +77,11 @@ The most authoritative source of various links between Wikipedia pages.
 * [description of abstract extraction](/structureddynamics/wikipedia-umbel/wiki/First-sentence-parsing#data-preparation) (part of first sentence parsing)
 * [DBpedia links](/structureddynamics/wikipedia-umbel/wiki/Resources#dbpedia)
 * [abstracts download](/structureddynamics/wikipedia-umbel/wiki/Download#wikipedia-article-abstracts)
+
+### Map Cyc concepts to Umbel concepts (and vice-versa)
+
+* [ticket](/structureddynamics/wikipedia-umbel/issues/59)
+* [introduction](/structureddynamics/wikipedia-umbel/wiki/Overview#cyc-and-umbel)
+* [task description](/structureddynamics/wikipedia-umbel/wiki/Umbel-to-Cyc-mapping)
+* [results](/structureddynamics/wikipedia-umbel/wiki/cyc-umbel-mapping-results-2014)
+* [download](/structureddynamics/wikipedia-umbel/wiki/Download#cyc-umbel-mapping)
