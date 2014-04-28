@@ -82,9 +82,9 @@ Original mapping algorithm
 | intersection AA and MSD                  |       | 1167  |
 | intersection AA and (MA or MSD)          |       | 2360  |
 
-## Automatic mapping with global heuristics (1)
+## Global support
 
-### Aggregated results (1-st phase)
+### 1st edition of the algorithm
 
 |  Categories                 | count | percent |
 |-----------------------------|------:|--------:|
