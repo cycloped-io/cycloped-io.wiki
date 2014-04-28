@@ -84,4 +84,4 @@ The most authoritative source of various links between Wikipedia pages.
 * [introduction](/structureddynamics/wikipedia-umbel/wiki/Overview#cyc-and-umbel)
 * [task description](/structureddynamics/wikipedia-umbel/wiki/Umbel-to-Cyc-mapping)
 * [results](/structureddynamics/wikipedia-umbel/wiki/cyc-umbel-mapping-results-2014)
-* [download](/structureddynamics/wikipedia-umbel/wiki/Download#cyc-umbel-mapping)
+* [download](/structureddynamics/wikipedia-umbel/wiki/Download#umbel-reference-concepts---cyc-concepts-mapping)
