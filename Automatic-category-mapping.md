@@ -91,7 +91,7 @@ different precision.
 
 ### Results
 
-The results of the local support computation are discussed on a [separate wiki page](Category-mapping-statistics-2013#local-support).
+The [results of the local support computation](Category-mapping-statistics-2013#local-support) are discussed on a separate wiki page.
 
 ## Global support
 
