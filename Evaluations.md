@@ -24,29 +24,42 @@ algorithm but not present in the validation set.
 
 ### Permissive
 
-We evaluate each mapping term with each verification term and ask if based on mapping term we can answer question _Is (not) the article a validation term?_:
-* if they are equal then it is TP or FP (depending on decision)
-* if verification term is positive then
-  * if mapping term generalizes to validation term then it is TP
-  * if mapping and validation terms are disjoint then it is FN
-* if verification term is negative then
-  * if mapping and validation terms are disjoint then it is TN
-  * if mapping term generalizes to validation term then it is FP
+We compare each classification that was verified by the annotators with each classification produced
+by our algorithm. Two questions are considered:
+* if the verification was positive: _Is the article **X** a kind of **term** ?_, e.g. 
+  _Is Michael Jackson a singer?_
+* if the verification was negative: _Is the article **X** not a kind of **term**?_, e.g.
+  _Is Micheal Jackson not an organization?_
+
+There might be several outcomes of such questions, depending on the **terms**:
+* if they are equal then it is TP or FP (depending on decision made by the algorithm and annotator)
+* if verification was positive then:
+  * if mapping term generalizes to validation term then it is TP (because we can infer that the
+    answer is true, e.g. algorithm decides that _Michael Jackson was a American Singer_, so
+    the answer for the question _Is (was) Michael Jackson a Singer_ is **yes**)
+  * if mapping and validation terms are disjoint then it is FN (because the algorithm infers
+    that the answer is **no**)
+  * if neither of the situations occurs, the result is discarded (not included in the statistics)
+* if verification was negative then:
+  * if mapping and validation terms are disjoint then it is TN (because the algorithm correctly
+    infers the answer to be **no**)
+  * if mapping term generalizes to validation term then it is FP (because the algorithm incorrectly
+    infers the answer to be **yes**)
+  * if neither of the situations occurs, the result is discarded (not included in the statistics)
 
 
 ### Restrictive
 
-We evaluate each mapping term with each verification term and ask if based on mapping term we can answer question _Is (not) the article a validation term?_:
-* if they are equal then it is TP or FP (depending on decision)
-* if verification term is positive then
-  * if mapping and validation terms are disjoint then it is FN
-* if verification term is negative then
-  * if mapping and validation terms are disjoint then it is TN
+The schema is similar to permissive with the exception that we do not include decisions made
+via generalization relation. It accommodates the fact that even if we can infer from _American singer_
+_Singer_, we cannot tell that _American singer_ is in fact a valid. However if the verification
+was negative, we use the generalization relation, to infer that the decision is wrong (FP).
+
 
 ### Example-wise Pr/Rc computation
 
-We sum all classes (TP, TN, FP, FN) and calculate precision and recall. This can be biased by some article having a lot of categories (in hundreds). 
+We sum all classes (TP, TN, FP, FN) and calculate precision and recall. This can be biased by some article having a lot of categories (e.g. hundreds). 
 
 ### Article-wise Pr/Rc computation
 
-We calculate precision and recall for every article and compute means.
+We calculate precision and recall for every article and compute means for article-wise averaged values.
