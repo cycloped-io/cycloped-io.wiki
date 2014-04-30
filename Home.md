@@ -8,7 +8,7 @@
   * [[UMBEL v 1.10 efforts]]
 * Ideas
   * [[classification approaches]]
-  * [[validation]]
+  * [[validation approaches]]
   * [[papers]]
   * [[publication]]
 * Documentation
