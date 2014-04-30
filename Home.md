@@ -15,7 +15,7 @@
   * [[Wikipedia categories]]
   * [[Wikipedia articles]]
   * [[Mapping]]
-  * [[Validation]
+  * [[Validation]]
 * Data
   * [[data formats]]
   * [external resources](resources)
