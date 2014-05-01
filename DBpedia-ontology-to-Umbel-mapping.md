@@ -2,6 +2,15 @@ We analyse mapping-based types from DBpedia:
 * Mapping-based Types
 * Mapping-based Types (Heuristic) - "Contains 3.4M additional triples of the form $object rdf:type $class that were generated using the heuristic described in Paulheim/Bizer: Type Inference on Noisy RDF Data (ISWC 2013). The estimated precision of those statements is 95%."
 
+## Convert to Cyc
+
+Some mappings are difficult to map to Cyc from UMBEL:
+| DBpedia | UMBEL | Cyc |
+| --- | --- | --- |
+| Drug | DrugProduct |  |
+| SoccerTournament | SoccerTournament |  |
+| Locality | PopulatedLocally | GeographicalRegion? |
+
 ## Identify conflicts
 
 For each article we check if its types are disjoint using OpenCyc.
