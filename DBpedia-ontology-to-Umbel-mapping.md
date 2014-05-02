@@ -63,6 +63,6 @@ Other:
 * AristocratTypeByTitle | Person - AristocratTypeByTitle is SecondOrderCollection, maybe Aristocrat
 * Tournament | SportsEvent- Tournament is (GroupFn SportsEvent)
 * Canal | NaturalThing - Canal is artificial
-* Drink | Food
+* Drink | Food - both genls to FoodOrDrink
 * EukaryoticOrganism | [:FruitFn, :GrapeVine] - wrong mapping?
 * CourtCase | WorkQuantity
