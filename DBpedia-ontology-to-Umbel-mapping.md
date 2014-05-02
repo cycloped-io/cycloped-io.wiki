@@ -33,8 +33,8 @@ For each article we check if its types are disjoint using OpenCyc.
 
 | | Concepts with conflicts | All concepts |
 | --- | --- | --- |
-| Mapping-based Types | 477310 | 3243477 |
-| Mapping-based Types (Heuristic) | 52148 | 618842 |
+| Mapping-based Types | 324543 | 3243477 |
+| Mapping-based Types (Heuristic) | 28813 | 618842 |
 
 Statistics shows occurrences of conflicting Cyc collection pairs, that are assigned to concepts:
 * [Mapping-based Types](https://github.com/structureddynamics/wikipedia-umbel/blob/master/dbpedia-mapping/data/pair_conflicts.csv)
@@ -49,10 +49,7 @@ Columns:
 ### Problems (some)
 
 Wrong mapping:
-* Eukaryote should be mapped to EukaryoticOrganism, not EukaryoticCell
-* Album should be mapped to Album-CW, not Album-IBO
 * Single should be mapped to SingleRecording-CW, not MusicSingle
-* TelevisionShow should be mapped to TVShow-CW, not TVShow-IBT
 * Infrastructure should be mapped to InfrastructureProduct, not Facility_Construct
 
 typeGenls relations:
@@ -62,3 +59,4 @@ Other:
 * Person | RoyalFamily - RoyalFamily is set of Persons
 * FictionalCharacter | Person - FictionalCharacter includes animals
 * Cartoon | ConceptualWork - error in Cyc?
+* AristocratTypeByTitle | Person - AristocratTypeByTitle is SecondOrderCollection, maybe Aristocrat
