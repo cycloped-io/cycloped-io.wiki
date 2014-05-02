@@ -5,11 +5,25 @@ We analyse mapping-based types from DBpedia:
 ## Convert to Cyc
 
 Some mappings are difficult to map to Cyc from UMBEL:
+
 | DBpedia | UMBEL | Cyc |
 | --- | --- | --- |
-| Drug | DrugProduct |  |
+| Drug | DrugProduct | PharmaceuticalType, DrugSubstance? |
 | SoccerTournament | SoccerTournament |  |
-| Locality | PopulatedLocally | GeographicalRegion? |
+| Locality | PopulatedLocally | GeographicalRegion, State-Geopolitical? |
+| SubMunicipality | PopulatedPlacePart | PopulatedPlace, Municipality? |
+| FrenchLocality | PopulatedLocality | FrenchRegion? |
+| HistoricalPeriod | HistoricalPeriod | HistoricPeriod |
+| TopicalConcept | TopicsCategories |  |
+| Artwork | VisualWork-CW | VisualWork |
+| ClassicalMusicComposition | MusicalCompostion-Classical | MusicalComposition-Classical **(typo in UMBEL)** |
+| SiteOfSpecialScientificInterest | UNESCOWorldHeritageSite | UNESCOWorldHertitageSite (typo in Cyc) |
+| WorldHeritageSite | UNESCOWorldHeritageSite | UNESCOWorldHertitageSite (typo in Cyc) |
+| BoxingStyle | BoxingSport-CW | Boxing-SportCW |
+| Depth | Depth |  |
+| PeriodOfArtisticStyle | HistoricalPeriod | HistoricPeriod |
+| ProtohistoricalPeriod | HistoricalPeriod | HistoricPeriod |
+| ArtistDiscography | InformatonStore | InformationStore **(typo in UMBEL)** |
 
 ## Identify conflicts
 
