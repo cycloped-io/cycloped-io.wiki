@@ -49,8 +49,9 @@ Columns:
 ### Problems (some)
 
 Wrong mapping:
-* Single should be mapped to SingleRecording-CW, not MusicSingle
-* Infrastructure should be mapped to InfrastructureProduct, not Facility_Construct
+* Single (619) should be mapped to SingleRecording-CW, not MusicSingle
+* Infrastructure (426) should be mapped to InfrastructureProduct, not Facility_Construct
+* Grape (553) maybe should be mapped to GrapeVine, not [:FruitFn, :GrapeVine]
 
 typeGenls relations:
 * typeGenls BiologicalSpecies Animal
@@ -60,3 +61,8 @@ Other:
 * FictionalCharacter | Person - FictionalCharacter includes animals
 * Cartoon | ConceptualWork - error in Cyc?
 * AristocratTypeByTitle | Person - AristocratTypeByTitle is SecondOrderCollection, maybe Aristocrat
+* Tournament | SportsEvent- Tournament is (GroupFn SportsEvent)
+* Canal | NaturalThing - Canal is artificial
+* Drink | Food
+* EukaryoticOrganism | [:FruitFn, :GrapeVine] - wrong mapping?
+* CourtCase | WorkQuantity
