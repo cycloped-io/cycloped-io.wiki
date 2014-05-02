@@ -16,14 +16,14 @@ Some mappings are difficult to map to Cyc from UMBEL:
 | HistoricalPeriod | HistoricalPeriod | HistoricPeriod |
 | TopicalConcept | TopicsCategories |  |
 | Artwork | VisualWork-CW | VisualWork |
-| ClassicalMusicComposition | MusicalCompostion-Classical | MusicalComposition-Classical **(typo in UMBEL)** |
+| ClassicalMusicComposition | MusicalCompostion-Classical | MusicalComposition-Classical (typo) |
 | SiteOfSpecialScientificInterest | UNESCOWorldHeritageSite | UNESCOWorldHertitageSite (typo in Cyc) |
 | WorldHeritageSite | UNESCOWorldHeritageSite | UNESCOWorldHertitageSite (typo in Cyc) |
 | BoxingStyle | BoxingSport-CW | Boxing-SportCW |
 | Depth | Depth |  |
 | PeriodOfArtisticStyle | HistoricalPeriod | HistoricPeriod |
 | ProtohistoricalPeriod | HistoricalPeriod | HistoricPeriod |
-| ArtistDiscography | InformatonStore | InformationStore **(typo in UMBEL)** |
+| ArtistDiscography | InformatonStore | InformationStore (typo) |
 
 ## Identify conflicts
 
