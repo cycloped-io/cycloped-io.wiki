@@ -8,18 +8,18 @@ Some mappings are difficult to map to Cyc from UMBEL:
 
 | DBpedia | UMBEL | Cyc |
 | --- | --- | --- |
-| Drug | DrugProduct | PharmaceuticalType, DrugSubstance? |
-| SoccerTournament | SoccerTournament |  |
-| Locality | PopulatedLocally | GeographicalRegion, State-Geopolitical? |
-| SubMunicipality | PopulatedPlacePart | PopulatedPlace, Municipality? |
-| FrenchLocality | PopulatedLocality | FrenchRegion? |
+| Drug | DrugProduct | PharmaceuticalType |
+| SoccerTournament | SoccerTournament | Tournament  |
+| Locality | PopulatedLocally | AdministrativeDistrict |
+| SubMunicipality | PopulatedPlacePart | AdministrativeDistrict |
+| FrenchLocality | PopulatedLocality | AdministrativeDistrict |
 | HistoricalPeriod | HistoricalPeriod | HistoricPeriod |
 | TopicalConcept | TopicsCategories |  |
 | Artwork | VisualWork-CW | VisualWork |
 | ClassicalMusicComposition | MusicalCompostion-Classical | MusicalComposition-Classical (typo) |
 | SiteOfSpecialScientificInterest | UNESCOWorldHeritageSite | UNESCOWorldHertitageSite (typo in Cyc) |
 | WorldHeritageSite | UNESCOWorldHeritageSite | UNESCOWorldHertitageSite (typo in Cyc) |
-| BoxingStyle | BoxingSport-CW | Boxing-SportCW |
+| BoxingStyle | BoxingSport-CW |  |
 | Depth | Depth |  |
 | PeriodOfArtisticStyle | HistoricalPeriod | HistoricPeriod |
 | ProtohistoricalPeriod | HistoricalPeriod | HistoricPeriod |
