@@ -10,3 +10,4 @@ These are results for a Wikipedia dump from 10.2013 and experiments carried out 
 * [[Manual mapping results 2014]] - result of merging SD manual mapping with A. Pohl manual mapping
 * [[Cyc Umbel mapping results 2014]]
 * [[Special Wikipedia pages 2014]] - lists, disambiguation pages and similar
+* [DBpedia ontology to UMBEL mapping 2014](DBpedia ontology to UMBEL mapping)
