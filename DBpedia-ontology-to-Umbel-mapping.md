@@ -34,7 +34,7 @@ For each article we check if its types are disjoint using OpenCyc.
 | | Concepts with conflicts | All concepts |
 | --- | --- | --- |
 | Mapping-based Types | 324543 | 3243477 |
-| Mapping-based Types (Heuristic) | 28813 | 618842 |
+| Mapping-based Types (Heuristic) | 27169 | 618842 |
 
 Statistics shows occurrences of conflicting Cyc collection pairs, that are assigned to concepts:
 * [Mapping-based Types](https://github.com/structureddynamics/wikipedia-umbel/blob/master/dbpedia-mapping/data/pair_conflicts.csv)
