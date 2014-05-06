@@ -32,7 +32,7 @@ For each article we check if its types are disjoint using OpenCyc.
 ### Results
 
 | | Concepts with conflicts | Concepts with conflicts (only FirstOrderCollections) | All concepts |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | Mapping-based Types | 258848 | 30679 | 3243477 |
 | Mapping-based Types (Heuristic) | 27169 | | 618842 |
 
