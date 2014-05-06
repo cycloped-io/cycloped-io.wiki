@@ -66,3 +66,15 @@ Other:
 * Drink | Food - both genls to FoodOrDrink
 * EukaryoticOrganism | [:FruitFn, :GrapeVine] - wrong mapping?
 * CourtCase | WorkQuantity
+
+### Problems (some) v.2
+
+* SportsEvent and Tournament are disjoint
+* Food should be mapped to FoodOrDrink (based on description)
+* Building and Library-Organization are disjoint
+* MusicalDrama is not ConceptualWork - wrong mapping?
+* MassTransitSystem is disjoint with ConstructionArtifact, TravelRoute, InfrastructureProduct, Place
+* WorkQuantity is disjoint with CourtCase-Appellate, CourtCase
+
+Actual conflict in DBpedia:
+* Canal and NaturalThing
