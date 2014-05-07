@@ -22,7 +22,7 @@
 
 ## Local support
 
-
+## Local support with conflicts resolved
 
 ## Global support
 
@@ -49,6 +49,17 @@
 | Article-wise precision | 0.750 | 0.784 | 0.737 |
 | Article-wise recall | 0.308 | 0.387 | 0.326 |
 | Article-wise F1 | 0.437 | 0.518 | 0.452 |
+
+## Global (semantic parents) with conflicts resolved
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.840 | 0.863 | 0.819 |
+| Recall | 0.270 | 0.451 | 0.372 |
+| F1 | 0.408 | 0.592 | 0.511 |
+| Article-wise precision | 0.840 | 0.849 | 0.821 |
+| Article-wise recall | 0.273 | 0.447 | 0.401 |
+| Article-wise F1 | 0.412 | 0.585 | 0.539 |
 
 ## Old mapping
 
