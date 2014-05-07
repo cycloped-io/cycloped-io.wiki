@@ -20,6 +20,17 @@
 | Article-wise recall | 0.192 | 0.638 | 0.567 |
 | Article-wise F1 | 0.321 | 0.771 | 0.714 |
 
+## Global (semantic parents)
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.748 | 0.798 | 0.733 |
+| Recall | 0.305 | 0.371 | 0.291 |
+| F1 | 0.433 | 0.506 | 0.417 |
+| Article-wise precision | 0.750 | 0.784 | 0.737 |
+| Article-wise recall | 0.308 | 0.387 | 0.326 |
+| Article-wise F1 | 0.437 | 0.518 | 0.452 |
+
 ## Old mapping
 
 ### Categories
