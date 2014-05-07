@@ -20,6 +20,25 @@
 | Article-wise recall | 0.192 | 0.638 | 0.567 |
 | Article-wise F1 | 0.321 | 0.771 | 0.714 |
 
+## Local support
+
+
+
+## Global support
+
+
+
+## Global support with conflicts resolved
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.835 | 0.887 | 0.819 |
+| Recall | 0.577 | 0.733 | 0.614 |
+| F1 | 0.682 | 0.803 | 0.702 |
+| Article-wise precision | 0.839 | 0.843 | 0.831 |
+| Article-wise recall | 0.576 | 0.739 | 0.726 |
+| Article-wise F1 | 0.683 | 0.788 | 0.775 |
+
 ## Global (semantic parents)
 
 | | Neutral | Permissive | Restrictive |
