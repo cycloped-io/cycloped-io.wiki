@@ -22,6 +22,8 @@
 
 ## Old mapping
 
+### Categories
+
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
 | Precision | 0.747 | 0.784 | 0.740 |
@@ -30,3 +32,36 @@
 | Article-wise precision | 0.747 | 0.781 | 0.742 |
 | Article-wise recall | 0.386 | 0.518 | 0.464 |
 | Article-wise F1 | 0.509 | 0.623 | 0.571 |
+
+### Introductory sentence (definition)
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.949 | 0.931 | 0.926 |
+| Recall | 0.560 | 0.953 | 0.949 |
+| F1 | 0.704 | 0.942 | 0.938 |
+| Article-wise precision | 0.949 | 0.931 | 0.926 |
+| Article-wise recall | 0.560 | 0.953 | 0.949 |
+| Article-wise F1 | 0.704 | 0.942 | 0.938 |
+
+### Direct mapping
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.930 | 0.938 | 0.904 |
+| Recall | 0.355 | 0.905 | 0.857 |
+| F1 | 0.514 | 0.921 | 0.880 |
+| Article-wise precision | 0.930 | 0.925 | 0.904 |
+| Article-wise recall | 0.353 | 0.887 | 0.857 |
+| Article-wise F1 | 0.512 | 0.905 | 0.880 |
+
+### Infobox
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.843 | 0.915 | 0.843 |
+| Recall | 0.337 | 0.819 | 0.694 |
+| F1 | 0.482 | 0.864 | 0.761 |
+| Article-wise precision | 0.848 | 0.899 | 0.848 |
+| Article-wise recall | 0.334 | 0.813 | 0.731 |
+| Article-wise F1 | 0.480 | 0.854 | 0.785 |
