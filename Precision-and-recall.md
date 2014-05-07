@@ -22,11 +22,36 @@
 
 ## Local support
 
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.730 | 0.859 | 0.809 |
+| Recall | 0.608 | 0.595 | 0.505 |
+| F1 | 0.663 | 0.703 | 0.622 |
+| Article-wise precision | 0.738 | 0.749 | 0.730 |
+| Article-wise recall | 0.607 | 0.550 | 0.501 |
+| Article-wise F1 | 0.666 | 0.634 | 0.594 |
+
 ## Local support with conflicts resolved
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.838 | 0.891 | 0.824 |
+| Recall | 0.561 | 0.728 | 0.605 |
+| F1 | 0.672 | 0.801 | 0.697 |
+| Article-wise precision | 0.843 | 0.847 | 0.834 |
+| Article-wise recall | 0.560 | 0.728 | 0.713 |
+| Article-wise F1 | 0.673 | 0.783 | 0.769 |
 
 ## Global support
 
-
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.732 | 0.859 | 0.809 |
+| Recall | 0.616 | 0.596 | 0.506 |
+| F1 | 0.669 | 0.704 | 0.623 |
+| Article-wise precision | 0.741 | 0.750 | 0.732 |
+| Article-wise recall | 0.615 | 0.551 | 0.504 |
+| Article-wise F1 | 0.672 | 0.635 | 0.597 |
 
 ## Global support with conflicts resolved
 
