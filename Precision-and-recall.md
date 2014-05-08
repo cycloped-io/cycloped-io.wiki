@@ -88,6 +88,28 @@
 | Article-wise recall | 0.595 | 0.783 | 0.770 |
 | Article-wise F1 | 0.697 | 0.813 | 0.800 |
 
+## Global support semantic
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.699 | 0.774 | 0.687 |
+| Recall | 0.503 | 0.417 | 0.314 |
+| F1 | 0.585 | **0.542** | 0.431 |
+| Article-wise precision | 0.710 | 0.727 | 0.701 |
+| Article-wise recall | 0.507 | 0.457 | 0.405 |
+| Article-wise F1 | 0.592 | 0.561 | 0.514 |
+
+### with conflicts resolved
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.849 | 0.889 | 0.836 |
+| Recall | 0.457 | 0.678 | 0.572 |
+| F1 | 0.594 | **0.770** | 0.679 |
+| Article-wise precision | 0.855 | 0.860 | 0.846 |
+| Article-wise recall | 0.462 | 0.661 | 0.638 |
+| Article-wise F1 | 0.600 | 0.748 | 0.728 |
+
 ## Merged
 
 ### Global support & DBpedia infobox most specified
