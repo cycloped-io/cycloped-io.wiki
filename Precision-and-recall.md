@@ -162,42 +162,42 @@
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
-| Precision | 0.731 | 0.772 | 0.723 |
-| Recall | 0.395 | 0.550 | 0.486 |
-| F1 | 0.513 | **0.642** | 0.581 |
-| Article-wise precision | 0.731 | 0.773 | 0.731 |
-| Article-wise recall | 0.398 | 0.548 | 0.493 |
-| Article-wise F1 | 0.515 | 0.642 | 0.589 |
+| Precision | 0.721 | 0.765 | 0.714 |
+| Recall | 0.465 | 0.575 | 0.510 |
+| F1 | 0.565 | **0.656** | 0.595 |
+| Article-wise precision | 0.727 | 0.764 | 0.727 |
+| Article-wise recall | 0.468 | 0.571 | 0.523 |
+| Article-wise F1 | 0.569 | 0.653 | 0.608 |
 
 ### Introductory sentence (definition)
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
-| Precision | 0.946 | 0.939 | 0.933 |
-| Recall | 0.551 | 0.951 | 0.946 |
-| F1 | 0.697 | **0.945** | 0.940 |
-| Article-wise precision | 0.946 | 0.939 | 0.933 |
-| Article-wise recall | 0.551 | 0.951 | 0.946 |
-| Article-wise F1 | 0.697 | 0.945 | 0.940 |
+| Precision | 0.948 | 0.931 | 0.924 |
+| Recall | 0.575 | 0.931 | 0.924 |
+| F1 | 0.716 | **0.931** | 0.924 |
+| Article-wise precision | 0.948 | 0.930 | 0.924 |
+| Article-wise recall | 0.575 | 0.946 | 0.941 |
+| Article-wise F1 | 0.716 | 0.938 | 0.932 |
 
 ### Direct mapping
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
-| Precision | 0.931 | 0.956 | 0.931 |
-| Recall | 0.368 | 0.939 | 0.905 |
-| F1 | 0.528 | **0.947** | 0.918 |
-| Article-wise precision | 0.931 | 0.947 | 0.931 |
-| Article-wise recall | 0.367 | 0.927 | 0.905 |
-| Article-wise F1 | 0.526 | 0.937 | 0.918 |
+| Precision | 0.880 | 0.926 | 0.871 |
+| Recall | 0.445 | 0.955 | 0.920 |
+| F1 | 0.591 | **0.940** | 0.895 |
+| Article-wise precision | 0.885 | 0.907 | 0.875 |
+| Article-wise recall | 0.444 | 0.950 | 0.935 |
+| Article-wise F1 | 0.592 | 0.928 | 0.904 |
 
 ### Infobox
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
-| Precision | 0.838 | 0.913 | 0.838 |
-| Recall | 0.356 | 0.891 | 0.803 |
-| F1 | 0.500 | **0.902** | 0.820 |
-| Article-wise precision | 0.843 | 0.896 | 0.843 |
-| Article-wise recall | 0.353 | 0.905 | 0.856 |
-| Article-wise F1 | 0.498 | 0.900 | 0.850 |
+| Precision | 0.804 | 0.902 | 0.804 |
+| Recall | 0.512 | 0.894 | 0.788 |
+| F1 | 0.626 | **0.898** | 0.796 |
+| Article-wise precision | 0.812 | 0.878 | 0.812 |
+| Article-wise recall | 0.507 | 0.932 | 0.902 |
+| Article-wise F1 | 0.624 | 0.904 | 0.855 |
