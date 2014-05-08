@@ -20,6 +20,17 @@
 | Article-wise recall | 0.192 | 0.638 | 0.567 |
 | Article-wise F1 | 0.321 | 0.771 | 0.714 |
 
+## DBpedia heuristic
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | NaN | 1.000 | NaN |
+| Recall | 0.000 | 0.057 | 0.000 |
+| F1 | NaN | 0.108 | NaN |
+| Article-wise precision | 0.000 | 1.000 | 0.000 |
+| Article-wise recall | 0.000 | 0.071 | 0.000 |
+| Article-wise F1 | 0.000 | 0.133 | 0.000 |
+
 ## Local support
 
 | | Neutral | Permissive | Restrictive |
