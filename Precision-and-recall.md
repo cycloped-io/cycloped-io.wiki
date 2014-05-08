@@ -97,16 +97,16 @@
 | Article-wise recall | 0.239 | 0.434 | 0.370 |
 | Article-wise F1 | 0.373 | 0.576 | 0.510 |
 
-## Global support with conflicts resolved merged with DBpedia (including heuristics)
+## Global support with conflicts resolved merged with DBpedia (without heuristics)
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
-| Precision | 0.853 | 0.910 | 0.841 |
-| Recall | 0.544 | 0.677 | 0.523 |
-| F1 | 0.664 | 0.776 | 0.645 |
-| Article-wise precision | 0.857 | 0.862 | 0.851 |
-| Article-wise recall | 0.544 | 0.675 | 0.663 |
-| Article-wise F1 | 0.665 | 0.757 | 0.745 |
+| Precision | 0.839 | 0.882 | 0.817 |
+| Recall | 0.353 | 0.666 | 0.544 |
+| F1 | 0.497 | 0.759 | 0.653 |
+| Article-wise precision | 0.839 | 0.845 | 0.820 |
+| Article-wise recall | 0.351 | 0.646 | 0.604 |
+| Article-wise F1 | 0.495 | 0.732 | 0.696 |
 
 ## Old mapping
 
