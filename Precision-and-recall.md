@@ -1,156 +1,47 @@
-## DBpedia
-
-| | Neutral | Permissive | Restrictive |
-| --- | --- | --- | --- |
-| Precision | 0.983 | 0.978 | 0.966 |
-| Recall | 0.197 | 0.545 | 0.432 |
-| F1 | 0.328 | 0.700 | 0.597 |
-| Article-wise precision | 0.983 | 0.974 | 0.966 |
-| Article-wise recall | 0.199 | 0.567 | 0.496 |
-| Article-wise F1 | 0.331 | 0.717 | 0.655 |
-
-### DBpedia (using only FirstOrderCollections)
-
-| | Neutral | Permissive | Restrictive |
-| --- | --- | --- | --- |
-| Precision | 0.982 | 0.978 | 0.965 |
-| Recall | 0.190 | 0.611 | 0.495 |
-| F1 | 0.318 | 0.752 | 0.655 |
-| Article-wise precision | 0.982 | 0.974 | 0.965 |
-| Article-wise recall | 0.192 | 0.638 | 0.567 |
-| Article-wise F1 | 0.321 | 0.771 | 0.714 |
-
-### DBpedia heuristic
-
-| | Neutral | Permissive | Restrictive |
-| --- | --- | --- | --- |
-| Precision | NaN | 1.000 | NaN |
-| Recall | 0.000 | 0.057 | 0.000 |
-| F1 | NaN | 0.108 | NaN |
-| Article-wise precision | 0.000 | 1.000 | 0.000 |
-| Article-wise recall | 0.000 | 0.071 | 0.000 |
-| Article-wise F1 | 0.000 | 0.133 | 0.000 |
-
-### DBpedia most specific using only FirstOrderCollections
-
-| | Neutral | Permissive | Restrictive |
-| --- | --- | --- | --- |
-| Precision | 0.960 | 0.966 | 0.923 |
-| Recall | 0.089 | 0.576 | 0.364 |
-| F1 | 0.163 | 0.722 | 0.522 |
-| Article-wise precision | 0.960 | 0.966 | 0.923 |
-| Article-wise recall | 0.089 | 0.576 | 0.364 |
-| Article-wise F1 | 0.163 | 0.722 | 0.522 |
-
-### DBpedia heuristic most specific using only FirstOrderCollections
-
-| | Neutral | Permissive | Restrictive |
-| --- | --- | --- | --- |
-| Precision | NaN | 1.000 | NaN |
-| Recall | 0.000 | 0.105 | 0.000 |
-| F1 | NaN | 0.190 | NaN |
-| Article-wise precision | 0.000 | 1.000 | 0.000 |
-| Article-wise recall | 0.000 | 0.105 | 0.000 |
-| Article-wise F1 | 0.000 | 0.190 | 0.000 |
-
 ## Local support
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
-| Precision | 0.769 | 0.865 | 0.819 |
-| Recall | 0.472 | 0.584 | 0.497 |
-| F1 | 0.585 | 0.697 | 0.618 |
-| Article-wise precision | 0.777 | 0.791 | 0.764 |
-| Article-wise recall | 0.472 | 0.529 | 0.470 |
-| Article-wise F1 | 0.587 | 0.634 | 0.582 |
+| Precision | 0.717 | 0.852 | 0.799 |
+| Recall | 0.630 | 0.630 | 0.541 |
+| F1 | 0.671 | **0.724** | 0.645 |
+| Article-wise precision | 0.726 | 0.737 | 0.716 |
+| Article-wise recall | 0.627 | 0.584 | 0.532 |
+| Article-wise F1 | 0.673 | 0.651 | 0.610 |
 
-## Local support with conflicts resolved
+### with conflicts resolved
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
-| Precision | 0.852 | 0.886 | 0.833 |
-| Recall | 0.428 | 0.714 | 0.616 |
-| F1 | 0.570 | 0.790 | 0.709 |
-| Article-wise precision | 0.852 | 0.863 | 0.837 |
-| Article-wise recall | 0.429 | 0.704 | 0.666 |
-| Article-wise F1 | 0.570 | 0.775 | 0.742 |
+| Precision | 0.835 | 0.888 | 0.819 |
+| Recall | 0.591 | 0.788 | 0.682 |
+| F1 | 0.692 | **0.835** | 0.744 |
+| Article-wise precision | 0.839 | 0.845 | 0.831 |
+| Article-wise recall | 0.589 | 0.778 | 0.764 |
+| Article-wise F1 | 0.692 | 0.810 | 0.796 |
 
 ## Global support
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
-| Precision | 0.767 | 0.864 | 0.819 |
-| Recall | 0.473 | 0.585 | 0.500 |
-| F1 | 0.585 | 0.698 | 0.621 |
-| Article-wise precision | 0.774 | 0.789 | 0.762 |
-| Article-wise recall | 0.473 | 0.531 | 0.473 |
-| Article-wise F1 | 0.587 | 0.635 | 0.583 |
+| Precision | 0.716 | 0.850 | 0.798 |
+| Recall | 0.634 | 0.630 | 0.541 |
+| F1 | 0.672 | **0.724** | 0.645 |
+| Article-wise precision | 0.723 | 0.734 | 0.714 |
+| Article-wise recall | 0.631 | 0.584 | 0.534 |
+| Article-wise F1 | 0.674 | 0.651 | 0.611 |
 
-## Global support with conflicts resolved
-
-| | Neutral | Permissive | Restrictive |
-| --- | --- | --- | --- |
-| Precision | 0.843 | 0.877 | 0.822 |
-| Recall | 0.429 | 0.723 | 0.628 |
-| F1 | 0.569 | 0.793 | 0.712 |
-| Article-wise precision | 0.844 | 0.853 | 0.826 |
-| Article-wise recall | 0.431 | 0.715 | 0.678 |
-| Article-wise F1 | 0.570 | 0.778 | 0.745 |
-
-## Global (semantic parents)
+### with conflicts resolved
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
-| Precision | 0.748 | 0.798 | 0.733 |
-| Recall | 0.305 | 0.371 | 0.291 |
-| F1 | 0.433 | 0.506 | 0.417 |
-| Article-wise precision | 0.750 | 0.784 | 0.737 |
-| Article-wise recall | 0.308 | 0.387 | 0.326 |
-| Article-wise F1 | 0.437 | 0.518 | 0.452 |
+| Precision | 0.837 | 0.887 | 0.819 |
+| Recall | 0.597 | 0.791 | 0.685 |
+| F1 | 0.697 | **0.836** | 0.746 |
+| Article-wise precision | 0.841 | 0.846 | 0.832 |
+| Article-wise recall | 0.595 | 0.783 | 0.770 |
+| Article-wise F1 | 0.697 | 0.813 | 0.800 |
 
-## Global (semantic parents) with conflicts resolved
-
-| | Neutral | Permissive | Restrictive |
-| --- | --- | --- | --- |
-| Precision | 0.844 | 0.859 | 0.821 |
-| Recall | 0.236 | 0.429 | 0.360 |
-| F1 | 0.369 | 0.572 | 0.500 |
-| Article-wise precision | 0.844 | 0.856 | 0.821 |
-| Article-wise recall | 0.239 | 0.434 | 0.370 |
-| Article-wise F1 | 0.373 | 0.576 | 0.510 |
-
-## Global support with conflicts resolved merged with DBpedia (without heuristics)
-
-| | Neutral | Permissive | Restrictive |
-| --- | --- | --- | --- |
-| Precision | 0.839 | 0.882 | 0.817 |
-| Recall | 0.353 | 0.666 | 0.544 |
-| F1 | 0.497 | 0.759 | 0.653 |
-| Article-wise precision | 0.839 | 0.845 | 0.820 |
-| Article-wise recall | 0.351 | 0.646 | 0.604 |
-| Article-wise F1 | 0.495 | 0.732 | 0.696 |
-
-## Global support with conflicts resolved merged with DBpedia (main) most specific using only FirstOrderCollections
-
-| | Neutral | Permissive | Restrictive |
-| --- | --- | --- | --- |
-| Precision | 0.843 | 0.897 | 0.827 |
-| Recall | 0.558 | 0.721 | 0.586 |
-| F1 | 0.672 | 0.800 | 0.686 |
-| Article-wise precision | 0.848 | 0.851 | 0.840 |
-| Article-wise recall | 0.558 | 0.711 | 0.698 |
-| Article-wise F1 | 0.673 | 0.775 | 0.763 |
-
-## Global support with conflicts resolved merged with DBpedia (both) most specific using only FirstOrderCollections
-
-| | Neutral | Permissive | Restrictive |
-| --- | --- | --- | --- |
-| Precision | 0.847 | 0.900 | 0.830 |
-| Recall | 0.550 | 0.711 | 0.572 |
-| F1 | 0.667 | 0.794 | 0.677 |
-| Article-wise precision | 0.852 | 0.854 | 0.843 |
-| Article-wise recall | 0.550 | 0.693 | 0.679 |
-| Article-wise F1 | 0.668 | 0.765 | 0.752 |
 
 ## Old mapping
 
