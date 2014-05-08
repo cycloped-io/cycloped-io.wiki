@@ -86,6 +86,17 @@
 | Article-wise recall | 0.273 | 0.447 | 0.401 |
 | Article-wise F1 | 0.412 | 0.585 | 0.539 |
 
+## Global support with conflicts resolved merged with DBpedia (including heuristics)
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.853 | 0.910 | 0.841 |
+| Recall | 0.544 | 0.677 | 0.523 |
+| F1 | 0.664 | 0.776 | 0.645 |
+| Article-wise precision | 0.857 | 0.862 | 0.851 |
+| Article-wise recall | 0.544 | 0.675 | 0.663 |
+| Article-wise F1 | 0.665 | 0.757 | 0.745 |
+
 ## Old mapping
 
 ### Categories
