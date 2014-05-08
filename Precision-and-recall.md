@@ -145,7 +145,7 @@
 | Article-wise recall | 0.609 | 0.789 | 0.778 |
 | Article-wise F1 | 0.710 | 0.821 | 0.809 |
 
-### Global support resolved & DBpedia infobox most specified only FirstOrderCollections only FirstOrderCollections - resolved
+### Global support resolved & DBpedia infobox most specified only FirstOrderCollections - resolved
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
