@@ -35,12 +35,12 @@
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
-| Precision | 0.730 | 0.859 | 0.809 |
-| Recall | 0.608 | 0.595 | 0.505 |
-| F1 | 0.663 | 0.703 | 0.622 |
-| Article-wise precision | 0.738 | 0.749 | 0.730 |
-| Article-wise recall | 0.607 | 0.550 | 0.501 |
-| Article-wise F1 | 0.666 | 0.634 | 0.594 |
+| Precision | 0.769 | 0.865 | 0.819 |
+| Recall | 0.472 | 0.584 | 0.497 |
+| F1 | 0.585 | 0.697 | 0.618 |
+| Article-wise precision | 0.777 | 0.791 | 0.764 |
+| Article-wise recall | 0.472 | 0.529 | 0.470 |
+| Article-wise F1 | 0.587 | 0.634 | 0.582 |
 
 ## Local support with conflicts resolved
 
