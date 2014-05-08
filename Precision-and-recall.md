@@ -9,7 +9,7 @@
 | Article-wise recall | 0.199 | 0.567 | 0.496 |
 | Article-wise F1 | 0.331 | 0.717 | 0.655 |
 
-## DBpedia (using only FirstOrderCollections)
+### DBpedia (using only FirstOrderCollections)
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
@@ -20,7 +20,7 @@
 | Article-wise recall | 0.192 | 0.638 | 0.567 |
 | Article-wise F1 | 0.321 | 0.771 | 0.714 |
 
-## DBpedia heuristic
+### DBpedia heuristic
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
@@ -30,6 +30,28 @@
 | Article-wise precision | 0.000 | 1.000 | 0.000 |
 | Article-wise recall | 0.000 | 0.071 | 0.000 |
 | Article-wise F1 | 0.000 | 0.133 | 0.000 |
+
+### DBpedia most specific using only FirstOrderCollections
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.960 | 0.966 | 0.923 |
+| Recall | 0.089 | 0.576 | 0.364 |
+| F1 | 0.163 | 0.722 | 0.522 |
+| Article-wise precision | 0.960 | 0.966 | 0.923 |
+| Article-wise recall | 0.089 | 0.576 | 0.364 |
+| Article-wise F1 | 0.163 | 0.722 | 0.522 |
+
+### DBpedia heuristic most specific using only FirstOrderCollections
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | NaN | 1.000 | NaN |
+| Recall | 0.000 | 0.105 | 0.000 |
+| F1 | NaN | 0.190 | NaN |
+| Article-wise precision | 0.000 | 1.000 | 0.000 |
+| Article-wise recall | 0.000 | 0.105 | 0.000 |
+| Article-wise F1 | 0.000 | 0.190 | 0.000 |
 
 ## Local support
 
