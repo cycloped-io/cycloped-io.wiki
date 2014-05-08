@@ -46,23 +46,23 @@
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
-| Precision | 0.838 | 0.891 | 0.824 |
-| Recall | 0.561 | 0.728 | 0.605 |
-| F1 | 0.672 | 0.801 | 0.697 |
-| Article-wise precision | 0.843 | 0.847 | 0.834 |
-| Article-wise recall | 0.560 | 0.728 | 0.713 |
-| Article-wise F1 | 0.673 | 0.783 | 0.769 |
+| Precision | 0.852 | 0.886 | 0.833 |
+| Recall | 0.428 | 0.714 | 0.616 |
+| F1 | 0.570 | 0.790 | 0.709 |
+| Article-wise precision | 0.852 | 0.863 | 0.837 |
+| Article-wise recall | 0.429 | 0.704 | 0.666 |
+| Article-wise F1 | 0.570 | 0.775 | 0.742 |
 
 ## Global support
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
-| Precision | 0.732 | 0.859 | 0.809 |
-| Recall | 0.616 | 0.596 | 0.506 |
-| F1 | 0.669 | 0.704 | 0.623 |
-| Article-wise precision | 0.741 | 0.750 | 0.732 |
-| Article-wise recall | 0.615 | 0.551 | 0.504 |
-| Article-wise F1 | 0.672 | 0.635 | 0.597 |
+| Precision | 0.767 | 0.864 | 0.819 |
+| Recall | 0.473 | 0.585 | 0.500 |
+| F1 | 0.585 | 0.698 | 0.621 |
+| Article-wise precision | 0.774 | 0.789 | 0.762 |
+| Article-wise recall | 0.473 | 0.531 | 0.473 |
+| Article-wise F1 | 0.587 | 0.635 | 0.583 |
 
 ## Global support with conflicts resolved
 
@@ -90,12 +90,12 @@
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
-| Precision | 0.840 | 0.863 | 0.819 |
-| Recall | 0.270 | 0.451 | 0.372 |
-| F1 | 0.408 | 0.592 | 0.511 |
-| Article-wise precision | 0.840 | 0.849 | 0.821 |
-| Article-wise recall | 0.273 | 0.447 | 0.401 |
-| Article-wise F1 | 0.412 | 0.585 | 0.539 |
+| Precision | 0.844 | 0.859 | 0.821 |
+| Recall | 0.236 | 0.429 | 0.360 |
+| F1 | 0.369 | 0.572 | 0.500 |
+| Article-wise precision | 0.844 | 0.856 | 0.821 |
+| Article-wise recall | 0.239 | 0.434 | 0.370 |
+| Article-wise F1 | 0.373 | 0.576 | 0.510 |
 
 ## Global support with conflicts resolved merged with DBpedia (including heuristics)
 
