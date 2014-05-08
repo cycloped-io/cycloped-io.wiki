@@ -68,12 +68,12 @@
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
-| Precision | 0.835 | 0.887 | 0.819 |
-| Recall | 0.577 | 0.733 | 0.614 |
-| F1 | 0.682 | 0.803 | 0.702 |
-| Article-wise precision | 0.839 | 0.843 | 0.831 |
-| Article-wise recall | 0.576 | 0.739 | 0.726 |
-| Article-wise F1 | 0.683 | 0.788 | 0.775 |
+| Precision | 0.843 | 0.877 | 0.822 |
+| Recall | 0.429 | 0.723 | 0.628 |
+| F1 | 0.569 | 0.793 | 0.712 |
+| Article-wise precision | 0.844 | 0.853 | 0.826 |
+| Article-wise recall | 0.431 | 0.715 | 0.678 |
+| Article-wise F1 | 0.570 | 0.778 | 0.745 |
 
 ## Global (semantic parents)
 
