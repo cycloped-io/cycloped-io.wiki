@@ -178,6 +178,28 @@
 | Article-wise recall | 0.609 | 0.783 | 0.772 |
 | Article-wise F1 | 0.707 | 0.814 | 0.803 |
 
+### Global support semantic & DBpedia most specified
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.697 | 0.785 | 0.693 |
+| Recall | 0.517 | 0.435 | 0.322 |
+| F1 | 0.593 | **0.560** | 0.440 |
+| Article-wise precision | 0.708 | 0.722 | 0.699 |
+| Article-wise recall | 0.520 | 0.460 | 0.407 |
+| Article-wise F1 | 0.600 | 0.562 | 0.514 |
+
+### Global support semantic & DBpedia most specified - resolved
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.861 | 0.903 | 0.849 |
+| Recall | 0.472 | 0.713 | 0.600 |
+| F1 | 0.609 | **0.796** | 0.703 |
+| Article-wise precision | 0.863 | 0.867 | 0.855 |
+| Article-wise recall | 0.475 | 0.694 | 0.675 |
+| Article-wise F1 | 0.613 | 0.771 | 0.755 |
+
 ## Old mapping
 
 ### Categories
