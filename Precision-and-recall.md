@@ -245,3 +245,72 @@
 | Article-wise precision | 0.812 | 0.878 | 0.812 |
 | Article-wise recall | 0.507 | 0.932 | 0.902 |
 | Article-wise F1 | 0.624 | 0.904 | 0.855 |
+
+# Tipalo
+
+## DBpedia most specified
+
+Coverage: 36/99 36.4%
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 1.000 | 1.000 | 1.000 |
+| Recall | 0.028 | 0.969 | 0.500 |
+| F1 | 0.054 | 0.984 | 0.667 |
+| Article-wise precision | 1.000 | 1.000 | 1.000 |
+| Article-wise recall | 0.028 | 0.969 | 0.500 |
+| Article-wise F1 | 0.054 | 0.984 | 0.667 |
+
+## Global support
+
+Coverage: 69/99 69.7%
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 1.000 | 1.000 | 1.000 |
+| Recall | 0.246 | 0.734 | 0.312 |
+| F1 | 0.395 | 0.847 | 0.476 |
+| Article-wise precision | 1.000 | 1.000 | 1.000 |
+| Article-wise recall | 0.246 | 0.702 | 0.239 |
+| Article-wise F1 | 0.395 | 0.825 | 0.386 |
+
+### with conflicts resolved
+
+Coverage: 69/99 69.7%
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 1.000 | 1.000 | 1.000 |
+| Recall | 0.217 | 0.864 | 0.517 |
+| F1 | 0.357 | 0.927 | 0.682 |
+| Article-wise precision | 1.000 | 1.000 | 1.000 |
+| Article-wise recall | 0.217 | 0.810 | 0.556 |
+| Article-wise F1 | 0.357 | 0.895 | 0.714 |
+
+## Merged
+
+### DBpedia most specified & global support
+
+Coverage: 80/99 80.8%
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 1.000 | 1.000 | 1.000 |
+| Recall | 0.212 | 0.766 | 0.317 |
+| F1 | 0.351 | 0.867 | 0.481 |
+| Article-wise precision | 1.000 | 1.000 | 1.000 |
+| Article-wise recall | 0.212 | 0.755 | 0.235 |
+| Article-wise F1 | 0.351 | 0.860 | 0.381 |
+
+### with conflicts resolved
+
+Coverage: 79/99 79.8%
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 1.000 | 1.000 | 1.000 |
+| Recall | 0.190 | 0.873 | 0.500 |
+| F1 | 0.319 | 0.932 | 0.667 |
+| Article-wise precision | 1.000 | 1.000 | 1.000 |
+| Article-wise recall | 0.190 | 0.814 | 0.536 |
+| Article-wise F1 | 0.319 | 0.898 | 0.698 |
