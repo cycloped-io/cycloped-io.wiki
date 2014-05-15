@@ -54,6 +54,17 @@ There are several sources of candidate semantic categories:
     * religion
     * leisure activities
 
+### Category mapping improvements
+
+#### Combine global heuristics with global support
+
+This will take the best elements from both global support and global heuristic. Namely only for categories
+that don't have a mapping after global support computation the mapping will be determined based on their
+semantic parents. What has to be defined is the way the actual mappings is selected from the competing
+mappings (since there might be many semantic parents for one category).
+
+#### ?
+
 ### Fuzzy mapping / systematic polysemy
 
 This is a new idea, not implemented yet.
@@ -78,7 +89,7 @@ providing weights for mappings that come from different sources (DBpeida, etc.) 
 manual or semi-manual mappings) we could assign average weights of automatic mappings
 reaching the best performance.
 
-### Use logistic regression text classifier (new idea)
+### Use logistic regression text classifier
 
 Nothman et al. in paper ("Learning multilingual named entity recognition from Wikipedia") regarding multilingual NER consider 3 approaches towards coars-grained entity classification:
 * category key-words - categories are inspected (their parents and grand-parents, and so on), if a threshold for a particular category is exceeded the appropriate type is applied; the research article contains the list of use key-words
