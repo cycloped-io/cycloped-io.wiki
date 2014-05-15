@@ -63,7 +63,11 @@ that don't have a mapping after global support computation the mapping will be d
 semantic parents. What has to be defined is the way the actual mappings is selected from the competing
 mappings (since there might be many semantic parents for one category).
 
-#### ?
+#### Computation of negative support
+
+During support computation we only include positive matches in the results. But also negative matches
+should be included. Namely, when an instance has a match with a Cyc term, all its types should be checked with `disjoint-with?` call against the proposed mapping. If there is at least one such type, a negative 
+support should be registered.
 
 ### Fuzzy mapping / systematic polysemy
 
