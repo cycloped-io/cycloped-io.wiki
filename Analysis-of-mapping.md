@@ -20,7 +20,7 @@ This is manual attempt to find Wikipedia categories to UMBEL concepts, that were
 | IncreaseEvent |  |  |
 | EthnicGroupOfEuropeans | [Ethnic groups in Europe](http://en.wikipedia.org/wiki/Category:Ethnic_groups_in_Europe) - it is mapped to PersonTypeByEthnicity | [Ethnic groups in Europe](http://en.wikipedia.org/wiki/Europeans) |
 | ErosionProtectionStructure |  |  |
-| UnitOfMeasure_Common | sub of [Units of measurement](http://en.wikipedia.org/wiki/Category:Units_of_measurement) - itt is mapped to UnitOfMeasure | sub of [Units of measurement](http://en.wikipedia.org/wiki/Unit_of_measure) |
+| UnitOfMeasure_Common | sub of [Units of measurement](http://en.wikipedia.org/wiki/Category:Units_of_measurement) - it is mapped to UnitOfMeasure | sub of [Units of measurement](http://en.wikipedia.org/wiki/Unit_of_measure) |
 | Girls__dress | sub of [Dresse](http://en.wikipedia.org/wiki/Category:Dresses) |  |
 | MS_DOS |  | [MS-DOS](http://en.wikipedia.org/wiki/MS-DOS) |
 | OverdrawingABankAccount |  | [Overdraft](http://en.wikipedia.org/wiki/Overdraft) |
