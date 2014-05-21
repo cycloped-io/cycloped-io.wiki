@@ -1,4 +1,6 @@
-| Umbel concept | Wikipedia category | Wikipedia article |
+This is manual attempt to find Wikipedia categories to UMBEL concepts, that were not mapped in automatic process. They were chosen randomly.
+
+| UMBEL concept | Wikipedia category | Wikipedia article |
 | --- | --- | --- |
 | OzoneLayer_PlanetEarth |  | [Ozone layer](http://en.wikipedia.org/wiki/Ozonosphere) |
 | CorporateComptroller | sub of [Comptrollers](http://en.wikipedia.org/wiki/Category:Comptrollers) |  |
@@ -18,15 +20,15 @@
 | IncreaseEvent |  |  |
 | EthnicGroupOfEuropeans | [Ethnic groups in Europe](http://en.wikipedia.org/wiki/Category:Ethnic_groups_in_Europe) - it is mapped to PersonTypeByEthnicity | [Ethnic groups in Europe](http://en.wikipedia.org/wiki/Europeans) |
 | ErosionProtectionStructure |  |  |
-| UnitOfMeasure_Common |  |  |
-| Girls__dress |  |  |
-| MS_DOS |  |  |
-| OverdrawingABankAccount |  |  |
-| EthnicGroupOfBlacksOfTheUK |  |  |
-| EthnicGroupOfFons |  |  |
-| ContractDocument |  |  |
-| Landing_Aircraft |  |  |
-| LaCrosseEncephalitisInfection |  |  |
+| UnitOfMeasure_Common | sub of [Units of measurement](http://en.wikipedia.org/wiki/Category:Units_of_measurement) - itt is mapped to UnitOfMeasure | sub of [Units of measurement](http://en.wikipedia.org/wiki/Unit_of_measure) |
+| Girls__dress | sub of [Dresse](http://en.wikipedia.org/wiki/Category:Dresses) |  |
+| MS_DOS |  | [MS-DOS](http://en.wikipedia.org/wiki/MS-DOS) |
+| OverdrawingABankAccount |  | [Overdraft](http://en.wikipedia.org/wiki/Overdraft) |
+| EthnicGroupOfBlacksOfTheUK | [Black British people](http://en.wikipedia.org/wiki/Category:Black_British_people) |  |
+| EthnicGroupOfFons |  | [Fon people](http://en.wikipedia.org/wiki/Fon_people) |
+| ContractDocument |  | [Contract](http://en.wikipedia.org/wiki/Contract_document) |
+| Landing_Aircraft | [Types of landing](http://en.wikipedia.org/wiki/Category:Types_of_landing) - it is mapped to Collection | [Landing](http://en.wikipedia.org/wiki/Landing) |
+| LaCrosseEncephalitisInfection |  | [La Crosse encephalitis](http://en.wikipedia.org/wiki/La_Crosse_encephalitis) |
 | PropositionalConceptualWork_InstructionalGenre |  |  |
-| SkilledPerson |  |  |
+| SkilledPerson |  | [Person having ordinary skill in the art](http://en.wikipedia.org/wiki/Skilled_person) ? |
 | DistributionOrganization |  |  |
