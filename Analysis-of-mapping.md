@@ -3,7 +3,7 @@ This is manual attempt to find Wikipedia categories to UMBEL concepts, that were
 | UMBEL concept | Wikipedia category | Wikipedia article |
 | --- | --- | --- |
 | OzoneLayer_PlanetEarth |  | [Ozone layer](http://en.wikipedia.org/wiki/Ozonosphere) |
-| CorporateComptroller | sub of [Comptrollers](http://en.wikipedia.org/wiki/Category:Comptrollers) |  |
+| CorporateComptroller | sub of [Comptrollers](http://en.wikipedia.org/wiki/Category:Comptrollers) -it is mapped to Comptroller |  |
 | Collapsing_Generic |  |  |
 | Whittling |  | [Whittling](http://en.wikipedia.org/wiki/Whittling) |
 | DustCloud |  | [Mineral dust](http://en.wikipedia.org/wiki/Dust_cloud) |
