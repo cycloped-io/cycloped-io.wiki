@@ -32,3 +32,5 @@ This is manual attempt to find Wikipedia categories to UMBEL concepts, that were
 | PropositionalConceptualWork_InstructionalGenre |  |  |
 | SkilledPerson |  | [Person having ordinary skill in the art](http://en.wikipedia.org/wiki/Skilled_person) ? |
 | DistributionOrganization |  |  |
+
+It shows that at least 80% of UMBEL concepts have not appropriate Wikipedia category.
