@@ -143,6 +143,8 @@ Number of sentences not having words mentioned above: 261963 (6.5%).
 
 Tokenizer make errors while determining sentence boundaries. By merging first two sentences in case of not having above words we can reduce this amount to 152279 (3.8%). Other approach may be joining sentences while not having verb in first one.
 
+> Creating file with sentences in new lines for Stanford Parser remember about removing new lines form sentences and other special characters, i.e. U+2029.
+
 ### Ideas
 
 * every sentence should end using dot
