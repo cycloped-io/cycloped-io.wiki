@@ -94,6 +94,14 @@ There was an idea: join sentences until you have some verb. However Stanford POS
 | **variant of** | The Intel's i486SL is the power-saving **variant of** the i486DX microprocessor. ScriptBasic is a **scripting language variant of** BASIC. |
 | sub-genre of | The Aga Saga is a sub-genre of the family saga of literature. |
 | category of | Side-scan sonar (also sometimes called side scan sonar, sidescan sonar, side imaging sonar, side-imaging sonar and bottom classification sonar) is a category of sonar system that is used to effi   1080 ciently create an image of large areas of the sea floor. |
+| **pair of** |  The Sir Leo Hielscher Bridges are a pair of road bridges on the Gateway Motorway (M1), which skirts the eastern suburbs of Brisbane, Queensland, Australia. |
+| layer of | The tapetum lucidum is a layer of tissue in the eye of many vertebrate animals. |
+| chain of | Condom World is a chain of stores in Puerto Rico that is dedicated to the sales of condoms, oils, Adult movies and other types of sex related products. |
+| subset of | In ring theory, a branch of abstract algebra, an ideal is a special subset of a ring. |
+| lists of | These are lists of cities in Switzerland. |
+|  |  |
+|  |  |
+|  |  |
 |  |  |
 |  |  |
 |  |  |
