@@ -53,7 +53,9 @@ There was an idea: join sentences until you have some verb. However Stanford POS
 
 * http://en.wikipedia.org/wiki/Touch_typing
 
-# Nominal words connected with prepositionals
+# Nominal words connected with prepositions
+
+Nominal words, that connects with prepositions were manually examined.
 
 | Word | Example |
 | --- | --- |
@@ -114,6 +116,8 @@ There was an idea: join sentences until you have some verb. However Stanford POS
 | clade of | Chameleons are a distinctive and highly specialized clade of lizards. |
 
 # Errors
+
+These are identified types, that are incorrect and should be fixed or rejected.
 
 | Word | Example |
 | --- | --- |
