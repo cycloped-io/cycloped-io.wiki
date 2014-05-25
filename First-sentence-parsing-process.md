@@ -99,11 +99,25 @@ There was an idea: join sentences until you have some verb. However Stanford POS
 | chain of | Condom World is a chain of stores in Puerto Rico that is dedicated to the sales of condoms, oils, Adult movies and other types of sex related products. |
 | subset of | In ring theory, a branch of abstract algebra, an ideal is a special subset of a ring. |
 | lists of | These are lists of cities in Switzerland. |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| groups of | Literary cycles are groups of stories grouped around common figures, often (though not necessarily) based on mythical figures or loosely on historic ones. |
+| edition of | The 1983 ICC Cricket World Cup (also known as Prudential World Cup) was the third edition of the ICC Cricket World Cup tournament. |
+| subgroup of | A sect is a subgroup of a religious, political or philosophical belief system, usually an offshoot of a larger religious group. |
+| terms for | Scintillation or twinkling are generic terms for variations in apparent brightness or position of a distant luminous object viewed through a medium. |
+| article about | This is an article about a men's penitentiary in Illinois in the United States. |
+| example of | In mathematics, the Klein bottle is an example of a non-orientable surface; informally, it is a surface in which notions of left and right cannot be consistently defined. |
+| **generalization of** | In mathematics, cardinal numbers, or cardinals for short, are a generalization of the natural numbers used to measure the cardinality (size) of sets. |
+| suborder of |  The Amblycera are a large suborder of chewing lice, parasitic on both birds and mammals. |
+| **predecessor to/of** | The Union of South Africa is the historic predecessor to the present-day Republic of South Africa. |
+| **spelling of** | Shekinah, Shechinah, Shechina, or Schechinah, is the English spelling of a grammatically feminine Hebrew ancient blessing of God. |
+| types of | Collective farming and communal farming are types of agricultural production in which the holdings of several farmers are run as a joint enterprise. |
+| sets of | Primary colors are sets of colors that can be combined to make a useful range of colors. |
+| clade of | Chameleons are a distinctive and highly specialized clade of lizards. |
+
+# Errors
+
+| Word | Example |
+| --- | --- |
+| common for/in | Passive voice is a grammatical voice common in many of the world's languages. |
+| counterpart to/of | Supergirl is a female counterpart to Superman. |
 
 > Should be without adjectives?
