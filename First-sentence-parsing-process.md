@@ -71,14 +71,31 @@ There was an idea: join sentences until you have some verb. However Stanford POS
 | branch of | Number theory (or arithmetic) is a branch of pure mathematics devoted primarily to the study of the integers. |
 | **part of** | Poland is a part of the global tourism market with constantly increasing number of visitors. |
 | **process of** | Foreskin restoration is the process of expanding the residual skin on the penis, through surgical or non-surgical methods, in an attempt to expand or restore the foreskin, which may have been removed by circumcision, with new tissue. |
+| species of | Asclepias tuberosa is a species of milkweed native to eastern North America. |
+| state of | In medicine, a coma (from the Greek κῶμα koma, meaning deep sleep) is a **state of** unconsciousness lasting more than six hours, in which a person: cannot be awakened; fails to respond normally to painful stimuli, light, or sound; lacks a normal sleep-wake cycle; and, does not initiate voluntary actions. The Free State of Thuringia is a federal **state of** Germany, located in the central part of the country. |
+| collection of | Religion is a collection of cultural systems, belief systems, and worldviews that establishes symbols that relate humanity to spirituality and, sometimes, to moral values. |
+| class of | Ethers are a class of organic compounds that contain an ether group — an oxygen atom connected to two alkyl or aryl groups — of general formula R–O–R'. |
+| order of | Diprotodontia is a large order of about 120 marsupial mammals including the kangaroos, wallabies, possums, koala, wombats, and many others. |
+| **act of** | Human sacrifice is the act of killing one or more human beings as part of a religious ritual (ritual killing). |
+| breed of | The Shetland pony is a breed of pony originating in the Shetland Isles. |
+| genre of | Comedy film is a genre of film in which the main emphasis is on humour. |
+| piece of | A nose-jewel is a piece of jewellery that was worn on a woman's nose. |
+| kind of | Chemisorption is a kind of adsorption which involves a chemical reaction between the surface and the adsorbate. |
+| version of | Salsa criolla (or "Sarza criolla") is a South American version of salsa, composed of sliced onions accompanied by one or more of the following: cilantro, boiled or pickled beets, boiled potatoes, avocado, chili peppers and/or tomatoes. |
+| variety of | Kamacite is a variety of iron. |
+| word for | Shura is an Arabic word for "consultation". |
+| **way of** | In electronics, noise temperature is one way of expressing the level of available noise power introduced by a component or source. |
+| model of | The IBM 7040 was a historic but short-lived model of transistor computer built in the 1960s. |
+| line of | The BlackBerry is a line of wireless handheld devices and services designed and marketed by Research In Motion Limited (RIM) operating as BlackBerry. |
+| **brand of** | Chevrolet, also known as Chevy, is an American brand of vehicle produced by General Motors (GM). |
+| subgenre of | The caper story is a subgenre of crime fiction. |
+| plant in (genus, family) | Kudzu is a plant in the genus Pueraria in the pea family Fabaceae, subfamily Faboideae. |
+| **link page for** | Abbeys and priories in Northern Ireland is a link page for any abbey, priory, friary or other religious house in Northern Ireland. |
+| **variant of** | The Intel's i486SL is the power-saving **variant of** the i486DX microprocessor. ScriptBasic is a **scripting language variant of** BASIC. |
+| sub-genre of | The Aga Saga is a sub-genre of the family saga of literature. |
+| category of | Side-scan sonar (also sometimes called side scan sonar, sidescan sonar, side imaging sonar, side-imaging sonar and bottom classification sonar) is a category of sonar system that is used to effi   1080 ciently create an image of large areas of the sea floor. |
 |  |  |
 |  |  |
 |  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+
+> Should be without adjectives?
