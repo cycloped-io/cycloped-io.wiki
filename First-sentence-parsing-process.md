@@ -52,3 +52,33 @@ There was an idea: join sentences until you have some verb. However Stanford POS
 # DBpedia parsing errors
 
 * http://en.wikipedia.org/wiki/Touch_typing
+
+# Nominal words connected with prepositionals
+
+| Word | Example |
+| --- | --- |
+| list of |  |
+| name of | Macaria or Makaria is the name of two figures from ancient Greek religion and mythology. |
+| name for | MI-6 is a colloquial name for the United Kingdom's Secret Intelligence Service. |
+| type of | An anagram is a type of word play, the result of rearranging the letters of a word or phrase to produce a new word or phrase, using all the original letters exactly once; for example orchestra can be rearranged into carthorse. |
+| group of | Machaeridians are a group of armoured, segmented annelid worms, known from the Early Ordovician (Late Tremadoc) to Carboniferous. |
+| form of | Digital media is a form of electronic media where data are stored in digital (as opposed to analog) form. |
+| genus of | Vaccinium is a genus of shrubs or dwarf shrubs in the plant Family Ericaceae. |
+| genus in | Symphytum is a genus in the Boraginaceae family. |
+| family of | The Indriidae (sometimes incorrectly spelled Indridae) are a family of strepsirrhine primates. |
+| term for | A stadtholder, literally place holder, was a term for a "steward" or "lieutenant". |
+| set of |  A trilogy is a set of three works of art that are connected, and that can be seen either as a single work or as three individual works. |
+| branch of | Number theory (or arithmetic) is a branch of pure mathematics devoted primarily to the study of the integers. |
+| **part of** | Poland is a part of the global tourism market with constantly increasing number of visitors. |
+| **process of** | Foreskin restoration is the process of expanding the residual skin on the penis, through surgical or non-surgical methods, in an attempt to expand or restore the foreskin, which may have been removed by circumcision, with new tissue. |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
