@@ -42,7 +42,7 @@ Datasets:
 
 ## Detailed results for WoLE dataset
 
-### Compound categories `cp_all_0.5_res`
+### `cp_res`
 
 Maximum entropy: 0.5
 Minimum support: 1
@@ -59,7 +59,7 @@ Coverage: 635/930 68.3%
 | Article-wise F1           |   0.535 |      0.862 |       0.852 |
 
 
-### Global support with conflict resolution `gs_res`
+### `gs_res`
 
 Coverage: 865/930 93.0%
 
@@ -72,7 +72,7 @@ Coverage: 865/930 93.0%
 | Article-wise recall       |   0.614 |      0.796 |       0.786 |
 | Article-wise F1           |   0.727 |      0.841 |       0.832 |
 
-### DBpedia `db`
+### `db`
 
 Coverage: 435/930 46.8%
 
@@ -86,7 +86,7 @@ Coverage: 435/930 46.8%
 | Article-wise F1           |   0.188 |      0.760 |       0.594 |
 
 
-### DBpedia + compound categories with conflict resolution `db+cp_all_0.5_res`
+### `db+cp_all_0.5_res`
 
 Coverage: 678/930 72.9%
 
@@ -99,7 +99,7 @@ Coverage: 678/930 72.9%
 | Article-wise recall       |   0.369 |      0.711 |       0.697 |
 | Article-wise F1           |   0.534 |      0.821 |       0.811 |
 
-### Compound categories and global support with conflict resolution `cp_all_0.5+gs_res`
+###  `cp_all_0.5+gs_res`
 
 Coverage: 877/930 94.3%
 
@@ -113,7 +113,7 @@ Coverage: 877/930 94.3%
 | Article-wise F1           |   0.729 |      0.836 |       0.828 |
 
 
-### DBpedia + global support with conflict resolution `gs+db_res`
+### `gs+db_res`
 
 Coverage: 869/930 93.4%
 
@@ -127,7 +127,7 @@ Coverage: 869/930 93.4%
 | Article-wise F1           |   0.737 |      0.846 |       0.838 |
 
 
-### DBpedia + compound categories + global support with conflict resolution `db+cp_all_0.5+gs_res`
+### `db+cp_all_0.5+gs_res`
 
 Coverage: 881/930 94.7%
 
@@ -139,7 +139,6 @@ Coverage: 881/930 94.7%
 | Article-wise precision    |   0.910 |      0.907 |       0.902 |
 | Article-wise recall       |   0.599 |      0.758 |       0.750 |
 | Article-wise F1           |   0.723 |      0.826 |       0.819 |
-
 
 
 # May 2013
