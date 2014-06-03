@@ -13,3 +13,4 @@ These are results for a Wikipedia dump from 10.2013 and experiments carried out 
 * [DBpedia ontology to UMBEL mapping](DBpedia ontology to UMBEL mapping)
 * [[Precision and recall]] of the Wikipedia article classification
 * [[Words in parentheses in article names]]
+* [[Dash suffixes in Cyc terms]]
