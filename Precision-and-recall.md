@@ -142,7 +142,7 @@ Coverage: 881/930 94.7%
 | Article-wise F1           |   0.723 |      0.826 |       0.819 |
 
 
-# May 2013
+# May 2014
 
 ## DBpedia
 
