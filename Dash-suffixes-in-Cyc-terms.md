@@ -1,4 +1,4 @@
-| word(s) | count |                                                                                                                                                       [497/1870]
+| word(s) | count |
 |---------|------:|
 | The program | 3824 |
 | The game | 2189 |
