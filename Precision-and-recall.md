@@ -1,3 +1,25 @@
+# June 2013
+
+## Compound categories (cp_all_0.5)
+
+Maximum entropy: 0.5
+Minimum support: 1
+
+|                           | Neutral | Permissive | Restrictive |
+| ------------------------- | ------- | ---------- | ----------- |
+| Precision                 |   0.939 |      0.990 |       0.988 |
+| Recall                    |   0.380 |      0.855 |       0.840 |
+| F1                        |   0.541 |      0.918 |       0.908 |
+| Article-wise precision    |   0.939 |      0.943 |       0.939 |
+| Article-wise recall       |   0.379 |      0.741 |       0.722 |
+| Article-wise F1           |   0.540 |      0.830 |       0.816 |
+
+
+
+
+
+# May 2013
+
 ## DBpedia
 
 ### infobox most specified
