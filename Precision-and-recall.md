@@ -1,4 +1,4 @@
-Legend
+Legend:
 
 * `ls` - category mapping with local support
 * `gs` - category mapping with global support
@@ -6,6 +6,12 @@ Legend
 * `cp` - compound category mapping, with entropy set to 0.5
 * `db` - DBpedia infobox mapping
 * `_res` - conflict resolution run for the aggregated results
+
+Datasets:
+
+* WoLE - Web of Linked Entities paper, ~900 entries with positive and negative decisions,
+  multiple types allowed
+* Tipalo - ISWC 2012 paper, 99 entries, only positive, single type
 
 # June 2013
 
@@ -21,6 +27,18 @@ Legend
 | `cp+gs_res` | 0.731 | 	0.852 | 	0.773 |
 | `gs+db_res` | **0.739** | 	**0.863** | 	0.783 |
 | `db+cp+gs_res` | 0.724 | 0.849 |        0.759 |
+
+## Aggregated results for Tipalo dataset
+
+| Methods  | Precision | Recall | F1 |
+|----------|----------:|-------:|---:|
+| `cp_res` | 98.6 |  63.4 |  77.2 |
+| `gs_res` | 87.4 |  57.5 |  69.4 |
+| `db`     | 96.9 |  35.2 |  51.7 |
+| `db+cp_res` | 98.8 |  69.5 |  81.6 |
+| `cp+gs_res` | 90.8 |  70.0 |  79.0 |
+| `gs+db_res` | 88.1 |  66.1 |  75.6 |
+| `db+cp+gs_res` | 93.1 |  76.0 |  83.7 |
 
 ## Detailed results for WoLE dataset
 
@@ -121,6 +139,7 @@ Coverage: 881/930 94.7%
 | Article-wise precision    |   0.910 |      0.907 |       0.902 |
 | Article-wise recall       |   0.599 |      0.758 |       0.750 |
 | Article-wise F1           |   0.723 |      0.826 |       0.819 |
+
 
 
 # May 2013
