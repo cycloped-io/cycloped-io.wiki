@@ -1,8 +1,18 @@
 # June 2013
 
-## Aggregated results (F1 only)
+## Aggregated results (F1 only) for WoLE dataset
 
-## Detailed results
+| Method | F1 neutral | F1 permissive | F1 restrictive |
+|--------|-----------:|--------------:|---------------:|
+| cp_res | 0.536      | 0.877         | 0.836          |
+| gs_res | 0.729 |	0.856 | 	0.780 |
+| db     | 0.185 |	0.751 |	        0.583 |
+| db+cp_res | 0.534 |	0.852 | 	0.785 |
+| cp+gs_res | 0.731 | 	0.852 | 	0.773 |
+| gs+db_res | 0.739 | 	0.863 | 	0.783 |
+| db+cp+gs_res | 0.724 | 0.849 |        0.759 |
+
+## Detailed results for WoLE dataset
 
 ### Compound categories `cp_all_0.5_res`
 
