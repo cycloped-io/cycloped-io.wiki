@@ -4,21 +4,26 @@
 
 ## Detailed results
 
-### Compound categories `cp_all_0.5`
+### Compound categories `cp_all_0.5_res`
 
 Maximum entropy: 0.5
 Minimum support: 1
 
+Coverage: 635/930 68.3%
+
 |                           | Neutral | Permissive | Restrictive |
 | ------------------------- | ------- | ---------- | ----------- |
-| Precision                 |   0.939 |      0.990 |       0.988 |
-| Recall                    |   0.380 |      0.855 |       0.840 |
-| F1                        |   0.541 |      0.918 |       0.908 |
-| Article-wise precision    |   0.939 |      0.943 |       0.939 |
-| Article-wise recall       |   0.379 |      0.741 |       0.722 |
-| Article-wise F1           |   0.540 |      0.830 |       0.816 |
+| Precision                 |   0.955 |      0.968 |       0.955 |
+| Recall                    |   0.372 |      0.802 |       0.743 |
+| F1                        |   0.536 |      0.877 |       0.836 |
+| Article-wise precision    |   0.955 |      0.959 |       0.955 |
+| Article-wise recall       |   0.371 |      0.784 |       0.769 |
+| Article-wise F1           |   0.535 |      0.862 |       0.852 |
+
 
 ### Global support with conflict resolution `gs_res`
+
+Coverage: 865/930 93.0%
 
 |                           | Neutral | Permissive | Restrictive |
 | ------------------------- | ------- | ---------- | ----------- |
@@ -29,7 +34,9 @@ Minimum support: 1
 | Article-wise recall       |   0.614 |      0.796 |       0.786 |
 | Article-wise F1           |   0.727 |      0.841 |       0.832 |
 
-### DBpedia
+### DBpedia `db`
+
+Coverage: 435/930 46.8%
 
 |                           | Neutral | Permissive | Restrictive |
 | ------------------------- | ------- | ---------- | ----------- |
@@ -43,6 +50,8 @@ Minimum support: 1
 
 ### DBpedia + compound categories with conflict resolution `db+cp_all_0.5_res`
 
+Coverage: 678/930 72.9%
+
 |                           | Neutral | Permissive | Restrictive |
 | ------------------------- | ------- | ---------- | ----------- |
 | Precision                 |   0.970 |      0.980 |       0.970 |
@@ -54,6 +63,8 @@ Minimum support: 1
 
 
 ### DBpedia + global support with conflict resolution `gs+db_res`
+
+Coverage: 869/930 93.4%
 
 |                           | Neutral | Permissive | Restrictive |
 | ------------------------- | ------- | ---------- | ----------- |
@@ -67,6 +78,16 @@ Minimum support: 1
 
 ### DBpedia + compound categories + global support with conflict resolution `db+cp_all_0.5+gs_res`
 
+Coverage: 881/930 94.7%
+
+|                           | Neutral | Permissive | Restrictive |
+| ------------------------- | ------- | ---------- | ----------- |
+| Precision                 |   0.907 |      0.936 |       0.890 |
+| Recall                    |   0.602 |      0.777 |       0.661 |
+| F1                        |   0.724 |      0.849 |       0.759 |
+| Article-wise precision    |   0.910 |      0.907 |       0.902 |
+| Article-wise recall       |   0.599 |      0.758 |       0.750 |
+| Article-wise F1           |   0.723 |      0.826 |       0.819 |
 
 
 # May 2013
