@@ -13,7 +13,7 @@ Datasets:
   multiple types allowed
 * **Tipalo** - ISWC 2012 paper, 99 entries, only positive, single type
 
-# June 2013
+# June 2014
 
 ## Aggregated results for WoLE dataset
 
