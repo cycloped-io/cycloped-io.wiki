@@ -86,7 +86,7 @@ Coverage: 435/930 46.8%
 | Article-wise F1           |   0.188 |      0.760 |       0.594 |
 
 
-### `db+cp_all_0.5_res`
+### `db+cp_res`
 
 Coverage: 678/930 72.9%
 
@@ -99,7 +99,7 @@ Coverage: 678/930 72.9%
 | Article-wise recall       |   0.369 |      0.711 |       0.697 |
 | Article-wise F1           |   0.534 |      0.821 |       0.811 |
 
-###  `cp_all_0.5+gs_res`
+###  `cp+gs_res`
 
 Coverage: 877/930 94.3%
 
@@ -127,7 +127,7 @@ Coverage: 869/930 93.4%
 | Article-wise F1           |   0.737 |      0.846 |       0.838 |
 
 
-### `db+cp_all_0.5+gs_res`
+### `db+cp+gs_res`
 
 Coverage: 881/930 94.7%
 
