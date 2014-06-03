@@ -61,6 +61,19 @@ Coverage: 678/930 72.9%
 | Article-wise recall       |   0.369 |      0.711 |       0.697 |
 | Article-wise F1           |   0.534 |      0.821 |       0.811 |
 
+### Compound categories and global support with conflict resolution `cp_all_0.5+gs_res`
+
+Coverage: 877/930 94.3%
+
+|                           | Neutral | Permissive | Restrictive |
+| ------------------------- | ------- | ---------- | ----------- |
+| Precision                 |   0.899 |      0.926 |       0.881 |
+| Recall                    |   0.615 |      0.790 |       0.689 |
+| F1                        |   0.731 |      0.852 |       0.773 |
+| Article-wise precision    |   0.901 |      0.899 |       0.893 |
+| Article-wise recall       |   0.612 |      0.782 |       0.773 |
+| Article-wise F1           |   0.729 |      0.836 |       0.828 |
+
 
 ### DBpedia + global support with conflict resolution `gs+db_res`
 
