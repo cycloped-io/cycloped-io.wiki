@@ -1,6 +1,10 @@
 # June 2013
 
-## Compound categories (cp_all_0.5)
+## Aggregated results (F1 only)
+
+## Detailed results
+
+### Compound categories `cp_all_0.5`
 
 Maximum entropy: 0.5
 Minimum support: 1
@@ -14,7 +18,54 @@ Minimum support: 1
 | Article-wise recall       |   0.379 |      0.741 |       0.722 |
 | Article-wise F1           |   0.540 |      0.830 |       0.816 |
 
+### Global support with conflict resolution `gs_res`
 
+|                           | Neutral | Permissive | Restrictive |
+| ------------------------- | ------- | ---------- | ----------- |
+| Precision                 |   0.890 |      0.919 |       0.871 |
+| Recall                    |   0.617 |      0.801 |       0.706 |
+| F1                        |   0.729 |      0.856 |       0.780 |
+| Article-wise precision    |   0.892 |      0.891 |       0.883 |
+| Article-wise recall       |   0.614 |      0.796 |       0.786 |
+| Article-wise F1           |   0.727 |      0.841 |       0.832 |
+
+### DBpedia
+
+|                           | Neutral | Permissive | Restrictive |
+| ------------------------- | ------- | ---------- | ----------- |
+| Precision                 |   1.000 |      1.000 |       1.000 |
+| Recall                    |   0.102 |      0.602 |       0.411 |
+| F1                        |   0.185 |      0.751 |       0.583 |
+| Article-wise precision    |   1.000 |      1.000 |       1.000 |
+| Article-wise recall       |   0.104 |      0.613 |       0.423 |
+| Article-wise F1           |   0.188 |      0.760 |       0.594 |
+
+
+### DBpedia + compound categories with conflict resolution `db+cp_all_0.5_res`
+
+|                           | Neutral | Permissive | Restrictive |
+| ------------------------- | ------- | ---------- | ----------- |
+| Precision                 |   0.970 |      0.980 |       0.970 |
+| Recall                    |   0.368 |      0.753 |       0.660 |
+| F1                        |   0.534 |      0.852 |       0.785 |
+| Article-wise precision    |   0.970 |      0.971 |       0.970 |
+| Article-wise recall       |   0.369 |      0.711 |       0.697 |
+| Article-wise F1           |   0.534 |      0.821 |       0.811 |
+
+
+### DBpedia + global support with conflict resolution `gs+db_res`
+
+|                           | Neutral | Permissive | Restrictive |
+| ------------------------- | ------- | ---------- | ----------- |
+| Precision                 |   0.901 |      0.932 |       0.887 |
+| Recall                    |   0.626 |      0.804 |       0.701 |
+| F1                        |   0.739 |      0.863 |       0.783 |
+| Article-wise precision    |   0.901 |      0.900 |       0.893 |
+| Article-wise recall       |   0.624 |      0.798 |       0.789 |
+| Article-wise F1           |   0.737 |      0.846 |       0.838 |
+
+
+### DBpedia + compound categories + global support with conflict resolution `db+cp_all_0.5+gs_res`
 
 
 
