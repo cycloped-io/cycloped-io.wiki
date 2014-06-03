@@ -1,16 +1,26 @@
+Legend
+
+* `ls` - category mapping with local support
+* `gs` - category mapping with global support
+* `gh` - category mapping with global heuristic
+* `cp` - compound category mapping, with entropy set to 0.5
+* `db` - DBpedia infobox mapping
+* `_res` - conflict resolution run for the aggregated results
+
 # June 2013
 
-## Aggregated results (F1 only) for WoLE dataset
+## Aggregated results for WoLE dataset
+
 
 | Method | F1 neutral | F1 permissive | F1 restrictive |
 |--------|-----------:|--------------:|---------------:|
-| cp_res | 0.536      | 0.877         | 0.836          |
-| gs_res | 0.729 |	0.856 | 	0.780 |
-| db     | 0.185 |	0.751 |	        0.583 |
-| db+cp_res | 0.534 |	0.852 | 	0.785 |
-| cp+gs_res | 0.731 | 	0.852 | 	0.773 |
-| gs+db_res | 0.739 | 	0.863 | 	0.783 |
-| db+cp+gs_res | 0.724 | 0.849 |        0.759 |
+| `cp_res` | 0.536      | 0.877         | 0.836          |
+| `gs_res` | 0.729 |	0.856 | 	0.780 |
+| `db`     | 0.185 |	0.751 |	        0.583 |
+| `db+cp_res` | 0.534 |	0.852 | 	0.785 |
+| `cp+gs_res` | 0.731 | 	0.852 | 	0.773 |
+| `gs+db_res` | 0.739 | 	0.863 | 	0.783 |
+| `db+cp+gs_res` | 0.724 | 0.849 |        0.759 |
 
 ## Detailed results for WoLE dataset
 
