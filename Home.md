@@ -1,6 +1,7 @@
 * Introduction
   * [[overview]]
   * [[goals]]
+  * [[recipes]]
 * Process
   * [[task workflow]]
   * [current tasks](tactical plan (12.2013))
