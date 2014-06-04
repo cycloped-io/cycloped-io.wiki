@@ -10,6 +10,8 @@ The primary file is "pages-articles.xml.bz2"
 
 e.g. http://dumps.wikimedia.org/enwiki/20131001/enwiki-20131001-pages-articles.xml.bz2
 
+You can download the latest dumps for a selected Wikipedia edition using the [download script](/structureddynamics/wikipedia-umbel/tree/master/rlp#download).
+
 ### DBpedia
 
 * [dumps](http://wiki.dbpedia.org/Downloads39)
