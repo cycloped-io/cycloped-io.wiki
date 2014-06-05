@@ -29,9 +29,9 @@ ruby 1.9.2p320 (2012-04-20 revision 35421) [x86_64-linux]
 gem install bundler
 ```
 * Each subproject has its own dependencies. When you run a script for the first time you should 
-  issue `bundle` command, e.g. in `rlp`
+  issue `bundle` command, e.g. in `rlp` directory
 ```bash
-rlp$ bundle
+bundle
 ```
 
 This can take several minutes, since the dependencies have to downloaded and installed.
