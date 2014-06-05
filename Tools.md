@@ -25,6 +25,22 @@ rvm use 1.9.2 --default
 ruby 1.9.2p320 (2012-04-20 revision 35421) [x86_64-linux]
 ```
 
+Ruby is now installed with the correct version. But we also need to install Bundler, a Ruby dependency
+system. This is as easy as:
+
+```
+gem install bundler
+```
+
+What is more, each subproject has its own set of dependencies. To install the required dependencies,
+a `bundle` command have to be run in each subproject, e.g. in `rlp`
+
+```bash
+rlp$ bundle
+```
+
+This can take several minutes, since the dependencies have to downloaded and installed.
+
 ## Virtuoso installation
 
 The [installation and loading of the data into
