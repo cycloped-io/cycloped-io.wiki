@@ -34,7 +34,7 @@ gem install bundler
 bundle
 ```
 
-This can take several minutes, since the dependencies have to downloaded and installed.
+This can take several minutes, since the dependencies have to be downloaded and installed.
 
 ## Virtuoso installation
 
