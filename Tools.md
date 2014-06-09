@@ -24,6 +24,10 @@ rvm use 1.9.2 --default
 ```
 ruby 1.9.2p320 (2012-04-20 revision 35421) [x86_64-linux]
 ```
+* Update rubygems
+```
+gem update --system
+```
 * Now you need to install `bundler` - Ruby dependency system
 ```
 gem install bundler
