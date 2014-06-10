@@ -17,8 +17,8 @@ As an input Wikipedia Miner requires [Wikipedia Dump](Resources#wikipedia-dumps)
 * Install RVM - http://rvm.io/
 * Install Ruby v. 1.9.2 using rvm (this version is outdated, but don't worry):
 ```
-rvm install 1.9.2
-rvm use 1.9.2 --default
+rvm install 1.9.2-p320
+rvm use 1.9.2-p320 --default
 ```
 * Running `ruby --version` should give you:
 ```
