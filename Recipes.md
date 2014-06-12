@@ -2,6 +2,7 @@
 
 * [Install Ruby](/structureddynamics/wikipedia-umbel/wiki/Tools#wiki-ruby-programming-language)
 * [Download Wikipedia dumps](/structureddynamics/wikipedia-umbel/tree/master/rlp#download)
+* [Compile content_offset script](/structureddynamics/wikipedia-umbel/tree/master/sql-parser#ragel)
 * [Extract data from SQL files](/structureddynamics/wikipedia-umbel/tree/master/sql-parser#scripts)
 * [Load data to ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#loading)
 
