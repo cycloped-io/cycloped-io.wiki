@@ -44,3 +44,13 @@ This can take several minutes, since the dependencies have to be downloaded and 
 
 The [installation and loading of the data into
 Virtuoso](http://apohllo.pl/blog/virtuoso-installation-in-debian) is provided on Aleksander's blog.
+
+## Berkeley DB
+
+Berkeley DB is necessary to use Ruby Object Database. It is available as e.g. a Debian package:
+
+```
+sudo apt-get install libdb6.0-dev
+```
+
+Versions above and below 6.0 are OK, so try other versions if this particular one is not available in your system.
