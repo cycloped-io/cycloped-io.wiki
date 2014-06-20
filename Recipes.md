@@ -6,6 +6,8 @@
 * [Extract data from SQL files](/structureddynamics/wikipedia-umbel/tree/master/sql-parser#scripts)
 * [Load data to ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#loading)
 
+[Script dependency graph](http://equationmap.com/#hBI4KuJMgw)
+
 ## Category mapping
 
 * [Find categories with administrative template](/structureddynamics/wikipedia-umbel/tree/master/rlp#category-processing) (first script)
