@@ -4,6 +4,7 @@
 * [Download Wikipedia dumps](/structureddynamics/wikipedia-umbel/tree/master/rlp#download)
 * [Compile content_offset script](/structureddynamics/wikipedia-umbel/tree/master/sql-parser#ragel)
 * [Extract data from SQL files](/structureddynamics/wikipedia-umbel/tree/master/sql-parser#scripts)
+* [Install Berkeley DB]()
 * [Load data to ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#loading)
 
 [Script dependency graph](http://equationmap.com/#hBI4KuJMgw)
