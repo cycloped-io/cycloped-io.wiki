@@ -18,6 +18,8 @@
 * Compute global support
 * Export mapping
 
+[Script dependency diagram](http://equationmap.com/#ejhMWpoBA1)
+
 ## Type assignment
 
 * Select source or sources of types
