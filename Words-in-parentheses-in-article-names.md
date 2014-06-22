@@ -1,5 +1,8 @@
+[Full statistics]()
+
 | word(s) | count |              
 |---------|------:|
+| **number of regular articles with parentheses** | **467960** |
 | album | 16467 |
 | film | 14138 |
 | song | 8155 |
