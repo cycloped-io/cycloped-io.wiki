@@ -12,7 +12,7 @@
 | | `semi-final-stats` | [Compute coverage and precision statistics and error analysis for the mapping effort](/structureddynamics/wikipedia-umbel/issues/77) | Progress report |
 | | `dbpedia-mapping` | [Review and mapping of DBpedia types to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/45) | direct mapping of DBpedia types to Umbel concepts |
 | | `dbpedia-assign` | [Assign DBpedia types-based concepts to articles](/structureddynamics/wikipedia-umbel/issues/62) | Articles with Umbel concepts assigned (via DBpedia) |
-| #94   | `name-parentheses-stats` | [Compute statistics regarding parentheses usage in article names](#94) #94 | Support for decision regarding name mapping | 
+| [94](/structureddynamics/wikipedia-umbel/issues/94)   | `name-parentheses-stats` | [Compute statistics regarding parentheses usage in article names](/structureddynamics/wikipedia-umbel/issues/94) | Support for decision regarding name mapping | 
 
 ## Ready for a review
 
