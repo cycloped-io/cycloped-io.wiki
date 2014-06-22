@@ -12,6 +12,7 @@
 | | `semi-final-stats` | [Compute coverage and precision statistics and error analysis for the mapping effort](/structureddynamics/wikipedia-umbel/issues/77) | Progress report |
 | | `dbpedia-mapping` | [Review and mapping of DBpedia types to Umbel concepts](/structureddynamics/wikipedia-umbel/issues/45) | direct mapping of DBpedia types to Umbel concepts |
 | | `dbpedia-assign` | [Assign DBpedia types-based concepts to articles](/structureddynamics/wikipedia-umbel/issues/62) | Articles with Umbel concepts assigned (via DBpedia) |
+| #94   | `name-parentheses-stats` | [Compute statistics regarding parentheses usage in article names](#94) #94 | Support for decision regarding name mapping | 
 
 ## Ready for a review
 
@@ -58,7 +59,6 @@
 | **April** | | | |
 | | `map-disambig` | Map disambiguation pages to Umbel concepts | Disambig pages to concept mapping |
 | | `assign-disambig` | Assign disambig-based Umbel concepts | Wikipedia articles with assigned concepts (via disambig) |
-| | `name-parentheses-stats` | Compute statistics regarding parentheses usage in article names | Support for decision regarding name mapping | 
 | | `map-name` | Map types indicated in article names (in parentheses) to Umbel concepts | Mapping between name-types and concepts|
 | | `assign-name` | Assign name-based Umbel concepts | Wikipedia articles with assigned concepts (via article name) |
 | **May** | | | |
