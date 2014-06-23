@@ -352,7 +352,8 @@ features:
 * article may include one or more **templates** used to display reference data in standard way (e.g. 
   references to books)
 * special type of templates - **infoboxes** - are used to describe objects in semi-structured manner,
-  e.g. by providing the date of birth of a person as a row in an infobox table.
+  e.g. by providing the date of birth of a person as a row in an infobox table
+* some articles (approx. [10% for Wikipedia from 2013](/structureddynamics/wikipedia-umbel/wiki/Words-in-parentheses-in-article-names)) have a disambiguation information provided in parentheses
 
 However, there are many exceptions, especially with respect to the first sentence:
 * there are **list pages** that only list articles that share a type
@@ -384,3 +385,17 @@ As a definition, the first sentence usually indicates the type of an entity, e.g
 * *Neuroscience* is the **scientific study** of the nervous system.
 
 That information may be used to identify the Umbel concept that classifies the entity in question.
+
+### Disambiguation provided in parentheses
+
+Some articles ([approx. 10%](/structureddynamics/wikipedia-umbel/wiki/Words-in-parentheses-in-article-names)) 
+in their title include disambiguation information, e.g. : 
+* **Anbar (town)**
+* **American Media (publisher)**
+* **B (programming language)**
+* Cache (computing)
+* Telecommunications in Georgia (country)
+
+Some of the words in parentheses indicate the type of the object (in bold). This information might be used
+as a supplementary source for classification, but as indicated by the examples in many cases that information
+doesn't have to provide the direct type, but only a domain or a type of a subexpression.
