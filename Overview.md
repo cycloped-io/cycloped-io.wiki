@@ -398,4 +398,6 @@ in their title include disambiguation information, e.g. :
 
 Some of the words in parentheses indicate the type of the object (in bold). This information might be used
 as a supplementary source for classification, but as indicated by the examples in many cases that information
-doesn't have to provide the direct type, but only a domain or a type of a subexpression.
+doesn't have to provide the direct type, but only a domain or a type of a subexpression. As a result 
+we use it primarily as a supplementary source of information when disambiguating the type indicated in
+the first sentence or when directly mapping the articles to Cyc terms.
