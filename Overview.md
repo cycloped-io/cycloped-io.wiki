@@ -386,7 +386,7 @@ As a definition, the first sentence usually indicates the type of an entity, e.g
 
 That information may be used to identify the Umbel concept that classifies the entity in question.
 
-### Disambiguation provided in parentheses
+### Disambiguation information provided in parentheses
 
 Some articles ([approx. 10%](/structureddynamics/wikipedia-umbel/wiki/Words-in-parentheses-in-article-names)) 
 in their title include disambiguation information, e.g. : 
