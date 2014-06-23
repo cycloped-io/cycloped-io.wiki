@@ -125,3 +125,9 @@ only consumes the second file)
 #### Wikipedia articles parentheses
 
 * [statistics of names in parentheses in Wikipedia articles](/structureddynamics/wikipedia-umbel/blob/master/article-mapping/data/parentheses_in_articles.csv)
+
+### Cyc terms
+
+#### Suffixes after dashes in Cyc terms
+
+* [suffixes of Cyc terms](/structureddynamics/wikipedia-umbel/blob/master/article-mapping/data/suffixes_in_terms.csv)
