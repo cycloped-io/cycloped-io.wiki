@@ -121,3 +121,7 @@ only consumes the second file)
 
 * [names of articles](http://klon.wzks.uj.edu.pl/wiki-types/resources.txt.gz)
 * [abstracts of articles](http://klon.wzks.uj.edu.pl/wiki-types/abstracts.txt.gz)
+
+#### Wikipedia articles parentheses
+
+* [statistics of names in parentheses in Wikipedia articles](/structureddynamics/wikipedia-umbel/blob/master/article-mapping/data/parentheses_in_articles.csv)
