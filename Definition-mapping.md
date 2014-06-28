@@ -4,3 +4,10 @@ Disambiguation of definition mapping is similar to category mapping. We count su
 * categories of articles
 * Wikipedia disambiguation in parentheses in article name
 
+| Articles | Count | 
+| --- | ---: |
+| One candidate with support | 1 255 502 |
+| More candidates with support, but no draw | 58 231 |
+| One candidate, without support | 1 172 434 |
+| More candidates with support, but draw | 225 548 |
+| More candidates, all without support | 790 217 |
