@@ -7,10 +7,10 @@ Disambiguation of definition mapping is similar to category mapping. We count su
 
 | Articles | Count | 
 | --- | ---: |
-| One candidate with support | 1 255 502 |
-| More candidates with support, but no draw | 58 231 |
+| One candidate, with support | 1 255 502 |
+| More candidates with support, one with highest value | 58 231 |
 | One candidate, without support | 1 172 434 |
-| More candidates with support, but draw | 225 548 |
+| More candidates with support, more with highest value | 225 548 |
 | More candidates, all without support | 790 217 |
 
 Among "More candidates, all without support" are 111 776 articles with parentheses in name.
