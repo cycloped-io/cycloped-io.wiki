@@ -1,4 +1,4 @@
-For each definition phrase choose the best Cyc term.
+For each definition phrase we choose the best Cyc term. They are not checked against disjointedness.
 
 Disambiguation of definition mapping is similar to category mapping. We count support values for each Cyc term candidate. The support is number of generalizations to and from Cyc term candidates for:
 * categories of articles
