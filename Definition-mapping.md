@@ -17,6 +17,8 @@ Among "More candidates, all without support" are 111 776 articles with parenthes
 
 ### WoLE
 
+Coverage: 603/933 64.6%
+
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
 | Precision | 0.928 | 0.949 | 0.915 |
@@ -27,6 +29,8 @@ Among "More candidates, all without support" are 111 776 articles with parenthes
 | Article-wise F1 | 0.467 | 0.867 | 0.806 |
 
 ### Tipalo
+
+Coverage: 44/99 44.4%
 
 | | Neutral | Permissive | Restrictive |
 | --- | --- | --- | --- |
