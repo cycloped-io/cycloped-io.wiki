@@ -14,3 +14,12 @@ Disambiguation of definition mapping is similar to category mapping. We count su
 | More candidates, all without support | 790 217 |
 
 Among "More candidates, all without support" are 111 776 articles with parentheses in name.
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.928 | 0.949 | 0.915 |
+| Recall | 0.308 | 0.783 | 0.676 |
+| F1 | 0.462 | 0.858 | 0.778 |
+| Article-wise precision | 0.928 | 0.948 | 0.921 |
+| Article-wise recall | 0.312 | 0.800 | 0.716 |
+| Article-wise F1 | 0.467 | 0.867 | 0.806 |
