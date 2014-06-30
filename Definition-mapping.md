@@ -41,3 +41,30 @@ Coverage: 44/99 44.4%
 | Article-wise recall | 0.041 | 0.921 | 0.400 |
 | Article-wise F1 | 0.078 | 0.959 | 0.571 |
 
+## WoLE
+
+### GS + types
+
+Coverage: 901/933 96.6%
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.716 | 0.859 | 0.806 |
+| Recall | 0.673 | 0.646 | 0.554 |
+| F1 | 0.694 | 0.738 | 0.657 |
+| Article-wise precision | 0.725 | 0.735 | 0.717 |
+| Article-wise recall | 0.672 | 0.606 | 0.556 |
+| Article-wise F1 | 0.698 | 0.664 | 0.626 |
+
+### GS + types - res
+
+Coverage: 895/933 95.9%
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.832 | 0.888 | 0.814 |
+| Recall | 0.634 | 0.812 | 0.705 |
+| F1 | 0.719 | 0.849 | 0.755 |
+| Article-wise precision | 0.836 | 0.841 | 0.830 |
+| Article-wise recall | 0.633 | 0.806 | 0.796 |
+| Article-wise F1 | 0.720 | 0.823 | 0.812 |
