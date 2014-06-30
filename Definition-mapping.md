@@ -15,7 +15,10 @@ Disambiguation of definition mapping is similar to category mapping. We count su
 
 Among "More candidates, all without support" are 111 776 articles with parentheses in name.
 
-### WoLE
+
+## WoLE
+
+### Types
 
 Coverage: 603/933 64.6%
 
@@ -27,21 +30,6 @@ Coverage: 603/933 64.6%
 | Article-wise precision | 0.928 | 0.948 | 0.921 |
 | Article-wise recall | 0.312 | 0.800 | 0.716 |
 | Article-wise F1 | 0.467 | 0.867 | 0.806 |
-
-### Tipalo
-
-Coverage: 44/99 44.4%
-
-| | Neutral | Permissive | Restrictive |
-| --- | --- | --- | --- |
-| Precision | 1.000 | 1.000 | 1.000 |
-| Recall | 0.041 | 0.933 | 0.400 |
-| F1 | 0.078 | 0.966 | 0.571 |
-| Article-wise precision | 1.000 | 1.000 | 1.000 |
-| Article-wise recall | 0.041 | 0.921 | 0.400 |
-| Article-wise F1 | 0.078 | 0.959 | 0.571 |
-
-## WoLE
 
 ### GS + types
 
@@ -68,3 +56,18 @@ Coverage: 895/933 95.9%
 | Article-wise precision | 0.836 | 0.841 | 0.830 |
 | Article-wise recall | 0.633 | 0.806 | 0.796 |
 | Article-wise F1 | 0.720 | 0.823 | 0.812 |
+
+## Tipalo
+
+### Types
+
+Coverage: 44/99 44.4%
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 1.000 | 1.000 | 1.000 |
+| Recall | 0.041 | 0.933 | 0.400 |
+| F1 | 0.078 | 0.966 | 0.571 |
+| Article-wise precision | 1.000 | 1.000 | 1.000 |
+| Article-wise recall | 0.041 | 0.921 | 0.400 |
+| Article-wise F1 | 0.078 | 0.959 | 0.571 |
