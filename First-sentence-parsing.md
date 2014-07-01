@@ -145,6 +145,22 @@ Tokenizer make errors while determining sentence boundaries. By merging first tw
 
 > Creating file with sentences in new lines for Stanford Parser remember about removing new lines form sentences and other special characters, i.e. U+2029.
 
+###
+
+Used preparation filters as regular expressions (with occurrences):
+* `(+.*?\)+` - (multiple) parentheses (1314792)
+* `\(.*` - unclosed parentheses (1319568)
+* `(Listen)?\/.*?\/` - pronunciation (10105)
+* `.*?\[edit\]` - error with HTML parsing (1011)
+* ` ?\[+.*?\]+` - square brackets (5250)
+* ` ?\{+.*?\}+` - curly brackets (3499)
+* `.*?(\||\})\}` - curly brackets (4610)
+* `\{{2,}.*` - multiple curly brackets (3356)
+* `^[^ ]*?\]{2,} ?` - multiple square brackets (679)
+* `Error: Image is invalid or non-existent\.` - error (150)
+
+1331730 sentences were filtered.
+
 ### Ideas
 
 * every sentence should end using dot
