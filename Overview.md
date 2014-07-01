@@ -95,7 +95,7 @@ to find out how to load and manipulate the data.
 [[Wikipedia categories]] seem to be the most promising source for the semantic classification. The well known assumption about them (credits to Suchanek) is that if their head is in plural, they are **semantic categories**, i.e. they are good indicators of the type of entity, that is described in the Wikipedia article. So one of the task related to classification is detection of category heads, together with their modifiers, in order to identify the most important information that is carried by the category.
 
 An example of a semantic category is [Ships](http://en.wikipedia.org/wiki/Category:Ships). 
-This category contains an article about a [powershipt](http://en.wikipedia.org/wiki/Powership). 
+This category contains an article about a [powership](http://en.wikipedia.org/wiki/Powership). 
 So we can conclude that a *powership* is a kind of *ship*.
 
 On the other hand, there are many categories, that do not provide information on the type of the entity. First of all, there are **topical categories**, which only indicate some semantic relation (but not isa, neither genls) that might exist between the entity and the category. They are valuable for finding relevant information in Wikipedia, but are not used to classify the article. 
