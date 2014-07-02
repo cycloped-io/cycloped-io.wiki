@@ -57,6 +57,19 @@ Coverage: 603/933 64.6%
 | Article-wise recall | 0.312 | 0.800 | 0.716 |
 | Article-wise F1 | 0.467 | 0.867 | 0.806 |
 
+### Types - res
+
+Coverage: 603/933 64.6%
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.928 | 0.952 | 0.921 |
+| Recall | 0.308 | 0.807 | 0.712 |
+| F1 | 0.462 | 0.874 | 0.803 |
+| Article-wise precision | 0.928 | 0.948 | 0.921 |
+| Article-wise recall | 0.312 | 0.801 | 0.720 |
+| Article-wise F1 | 0.467 | 0.868 | 0.808 |
+
 ### GS + types
 
 Coverage: 901/933 96.6%
@@ -82,6 +95,32 @@ Coverage: 895/933 95.9%
 | Article-wise precision | 0.836 | 0.841 | 0.830 |
 | Article-wise recall | 0.633 | 0.806 | 0.796 |
 | Article-wise F1 | 0.720 | 0.823 | 0.812 |
+
+### Db + tp
+
+Coverage: 705/933 75.6%
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.932 | 0.954 | 0.919 |
+| Recall | 0.311 | 0.729 | 0.597 |
+| F1 | 0.467 | 0.826 | 0.724 |
+| Article-wise precision | 0.932 | 0.944 | 0.919 |
+| Article-wise recall | 0.314 | 0.747 | 0.660 |
+| Article-wise F1 | 0.470 | 0.834 | 0.768 |
+
+### Db + tp - res
+
+Coverage: 704/933 75.5%
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.931 | 0.957 | 0.924 |
+| Recall | 0.305 | 0.796 | 0.684 |
+| F1 | 0.459 | 0.869 | 0.786 |
+| Article-wise precision | 0.931 | 0.947 | 0.924 |
+| Article-wise recall | 0.307 | 0.788 | 0.717 |
+| Article-wise F1 | 0.462 | 0.860 | 0.807 |
 
 ## Tipalo
 
