@@ -18,7 +18,7 @@ Among "More candidates, all without support" are 111 776 articles with parenthes
 
 ## WoLE
 
-### Types 1 (one candidate with support)
+### First sentence (FS) 1 (one candidate with support)
 
 Coverage: 359/933 38.5%
 
@@ -31,7 +31,7 @@ Coverage: 359/933 38.5%
 | Article-wise recall | 0.250 | 0.841 | 0.737 |
 | Article-wise F1 | 0.399 | 0.906 | 0.836 |
 
-### Types 2 (more candidates with support, one with highest value)
+### FS 2 (more candidates with support, one with highest value)
 
 Coverage: 410/933 43.9%
 
@@ -44,7 +44,7 @@ Coverage: 410/933 43.9%
 | Article-wise recall | 0.234 | 0.861 | 0.753 |
 | Article-wise F1 | 0.377 | 0.915 | 0.841 |
 
-### Types (4) - default
+### FS (4) - default
 
 Coverage: 603/933 64.6%
 
@@ -57,7 +57,7 @@ Coverage: 603/933 64.6%
 | Article-wise recall | 0.312 | 0.800 | 0.716 |
 | Article-wise F1 | 0.467 | 0.867 | 0.806 |
 
-### Types - res
+### FS - res
 
 Coverage: 603/933 64.6%
 
@@ -70,7 +70,7 @@ Coverage: 603/933 64.6%
 | Article-wise recall | 0.312 | 0.801 | 0.720 |
 | Article-wise F1 | 0.467 | 0.868 | 0.808 |
 
-### GS + types
+### GS + FS
 
 Coverage: 901/933 96.6%
 
@@ -83,7 +83,7 @@ Coverage: 901/933 96.6%
 | Article-wise recall | 0.672 | 0.606 | 0.556 |
 | Article-wise F1 | 0.698 | 0.664 | 0.626 |
 
-### GS + types - res
+### GS + FS - res
 
 Coverage: 895/933 95.9%
 
@@ -96,7 +96,7 @@ Coverage: 895/933 95.9%
 | Article-wise recall | 0.633 | 0.806 | 0.796 |
 | Article-wise F1 | 0.720 | 0.823 | 0.812 |
 
-### Db + tp
+### DB + FS
 
 Coverage: 705/933 75.6%
 
@@ -109,7 +109,7 @@ Coverage: 705/933 75.6%
 | Article-wise recall | 0.314 | 0.747 | 0.660 |
 | Article-wise F1 | 0.470 | 0.834 | 0.768 |
 
-### Db + tp - res
+### DB + FS - res
 
 Coverage: 704/933 75.5%
 
@@ -124,7 +124,7 @@ Coverage: 704/933 75.5%
 
 ## Tipalo
 
-### Types
+### FS
 
 Coverage: 44/99 44.4%
 
