@@ -7,9 +7,9 @@ Disambiguation of definition mapping is similar to category mapping. We count su
 
 | Articles | Count | 
 | --- | ---: |
-| One candidate, with support | 1 255 502 |
+| One candidate with support | 1 255 502 |
 | More candidates with support, one with highest value | 58 231 |
-| One candidate, without support | 1 172 434 |
+| One candidate without support | 1 172 434 |
 | More candidates with support, more with highest value | 225 548 |
 | More candidates, all without support | 790 217 |
 
@@ -18,7 +18,33 @@ Among "More candidates, all without support" are 111 776 articles with parenthes
 
 ## WoLE
 
-### Types
+### Types 1 (one candidate with support)
+
+Coverage: 359/933 38.5%
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.982 | 0.984 | 0.966 |
+| Recall | 0.249 | 0.850 | 0.722 |
+| F1 | 0.397 | 0.912 | 0.826 |
+| Article-wise precision | 0.982 | 0.981 | 0.966 |
+| Article-wise recall | 0.250 | 0.841 | 0.737 |
+| Article-wise F1 | 0.399 | 0.906 | 0.836 |
+
+### Types 2 (more candidates with support, one with highest value)
+
+Coverage: 410/933 43.9%
+
+| | Neutral | Permissive | Restrictive |
+| --- | --- | --- | --- |
+| Precision | 0.968 | 0.979 | 0.954 |
+| Recall | 0.233 | 0.861 | 0.729 |
+| F1 | 0.375 | 0.917 | 0.827 |
+| Article-wise precision | 0.968 | 0.976 | 0.953 |
+| Article-wise recall | 0.234 | 0.861 | 0.753 |
+| Article-wise F1 | 0.377 | 0.915 | 0.841 |
+
+### Types (4) - default
 
 Coverage: 603/933 64.6%
 
