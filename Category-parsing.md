@@ -185,9 +185,9 @@ Some category names have more than one noun head, e.g. _Buildings and structures
 
 ## Final notes
 
-Stanford Parser does not seem to be best suited for the task of finding the (plural) head none of 
+Stanford Parser does not seem to be best suited for the task of finding the (plural) head noun of 
 the category names. As it was stated, it does not have a notion of a valid/invalid sentence, thus
-"is/are good" expression is not exploited. What is more some singular nones (such as mathematics)
+"is/are good" expression is not exploited. What is more some singular nouns (such as mathematics)
 are recognized as plurals and some plurals (such as aircraft) as singulars.
 
 We experimented with a [link-parser](http://www.abisource.com/projects/link-grammar/) 
