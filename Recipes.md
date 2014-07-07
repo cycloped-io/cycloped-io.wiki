@@ -14,8 +14,8 @@
 * [Find categories with administrative template](/structureddynamics/wikipedia-umbel/tree/master/rlp#finding-categories-with-administrative-templates)
 * [Mark administrative categories in ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#marking-administrative-categories-in-rod)
 * [Export administrative and stub categories to CSV](/structureddynamics/wikipedia-umbel/tree/master/rlp#export-administrative-categories)
-* Parse non-administrative categories
-* Detect heads of categories
+* [Parse non-administrative categories](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
+* [Detect heads of categories](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
 * Load parsed names and heads to ROD
 * Compute local support (Cyc server needed)
 * Compute global support
