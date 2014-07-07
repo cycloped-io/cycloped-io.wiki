@@ -11,9 +11,9 @@
 
 ## Category mapping
 
-* [Find categories with administrative template](/structureddynamics/wikipedia-umbel/tree/master/rlp#category-processing) (first script)
-* [Mark administrative categories in ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#category-processing) (second script)
-* [Export administrative and stub categories to CSV](/structureddynamics/wikipedia-umbel/tree/master/rlp#category-processing) (third script)
+* [Find categories with administrative template](/structureddynamics/wikipedia-umbel/tree/master/rlp#finding-categories-with-administrative-templates)
+* [Mark administrative categories in ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#marking-administrative-categories-in-rod)
+* [Export administrative and stub categories to CSV](/structureddynamics/wikipedia-umbel/tree/master/rlp#export-administrative-categories)
 * Parse non-administrative categories
 * Detect heads of categories
 * Load parsed names and heads to ROD
