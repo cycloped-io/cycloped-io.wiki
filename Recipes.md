@@ -9,6 +9,19 @@
 
 [Script dependency graph](http://equationmap.com/#hBI4KuJMgw)
 
+Aggregated Rake tasks (don't forget to install Ruby and Berkeley DB first):
+
+```bash
+rlp$ export RLP_DATA_PATH=/path/to/data
+rlp$ export RLP_DB_PATH=/path/to/db
+rlp$ rake download
+rlp$ cd ../sql-parser
+sql-parser$ rake compile
+sql-parser$ rake
+sql-parser$ cd ../rlp
+rlp$ rake
+```
+
 ## Category mapping
 
 * [Find categories with administrative template](/structureddynamics/wikipedia-umbel/tree/master/rlp#finding-categories-with-administrative-templates)
