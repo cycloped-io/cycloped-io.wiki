@@ -9,7 +9,7 @@
 
 [Script dependency graph](http://equationmap.com/#hBI4KuJMgw)
 
-Aggregated Rake tasks (don't forget to install Ruby and Berkeley DB first):
+tl;dr (don't forget to install Ruby and Berkeley DB first!):
 
 ```bash
 rlp$ export RLP_DATA_PATH=/path/to/data
