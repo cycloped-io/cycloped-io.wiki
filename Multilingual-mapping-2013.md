@@ -113,3 +113,16 @@ Coverage: 426/933 45.7%
 | Article-wise precision    |   0.979 |      0.978 |       0.969 |
 | Article-wise recall       |   0.331 |      0.841 |       0.786 |
 | Article-wise F1           |   0.495 |      0.904 |       0.868 |
+
+../first-sentence-parsing/data/multilingual_fs_disambiguated_8.csv_2.csv -h grab
+
+Coverage: 427/933 45.8%
+
+|                           | Neutral | Permissive | Restrictive |
+| ------------------------- | ------- | ---------- | ----------- |
+| Precision                 |   0.979 |      0.975 |       0.963 |
+| Recall                    |   0.326 |      0.850 |       0.786 |
+| F1                        |   0.490 |      0.909 |       0.866 |
+| Article-wise precision    |   0.979 |      0.978 |       0.969 |
+| Article-wise recall       |   0.331 |      0.841 |       0.786 |
+| Article-wise F1           |   0.495 |      0.904 |       0.868 |
