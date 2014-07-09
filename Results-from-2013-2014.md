@@ -14,3 +14,4 @@ These are results for a Wikipedia dump from 10.2013 and experiments carried out 
 * [[Precision and recall]] of the Wikipedia article classification
 * [[Words in parentheses in article names]]
 * [[Dash suffixes in Cyc terms]]
+* [[Multilingual mapping 2013]] - results for mapping with support computed using other Wikipedia editions
