@@ -1,4 +1,6 @@
-## Category mapping - local support, 3rd dataset (categories_disambiguated_{X}_3.csv)
+## Category mapping - local support
+
+`categories_disambiguated_{X}_3.csv`
 
 | languages | precision | recall | F1 |
 |-----------|----------:|-------:|---:|
