@@ -9,6 +9,10 @@
 | en+nl+de | 94.6% | 81.1% | 87.3% |
 | en+nl+de+sv | 94.5% | 81.3% | 87.4% |
 | en+nl+de+sv+fr | 94.5% | 81.3% | 87.4% |
+| en+nl+de+sv+fr+it | 94.4% | 81.4% | 87.4% |
+| en+nl+de+sv+fr+it+es | 94.4% | 81.4% | 87.4% |
+| en+nl+de+sv+fr+it+es+ru | 94.4% | 81.4% | 87.4% |
+| en+nl+de+sv+fr+it+es+ru+pl | 94.4% | 81.4% | 87.4% |
 
 ## Genus proximum mapping - local support
 
