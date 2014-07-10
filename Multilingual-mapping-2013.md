@@ -12,7 +12,9 @@
 
 ## Genus proximum mapping - local support
 
-`categories_disambiguated_{X}_2.csv`
+Sv Wikipedia causes decrease of metrics because 8 articles get wrong mapping to `County-State-Geopolitical` (should be `County`).
+
+### `categories_disambiguated_{X}_2.csv`
 
 | languages | precision | recall | F1 | Coverage |
 |-----------|----------:|-------:|---:| ---:|
@@ -26,9 +28,7 @@
 | en+nl+de+sv+fr+it+es+ru | 97.9% | 31.4% | 47.6% | 45.8% |
 | en+nl+de+sv+fr+it+es+ru+pl | 97.9% | 31.4% | 47.6% | 45.9% |
 
-## Genus proximum mapping - local support (fixed singularize)
-
-`categories_disambiguated_{X}_2.csv`
+### `categories_disambiguated_{X}_2.csv` (fixed singularize)
 
 | languages | precision | recall | F1 | Coverage |
 |-----------|----------:|-------:|---:| ---:|
