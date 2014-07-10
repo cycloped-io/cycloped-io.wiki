@@ -16,7 +16,7 @@
 * test already mapped articles against:
  * classification from WoLE paper
  * classification form Tipolo paper
- * data from (?) corpus with named entities
+ * data from Schwa.org corpus with named entities
 * write parser for Wikidata (to extract cross-language links, that are now missing in Wikipedias)
 * process the Wikipedia category system in similar way as in Strube & Ponzetto
 * describe most promising methods of classification
