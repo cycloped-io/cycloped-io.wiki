@@ -9,7 +9,10 @@
 
 [Script dependency graph](http://equationmap.com/#hBI4KuJMgw)
 
-tl;dr (don't forget to install Ruby and Berkeley DB first!):
+tl;dr
+
+* install Ruby
+* install Berkeley DB
 
 ```bash
 rlp$ export RLP_DATA_PATH=/path/to/data
@@ -34,6 +37,20 @@ rlp$ rake
 * Compute local support (Cyc server needed)
 * Compute global support
 * Export mapping
+
+tl;dr 
+
+* install Stanford Parser
+
+```bash
+rlp$ export RLP_DATA_PATH=/path/to/data
+rlp$ export RLP_DB_PATH=/path/to/db
+rlp$ export STANFORD_PARSER_PATH=/path/to/parser
+rlp$ rake administrative:all
+rlp$ cd ../category-parsing
+category-parsing$ rake
+TBC
+```
 
 [Script dependency diagram](http://equationmap.com/#ejhMWpoBA1)
 
