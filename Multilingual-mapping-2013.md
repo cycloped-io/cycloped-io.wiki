@@ -25,3 +25,19 @@
 | en+nl+de+sv+fr+it+es | 97.9% | 31.1% | 47.2% | 45.1% |
 | en+nl+de+sv+fr+it+es+ru | 97.9% | 31.4% | 47.6% | 45.8% |
 | en+nl+de+sv+fr+it+es+ru+pl | 97.9% | 31.4% | 47.6% | 45.9% |
+
+## Genus proximum mapping - local support (fixed singularize)
+
+`categories_disambiguated_{X}_2.csv`
+
+| languages | precision | recall | F1 | Coverage |
+|-----------|----------:|-------:|---:| ---:|
+| en | 97.3% | 28.5% | 44.0% | 38.7% |
+| en+nl | 97.4% | 28.8% | 44.5% | 39.8% |
+| en+nl+de | 97.6% | 30.3% | 46.2% | 41.5% |
+| en+nl+de+sv | 97.6% | 29.2% | 45.0% | 43.1% |
+| en+nl+de+sv+fr | 97.6% | 28.9% | 44.6% | 43.4% |
+| en+nl+de+sv+fr+it | 97.7% | 29.0% | 44.7% | 44.1% |
+| en+nl+de+sv+fr+it+es | 97.7% | 29.1% | 44.9% | 44.6% |
+| en+nl+de+sv+fr+it+es+ru | 97.8% | 29.5% | 45.4% | 45.6% |
+| en+nl+de+sv+fr+it+es+ru+pl | 97.8% | 29.5% | 45.4% | 45.7% |
