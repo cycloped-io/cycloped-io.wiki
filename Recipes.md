@@ -33,7 +33,7 @@ rlp$ rake
 * Install Stanford English parser
 * [Parse non-administrative categories](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
 * [Detect heads of categories](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
-* Load parsed names and heads to ROD
+* [Load parsed names and heads to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
 * Compute local support (Cyc server needed)
 * Compute global support
 * Export mapping
