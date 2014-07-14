@@ -36,6 +36,7 @@ rlp$ rake
   * [Detect heads of categories](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
   * [Load parsed names and heads to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
 * Find semantic parents and resolve them
+  * Run OpenCyc
   * Find semantic parents
   * Find semantic cycles
   * Resolve cycles manually
@@ -56,7 +57,13 @@ rlp$ export STANFORD_PARSER_PATH=/path/to/parser
 rlp$ rake administrative:all
 rlp$ cd ../category-parsing
 category-parsing$ rake
-TBC
+# run Cyc server
+category-parsing$ cd ../category-mapping
+category-mapping$ rake semantic:parents
+category-mapping$ rake semantic:cycles
+# create file resolve_cycles.csv (old file in category-mapping/data/resolve_cycles.csv) with child-parent relation and action (delete or add)
+category-mapping$ rake semantic:delete
+category-mapping$ rake semantic:check
 ```
 
 [Script dependency diagram](http://equationmap.com/#ejhMWpoBA1)
