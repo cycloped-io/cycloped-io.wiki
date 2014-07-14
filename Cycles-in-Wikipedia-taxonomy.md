@@ -38,6 +38,18 @@ Generate sample `resolve_cycles.csv` file with all relations deleted between fir
 
 If there are cycles, the notification `Cycles exist!` is printed. If so you have to follow steps from "Cycles resolution".
 
+### Load semantic parents to ROD
+
+If there is no cycles, we can load semantic parents to ROD.
+
+`category-mapping$ rake semantic:load`
+
+### Load semantic children to ROD
+
+Load semantic children using semantic parents for speed up.
+
+`category-mapping$ rake semantic:children`
+
 # Decisions
 
 ## The same parent - delete relation in both directions
