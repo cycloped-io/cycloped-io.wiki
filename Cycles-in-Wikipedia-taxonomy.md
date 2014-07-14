@@ -2,6 +2,37 @@ We present category with parents, parent causing cycle with parents and decision
 * if both categories have the same parent they are disconnected
 * we do not want to make orphans 
 
+# Rake
+
+Cycles resolution is manual task.
+
+### Run Cyc server
+
+`opencyc/opencyc-4.0$ ./scripts/run-cyc.sh`
+
+### Find semantic parents
+
+`category-mapping$ rake semantic:parents`
+
+### Find semantic cycles
+
+`category-mapping$ rake semantic:cycles`
+
+File `RLP_DATA_PATH/semantic_cycles.csv` is created with detected cycles paths.
+
+### Cycles resolution
+
+Every cycle needs manual resolution. It is needed to create file `RLP_DATA_PATH/resolve_cycles.csv` with child-parent relation and action (delete or add). Every row has 3 columns ([example file](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/resolve_cycles.csv)): action (DEL or ADD), child category name, parent category name.
+
+### Delete cycles
+
+category-mapping$ rake semantic:delete
+
+### Check cycles after deletion
+
+category-mapping$ rake semantic:check
+
+If there are cycles, the notification `Cycles exist!` is printed. If so you have to follow steps from "Cycles resolution" investigating file `RLP_DATA_PATH/check_semantic_cycles.csv`.
 
 ## The same parent - delete relation in both directions
 
