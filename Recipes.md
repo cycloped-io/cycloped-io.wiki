@@ -61,6 +61,7 @@ category-parsing$ rake
 category-parsing$ cd ../category-mapping
 category-mapping$ rake semantic:parents
 category-mapping$ rake semantic:cycles
+# file semantic_cycles.csv is created with detected cycle paths
 # create file resolve_cycles.csv (old file in category-mapping/data/resolve_cycles.csv) with child-parent relation and action (delete or add)
 category-mapping$ rake semantic:delete
 category-mapping$ rake semantic:check
