@@ -35,7 +35,7 @@ rlp$ rake
   * [Parse non-administrative categories](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
   * [Detect heads of categories](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
   * [Load parsed names and heads to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
-* Find semantic parents and resolve them
+* [Find semantic parents and resolve them](https://github.com/structureddynamics/wikipedia-umbel/wiki/Cycles-in-Wikipedia-taxonomy#rake)
   * Run OpenCyc
   * Find semantic parents
   * Find semantic cycles
