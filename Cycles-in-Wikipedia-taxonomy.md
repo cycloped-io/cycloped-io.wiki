@@ -30,11 +30,11 @@ Generate sample `resolve_cycles.csv` file with all relations deleted between fir
 
 ### Delete cycles
 
-category-mapping$ rake semantic:delete
+`category-mapping$ rake semantic:delete`
 
 ### Check cycles after deletion
 
-category-mapping$ rake semantic:check
+`category-mapping$ rake semantic:check`
 
 If there are cycles, the notification `Cycles exist!` is printed. If so you have to follow steps from "Cycles resolution".
 
