@@ -34,6 +34,8 @@ category-mapping$ rake semantic:check
 
 If there are cycles, the notification `Cycles exist!` is printed. If so you have to follow steps from "Cycles resolution" investigating file `RLP_DATA_PATH/check_semantic_cycles.csv`.
 
+# Decisions
+
 ## The same parent - delete relation in both directions
 
 **Landforms by country**
