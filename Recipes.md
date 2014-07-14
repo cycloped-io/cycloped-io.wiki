@@ -65,6 +65,8 @@ category-mapping$ rake semantic:cycles
 # create file resolve_cycles.csv (old file in category-mapping/data/resolve_cycles.csv) with child-parent relation and action (delete or add)
 category-mapping$ rake semantic:delete
 category-mapping$ rake semantic:check
+category-mapping$ rake semantic:load
+category-mapping$ rake semantic:children
 ```
 
 [Script dependency diagram](http://equationmap.com/#ejhMWpoBA1)
