@@ -24,6 +24,10 @@ File `RLP_DATA_PATH/semantic_cycles.csv` is created with detected cycles paths.
 
 Every cycle needs manual resolution. It is needed to create file `RLP_DATA_PATH/resolve_cycles.csv` with child-parent relation and action (delete or add). Every row has 3 columns ([example file](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/resolve_cycles.csv)): action (DEL or ADD), child category name, parent category name.
 
+Generate sample `resolve_cycles.csv` file with all relations deleted between first two categories in cycle. Also print parents of all categories in cycles.
+
+`category-mapping$ rake semantic:resolve`
+
 ### Delete cycles
 
 category-mapping$ rake semantic:delete
@@ -32,7 +36,7 @@ category-mapping$ rake semantic:delete
 
 category-mapping$ rake semantic:check
 
-If there are cycles, the notification `Cycles exist!` is printed. If so you have to follow steps from "Cycles resolution" investigating file `RLP_DATA_PATH/check_semantic_cycles.csv`.
+If there are cycles, the notification `Cycles exist!` is printed. If so you have to follow steps from "Cycles resolution".
 
 # Decisions
 
