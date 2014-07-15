@@ -42,9 +42,10 @@ rlp$ rake
   * Resolve cycles manually
   * Delete cycles
   * Load semantic parents to ROD
-* Compute local support (Cyc server needed)
-* Compute global support
-* Export mapping
+* Mapping
+  * Compute local support (Cyc server needed)
+  * Compute global support
+  * Export mapping
 
 tl;dr 
 
