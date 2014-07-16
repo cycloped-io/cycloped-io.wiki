@@ -143,6 +143,10 @@ hadoop namenode -format
 
 ### Server/slave config
 
+Assuming we have the following nodes:
+* **koln** - master
+* **node136** - slave
+
 ```bash
 echo 'klon.wzks.uj.edu.pl' > conf/masters
 ```
