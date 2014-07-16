@@ -132,6 +132,7 @@ echo '<?xml version="1.0"?>
 </property>
 </configuration>
 ' > /usr/local/hadoop/conf/hdfs-site.xml
+exit # hduser session
 ```
 
 ### HDFS format
