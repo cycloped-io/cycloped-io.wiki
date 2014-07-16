@@ -132,14 +132,13 @@ echo '<?xml version="1.0"?>
 </property>
 </configuration>
 ' > /usr/local/hadoop/conf/hdfs-site.xml
-exit # hduser session
 ```
 
 ### HDFS format
 
-Only on master:
+Only on master (as hduser):
 ```bash
-hadoop namenode -format
+/usr/localh/hadoop/bin/hadoop namenode -format
 ```
 
 ### Server/slave config
