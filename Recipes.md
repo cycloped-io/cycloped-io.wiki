@@ -32,11 +32,14 @@ rlp$ rake
 * [Export administrative and stub categories to CSV](/structureddynamics/wikipedia-umbel/tree/master/rlp#export-administrative-categories)
 * Category parsing
   * [Install Stanford English parser](/structureddynamics/wikipedia-umbel/wiki/tools#stanford-parser)
-  * [Parse non-administrative categories](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
-  * [Detect heads of categories](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
-  * [Load parsed names and heads to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
+  * [Category name cleaning](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#remove-commas-and-brackets-for-better-parsing)
+  * [Create sentences from category names](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#prepare-data-for-stanford-parser-by-adding-suffix-are-good-to-category-names)
+  * [Parse categories](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#parse-using-stanford-parser)
+  * [Merge parsing results](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#merge-parsing-results-with-category-names-in-csv)
+  * [Detect heads of categories](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#fix-plurals-using-wiktionary-data-and-find-noun-heads)
+  * [Load parsed names and heads to ROD](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#load-data-to-rod)
 * [Find semantic parents and resolve them](https://github.com/structureddynamics/wikipedia-umbel/wiki/Cycles-in-Wikipedia-taxonomy#rake)
-  * Run OpenCyc
+  * Download and run OpenCyc
   * Find semantic parents
   * Find semantic cycles
   * Resolve cycles manually
