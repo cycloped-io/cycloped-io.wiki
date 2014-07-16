@@ -66,10 +66,7 @@ category-parsing$ cd ../category-mapping
 category-mapping$ rake semantic:parents semantic:cycles
 # semantic_cycles.csv contains detected cycles
 # create file resolve_cycles.csv with resolved cycles (consult category-mapping/data/resolve_cycles.csv)
-category-mapping$ rake semantic:delete
-category-mapping$ rake semantic:check
-category-mapping$ rake semantic:load
-category-mapping$ rake semantic:children
+category-mapping$ rake semantic:delete semantic:check semantic:load semantic:children
 ```
 
 [Script dependency diagram](http://equationmap.com/#ejhMWpoBA1)
