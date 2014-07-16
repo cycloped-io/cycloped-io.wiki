@@ -59,6 +59,8 @@ sudo chmod 750 /home/hadoop/tmp
 
 ### .bashrc configuration
 
+**Make sure that the main Hadoop process has the same env. settings!**
+
 ```bash
 sudo su - hduser
 echo '
@@ -70,7 +72,6 @@ export LANG=en_US.UTF-8
 export LANGUAGE=en_US.UTF-8
 ' > ~/.bashrc
 ```
-**Make sure that the main Hadoop process has the same env. settings!**
 
 ### Hadoop JAVA_HOME
 
