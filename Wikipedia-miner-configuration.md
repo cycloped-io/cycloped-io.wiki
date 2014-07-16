@@ -5,6 +5,7 @@
 ### Start the Hadoop services (on master server)
 
 ```bash
+cd /usr/local/hadoop
 bin/start-dfs.sh
 bin/start-mapred.sh
 ```
