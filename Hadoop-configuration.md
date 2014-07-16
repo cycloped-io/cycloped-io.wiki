@@ -144,7 +144,7 @@ hadoop namenode -format
 ### Server/slave config
 
 Assuming we have the following nodes:
-* **koln** - master
+* **klon** - master
 * **node136** - slave
 
 ```bash
