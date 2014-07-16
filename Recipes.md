@@ -31,7 +31,7 @@ rlp$ rake
 * [Mark administrative categories in ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#marking-administrative-categories-in-rod)
 * [Export administrative and stub categories to CSV](/structureddynamics/wikipedia-umbel/tree/master/rlp#export-administrative-categories)
 * Category parsing
-  * Install Stanford English parser
+  * [Install Stanford English parser](/structureddynamics/wikipedia-umbel/wiki/tools#stanford-parser)
   * [Parse non-administrative categories](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
   * [Detect heads of categories](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
   * [Load parsed names and heads to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#rake)
