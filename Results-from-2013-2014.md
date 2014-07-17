@@ -6,6 +6,7 @@ These are results for a Wikipedia dump from 10.2013 and experiments carried out 
 * [[Rejected category statistics 2013]] - statistics regarding the filtered Wikipedia categories
 * [[Coverage statistics 2013]] - statistics regarding the coverage of each classification method
 * [[Category mapping statistics 2013]] - statistics for Wikipedia category to Cyc/Umbel concept mapping
+* [[Local support statistics 2014]] - statistics for the local support computation heuristic
 * [[Category parsing statistics 2013]] - statistics for Wikipedia category names parsing
 * [[Manual mapping results 2014]] - result of merging SD manual mapping with A. Pohl manual mapping
 * [[Cyc Umbel mapping results 2014]]
