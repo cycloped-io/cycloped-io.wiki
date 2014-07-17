@@ -39,7 +39,7 @@ rlp$ rake
   * [Detect heads of categories](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#fix-plurals-using-wiktionary-data-and-find-noun-heads)
   * [Load parsed names and heads to ROD](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#load-data-to-rod)
 * [Find semantic parents and resolve them](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#semantic-parents-and-cycle-resolution)
-  * Download and run OpenCyc
+  * [Download and run OpenCyc](https://github.com/structureddynamics/wikipedia-umbel/wiki/Tools#opencyc)
   * Find semantic parents
   * Find semantic cycles
   * Resolve cycles manually
