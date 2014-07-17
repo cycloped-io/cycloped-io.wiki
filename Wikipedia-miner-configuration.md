@@ -15,17 +15,18 @@ bin/start-mapred.sh
 Check [[resources]] on how to get Wikipedia dump (enwiki-latest...xml).
 
 ```bash
+export MINER_PATH=/path/to/wikipedia/miner
 bin/hadoop fs -mkdir input
 bin/hadoop fs -mkdir output
-bin/hadoop fs -put en-sent.bin input
-bin/hadoop fs -put languages.xml input
-bin/hadoop fs -put enwiki-latest-pages-articles.xml input
+bin/hadoop fs -put $MINER_PATH/en-sent.bin input
+bin/hadoop fs -put $MINER_PATH/languages.xml input
+bin/hadoop fs -put $MINER_PATH/pages-articles.xml input
 ```
 
 ### Start miner process
 
 ```bash
-bin/hadoop jar wikipedia-miner-hadoop.jar org.wikipedia.miner.extraction.DumpExtractor input/enwiki-latest-pages-articles.xml input/languages.xml en input/en-sent.bin output
+bin/hadoop jar $MINER_PATH/wikipedia-miner-hadoop.jar org.wikipedia.miner.extraction.DumpExtractor input/pages-articles.xml input/languages.xml en input/en-sent.bin output
 ```
 
 ### Obtain summaries
