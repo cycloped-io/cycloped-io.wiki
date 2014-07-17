@@ -37,7 +37,7 @@ rlp$ rake
   * [Parse categories](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#parse-using-stanford-parser)
   * [Merge parsing results](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#merge-parsing-results-with-category-names-in-csv)
   * [Detect heads of categories](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#fix-plurals-using-wiktionary-data-and-find-noun-heads)
-  * [Load parsed names and heads to ROD](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#load-data-to-rod)
+  * [Load parsed names and heads to ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#load-category-heads-to-rod)
 * Find semantic parents and remove cycles in the category graph
   * [Download and run OpenCyc](https://github.com/structureddynamics/wikipedia-umbel/wiki/Tools#opencyc)
   * [Find semantic parents](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#finding-semantic-parents)
@@ -62,8 +62,10 @@ rlp$ export STANFORD_PARSER_PATH=/path/to/parser
 rlp$ rake administrative:all
 rlp$ cd ../category-parsing
 category-parsing$ rake
+category-parsing$ cd ../rlp
+rlp$ rake load:heads
+rlp$ cd ../category-mapping
 # run Cyc server
-category-parsing$ cd ../category-mapping
 category-mapping$ rake semantic:parents semantic:cycles
 # semantic_cycles.csv contains detected cycles
 # create file resolve_cycles.csv with resolved cycles (consult category-mapping/data/resolve_cycles.csv)
