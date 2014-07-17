@@ -33,7 +33,7 @@ bin/hadoop jar $MINER_PATH/wikipedia-miner-hadoop.jar org.wikipedia.miner.extrac
 ### Obtain summaries
 
 ```bash
-bin/hadoop fs -get output/final
+bin/hadoop fs -get output/final $DATA_PATH
 ```
 
 [[resources]]
