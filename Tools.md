@@ -54,3 +54,8 @@ sudo apt-get install libdb6.0-dev
 ```
 
 Versions above and below 6.0 are OK, so try other versions if this particular one is not available in your system.
+
+## OpenCyc
+
+* Downoad server and extract - http://sourceforge.net/projects/opencyc/files/OpenCyc%204.0/
+* Ruby by `opencyc-4.0$ ./scripts/run-cyc.sh`
