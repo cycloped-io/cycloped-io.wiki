@@ -58,4 +58,4 @@ Versions above and below 6.0 are OK, so try other versions if this particular on
 ## OpenCyc
 
 * Downoad server and extract - http://sourceforge.net/projects/opencyc/files/OpenCyc%204.0/
-* Ruby by `opencyc-4.0$ ./scripts/run-cyc.sh`
+* Run by `opencyc-4.0$ ./scripts/run-cyc.sh`
