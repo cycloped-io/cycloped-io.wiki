@@ -59,3 +59,4 @@ Versions above and below 6.0 are OK, so try other versions if this particular on
 
 * Downoad server and extract - http://sourceforge.net/projects/opencyc/files/OpenCyc%204.0/
 * Run by `opencyc-4.0$ ./scripts/run-cyc.sh`
+* Issue `(enable-tcp-server :cyc-api 3601)` in the Cyc console - this will open the Cyc's API
