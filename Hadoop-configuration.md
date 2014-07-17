@@ -138,7 +138,7 @@ echo '<?xml version="1.0"?>
 
 Only on master (as hduser):
 ```bash
-/usr/localh/hadoop/bin/hadoop namenode -format
+/usr/local/hadoop/bin/hadoop namenode -format
 ```
 
 ### Server/slave config
