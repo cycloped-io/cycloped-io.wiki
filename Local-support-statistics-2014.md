@@ -78,6 +78,8 @@ Original mapping algorithm
 
 ## Unique Cyc terms
 
+### 1st edition of the algorithm
+
 | Cyc terms (unique)                       | Code  | count |
 |------------------------------------------|-------|------:|
 | Automatic mapping with successful disamb.| AD    | 3362  |
