@@ -40,11 +40,12 @@ rlp$ rake
   * [Load parsed names and heads to ROD](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#load-data-to-rod)
 * [Find semantic parents and resolve them](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#semantic-parents-and-cycle-resolution)
   * [Download and run OpenCyc](https://github.com/structureddynamics/wikipedia-umbel/wiki/Tools#opencyc)
-  * Find semantic parents
-  * Find semantic cycles
-  * Resolve cycles manually
-  * Delete cycles
-  * Load semantic parents to ROD
+  * [Find semantic parents](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#finding-semantic-parents)
+  * [Find semantic cycles](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#find-cycles-in-semantic-parents)
+  * [Resolve cycles manually](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#generate-description-about-cycles-in-markdown-format)
+  * [Delete cycles](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#remove-cycles-using-resolve_cyclescsv-data) and [check](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#check-if-cycles-still-exist) if do not exists for sure
+  * [Load semantic parents to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#load-semantic-parents-to-rod)
+  * [Load semantic children to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#load-semantic-children-to-rod)
 * Mapping
   * Compute local support (Cyc server needed)
   * Compute global support
