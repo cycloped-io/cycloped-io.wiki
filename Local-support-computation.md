@@ -1,7 +1,7 @@
 ## Overview
 
-Local support computation operate on the level of individual categories, i.e. each category is 
-mapped to zero, one or more Cyc terms buy taking into account only local features of the category.
+Local support computation operates on the level of individual categories, i.e. each category is 
+mapped to zero, one or more Cyc terms by taking into account only local features of the category.
 These features are:
 * immediate parent categories
 * immediate child categories
@@ -14,6 +14,8 @@ The mapping procedure is as follows:
 * the remaining terms are disambiguated using the match between local features of the category
   and the corresponding information in Cyc
 
+The category mapping is implemented in [category-mapping](/structureddynamics/wikipedia-umbel/tree/master/category-mapping) subproject, while the script implementing the local support is located in
+[utils/local_support.rb](/structureddynamics/wikipedia-umbel/blob/master/category-mapping/utils/local_support.rb).
 
 ## Name mapping
 
@@ -25,13 +27,25 @@ First of all the head of the name is converted to a singular form and then the m
 applied in sequence. Moreover, if these methods yield empty set of candidates, 
 the name is simplified gradually and then the methods are applied once again. 
 
+E.g. the name **Polish film directors from Warsaw** is simplified as follows:
+* Polish film directors from Warsaw
+* Polish film directors
+* film directors
+* directors
+
+Moreover, if the name includes two or more head nouns, the candidates produced for the nouns are
+combined and the most specific common generalization is given as the replacement for the multiple candidates.
+
 ## Candidate terms filtering
 
-The candidate Cyc terms are filtered in order to remove:
-* terms that are not Cyc's collections (turned off - anyway they will receive 0 support)
-* terms that are not mapped to nouns (turned off - not easy to establish which concepts correspond
-  to verbs)
-* terms that are generalizations of other candidate terms
+The candidate Cyc terms may be filtered based on the following features:
+* they are not Cyc's collections
+* they are not mapped to nouns 
+* they are generalizations of other candidate terms
+* they start with a lower case (these are predicates and namespaced concepts)
+* they are a `rewriteOf` some other candidate term
+* they end with `Fn` suffix, indicating they are functions
+* they are blacklisted (e.g. too general)
 
 Removal on non-collections is due to the fact, that the categories represent *types* of things, 
 which in Cyc (in most, but not all cases, e.g. colors and units of measure are kinds of "things"
@@ -47,9 +61,12 @@ description of the corresponding word. As a result we use a heuristic to detect 
 of a given term. By utilizing the `prettyString` predicate, we are able to tell apart verbs from 
 nouns.
 
-The last reduction stems from the fact, that there are cases that two related concepts, one being the
+The *most-specific* filtering stems from the fact, that there are 
+cases that two related concepts, one being the
 generalization of the other have the same corresponding name. In such cases we prefer to map to the
 more specific term, so the more general term is removed.
+
+The selection of filters is controlled when running the `utils/local_support.rb` script.
 
 ## Disambiguation
 
