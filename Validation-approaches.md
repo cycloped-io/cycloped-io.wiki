@@ -17,3 +17,4 @@ Resources
  * direct comparison of Wikipedia "definition" of the article with Cyc/Umbel definition of the type
  * super type (e.g. if the user selects Faraoh as not the type for Alexander the Great, then Person still should be recognized as the valid type)
  * actual permissive method is a little wrong: if something is a Person and algorithm selects Pharaoh - it is counted as true positive. Actually it can not be stated. So if genls(validation_type, algorithm_type) then it is TP.
+ * there is problem with fictional characters. Definitions indicate for example `Monk`, `Robot`, `Warrior`, that are disjoint with fictional characters. It should be somehow resolved in disjoint checking or annotators should be advised.
