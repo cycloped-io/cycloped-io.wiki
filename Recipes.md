@@ -59,7 +59,7 @@ tl;dr
 rlp$ export RLP_DATA_PATH=/path/to/data
 rlp$ export RLP_DB_PATH=/path/to/db
 rlp$ export STANFORD_PARSER_PATH=/path/to/parser
-rlp$ export CYC_HOST=host_to_cyc
+rlp$ export CYC_HOST=cyc_host # localhost by default
 rlp$ rake administrative:all
 rlp$ cd ../category-parsing
 category-parsing$ rake
