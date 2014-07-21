@@ -1,6 +1,8 @@
-Blacklisted categories: 166227
-Stubs: 15209
-Orphaned concepts: 222224
+* Blacklisted categories: 166227
+* Stubs: 15209
+* Orphaned concepts: 222224
+
+
 Including:
 
 | Type   | count  |
