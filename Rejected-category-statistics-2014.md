@@ -2,11 +2,15 @@ Blacklisted categories: 166227
 Stubs: 15209
 Orphaned concepts: 222224
 Including:
+
+| Type   | count  |
+|--------|-------:|
 | disamb | 198619 |
 | list | 18021 |
 | redir | 1140 |
 | index | 1955 |
 | data | 139 |
+
 Samples:
  * [June 3](http://en.wikipedia.org/wiki/June_3)
  * [Geochemistry](http://en.wikipedia.org/wiki/Geochemistry)
