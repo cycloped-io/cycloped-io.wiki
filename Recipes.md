@@ -47,9 +47,9 @@ rlp$ rake
   1. [Load semantic parents to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#load-semantic-parents-to-rod)
   1. [Load semantic children to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#load-semantic-children-to-rod)
 1. Mapping
-  1. Compute local support (Cyc server needed)
-  1. Compute global support
-  1. Export mapping
+  1. [Compute local support](https://github.com/structureddynamics/wikipedia-umbel/tree/master/category-mapping#compute-local-support) (Cyc server needed)
+  1. [Compute global support](https://github.com/structureddynamics/wikipedia-umbel/tree/master/category-mapping#compute-global-support)
+  1. [Export mapping](https://github.com/structureddynamics/wikipedia-umbel/tree/master/category-mapping#export-results-of-mapping)
 
 tl;dr 
 
@@ -71,6 +71,7 @@ category-mapping$ rake semantic:parents semantic:cycles
 # semantic_cycles.csv contains detected cycles
 # create file resolve_cycles.csv with resolved cycles (consult category-mapping/data/resolve_cycles.csv)
 category-mapping$ rake semantic:delete semantic:check semantic:load semantic:children
+category-mapping$ rake mapping:all
 ```
 
 [Script dependency diagram](http://equationmap.com/#ejhMWpoBA1)
