@@ -27,29 +27,29 @@ rlp$ rake
 
 ## Category mapping
 
-* [Find categories with administrative template](/structureddynamics/wikipedia-umbel/tree/master/rlp#finding-categories-with-administrative-templates)
-* [Mark administrative categories in ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#marking-administrative-categories-in-rod)
-* [Export administrative and stub categories to CSV](/structureddynamics/wikipedia-umbel/tree/master/rlp#export-administrative-categories)
-* Category parsing
-  * [Install Stanford English parser](/structureddynamics/wikipedia-umbel/wiki/tools#stanford-parser)
-  * [Category name cleaning](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#remove-commas-and-brackets-for-better-parsing)
-  * [Create sentences from category names](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#prepare-data-for-stanford-parser-by-adding-suffix-are-good-to-category-names)
-  * [Parse categories](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#parse-using-stanford-parser)
-  * [Merge parsing results](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#merge-parsing-results-with-category-names-in-csv)
-  * [Detect heads of categories](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#fix-plurals-using-wiktionary-data-and-find-noun-heads)
-  * [Load parsed names and heads to ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#load-category-heads-to-rod)
-* Find semantic parents and remove cycles in the category graph
-  * [Download and run OpenCyc](https://github.com/structureddynamics/wikipedia-umbel/wiki/Tools#opencyc)
-  * [Find semantic parents](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#finding-semantic-parents)
-  * [Find semantic cycles](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#find-cycles-in-semantic-parents)
-  * [Resolve cycles manually](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#generate-description-about-cycles-in-markdown-format)
-  * [Delete cycles](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#remove-cycles-using-resolve_cyclescsv-data) and [check](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#check-if-cycles-still-exist) if do not exists for sure
-  * [Load semantic parents to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#load-semantic-parents-to-rod)
-  * [Load semantic children to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#load-semantic-children-to-rod)
-* Mapping
-  * Compute local support (Cyc server needed)
-  * Compute global support
-  * Export mapping
+1. [Find categories with administrative template](/structureddynamics/wikipedia-umbel/tree/master/rlp#finding-categories-with-administrative-templates)
+1. [Mark administrative categories in ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#marking-administrative-categories-in-rod)
+1. [Export administrative and stub categories to CSV](/structureddynamics/wikipedia-umbel/tree/master/rlp#export-administrative-categories)
+1. Category parsing
+  1. [Install Stanford English parser](/structureddynamics/wikipedia-umbel/wiki/tools#stanford-parser)
+  1. [Category name cleaning](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#remove-commas-and-brackets-for-better-parsing)
+  1. [Create sentences from category names](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#prepare-data-for-stanford-parser-by-adding-suffix-are-good-to-category-names)
+  1. [Parse categories](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#parse-using-stanford-parser)
+  1. [Merge parsing results](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#merge-parsing-results-with-category-names-in-csv)
+  1. [Detect heads of categories](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#fix-plurals-using-wiktionary-data-and-find-noun-heads)
+  1. [Load parsed names and heads to ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#load-category-heads-to-rod)
+1. Find semantic parents and remove cycles in the category graph
+  1. [Download and run OpenCyc](https://github.com/structureddynamics/wikipedia-umbel/wiki/Tools#opencyc)
+  1. [Find semantic parents](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#finding-semantic-parents)
+  1. [Find semantic cycles](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#find-cycles-in-semantic-parents)
+  1. [Resolve cycles manually](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#generate-description-about-cycles-in-markdown-format)
+  1. [Delete cycles](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#remove-cycles-using-resolve_cyclescsv-data) and [check](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#check-if-cycles-still-exist) if do not exists for sure
+  1. [Load semantic parents to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#load-semantic-parents-to-rod)
+  1. [Load semantic children to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#load-semantic-children-to-rod)
+1. Mapping
+  1. Compute local support (Cyc server needed)
+  1. Compute global support
+  1. Export mapping
 
 tl;dr 
 
@@ -76,16 +76,16 @@ category-mapping$ rake semantic:delete semantic:check semantic:load semantic:chi
 
 ## Type assignment
 
-* Select source or sources of types
-* Assign types to articles
-* Compute type partitions (Cyc server needed)
-* Select partition or type best matching the article
+1. Select source or sources of types
+1. Assign types to articles
+1. Compute type partitions (Cyc server needed)
+1. Select partition or type best matching the article
 
 ## Validation of results
 
-* Select validation dataset
-* (optional) Map reference types to Cyc terms
-* Filter type assignments for the articles in the validation dataset
-* (optional) Merge several type assignment sources
-* (optional) Resolve type assignment conflicts
-* Compute precision and recall on the dataset
+1. Select validation dataset
+1. (optional) Map reference types to Cyc terms
+1. Filter type assignments for the articles in the validation dataset
+1. (optional) Merge several type assignment sources
+1. (optional) Resolve type assignment conflicts
+1. Compute precision and recall on the dataset
