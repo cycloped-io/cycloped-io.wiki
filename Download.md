@@ -64,6 +64,13 @@ The automatic mapping between Wikipedia categories and Cyc concepts:
 
 * [local support results](/structureddynamics/wikipedia-umbel/blob/master/category-mapping/data/automatic_mapping/local_support.csv) - results of the mapping with local heuristic applied
 
+### Classification
+
+#### DBpedia
+
+* [dbpedia_instances_heuristic_to_cyc.csv.tgz](http://klon.wzks.uj.edu.pl/wiki-types/dbpedia_instances_heuristic_to_cyc.csv.tgz)
+* [dbpedia_instances_to_cyc.csv.tgz](http://klon.wzks.uj.edu.pl/wiki-types/dbpedia_instances_to_cyc.csv.tgz)
+
 ### Extraction
 
 #### SQL extraction results
