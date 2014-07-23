@@ -133,6 +133,12 @@ only consumes the second file)
 
 * [statistics of names in parentheses in Wikipedia articles](/structureddynamics/wikipedia-umbel/blob/master/article-mapping/data/parentheses_in_articles.csv)
 
+#### Special pages
+
+* [lists](https://github.com/structureddynamics/wikipedia-umbel/blob/master/rlp/data/special_pages/list_pages.csv)
+* [disambiguation pages](https://github.com/structureddynamics/wikipedia-umbel/blob/master/rlp/data/special_pages/disambiguation_pages.csv)
+* [indexes, outlines, glossaries and data pages](https://github.com/structureddynamics/wikipedia-umbel/blob/master/rlp/data/special_pages/indexes_outlines_glossaries_data.csv)
+
 ### Cyc terms
 
 #### Suffixes after dashes in Cyc terms
