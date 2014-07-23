@@ -183,6 +183,28 @@ However there is a lot of examples, that indicate meaningless word, e.g. _name_,
 
 Also we used `conj_and` and `conj_or` dependencies to extract more than one definition.
 
+### Example
+
+Dependencies from Stanford Parser for sentence "Machaeridians are a group of armoured, segmented annelid worms, known from the Early Ordovician (Late Tremadoc) to Carboniferous.":
+
+* **nsubj(_group-4_, Machaeridians-1)**
+* **cop(_group-4_, are-2)**
+* det(group-4, a-3)
+* **root(ROOT-0, _group-4_)**
+* amod(worms-10, armoured-6)
+* amod(worms-10, segmented-8)
+* amod(worms-10, annelid-9)
+* **prep_of(group-4, _worms_-10)**
+* vmod(group-4, known-12)
+* det(Ordovician-16, the-14)
+* nn(Ordovician-16, Early-15)
+* prep_from(known-12, Ordovician-16)
+* nn(Tremadoc-19, Late-18)
+* appos(Ordovician-16, Tremadoc-19)
+* prep_to(known-12, Carboniferous-22)
+
+Bold relations indicate definition: _group_. However this word is on the list below and connects with preposition _of_. Algorithm follows `prep_of` relation and discovers real genus proximum: _worms_.
+
 ### Nominal words connected with prepositions
 
 Nominal words, that connects with prepositions were manually examined.
