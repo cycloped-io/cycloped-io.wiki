@@ -10,7 +10,7 @@ This approach was abandoned because of weak results.
 
 Advantages:
 * do not use string matching to generate mapping candidates, e.g. category _Deaths_ maps to `Person`
-  * top X collection can be used as additional candidates to main mapping method (local support)
+  * top X collections can be used as additional candidates to main mapping method (local support)
 
 Identified problems:
 * small number of Cyc individuals
