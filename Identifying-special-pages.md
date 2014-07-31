@@ -6,7 +6,7 @@ On the other hand lists and disambiguation pages are an important source of clas
 Task: [Identify Wikipedia list pages](https://github.com/structureddynamics/wikipedia-umbel/issues/46)
 
 We mark articles as lists when:
-* they belong to categories with a name matching `(^L|\bl)ists\b` 
+* <strike>they belong to categories with a name matching `(^L|\bl)ists\b`</strike> - it gives a lot of false positives out of about 30k articles
 * their name matches `(^L|\bl)ist of\b`
 
 ### Results
@@ -15,7 +15,7 @@ We mark articles as lists when:
 rlp$ ruby utils/special_pages/identify_lists.rb -o list_pages.csv
 ```
 
-**116199** articles are identified as [lists](https://github.com/structureddynamics/wikipedia-umbel/blob/master/rlp/data/special_pages/list_pages.csv).
+**82681** articles are identified as [lists](https://github.com/structureddynamics/wikipedia-umbel/blob/master/rlp/data/special_pages/list_pages.csv).
 
 ### Problems
 
