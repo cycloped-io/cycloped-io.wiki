@@ -4,7 +4,7 @@ Ideas and things to do with the article for [Special issue on Knowledge Graphs](
 2. Classification papers
    * *Learning multilingual named entity recognition from Wikipedia.* Nothman et al. (and other papers by Nothman)
    * Some recent YAGO paper
-   * *Linked Hypernyms: Enriching Dbpedia with Targeted Hypernym Discovery* JWS preprint
+   * *Linked Hypernyms (LHD): Enriching Dbpedia with Targeted Hypernym Discovery* JWS preprint
    * paper by Paulheim about DBpedia classification
    * some recent paper about Tipole
    * some paper about Babelnet
