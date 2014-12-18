@@ -13,3 +13,6 @@ Ideas and things to do with the article for [Special issue on Knowledge Graphs](
 3. Ontology mapping approaches
    * *Ontology matching: state of the art and future challenges*, Shvaiko, Euzenat
    * *New ways of mapping Knowledge Organization Systems*, Kempf, Ritze, ...
+4. Immediate TODOs:
+   * big picture of coverage, blank areas
+   * making the system work within JVM
