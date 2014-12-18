@@ -7,6 +7,7 @@ Ideas and things to do with the article for [Special issue on Knowledge Graphs](
    * *Linked Hypernyms: Enriching Dbpedia with Targeted Hypernym Discovery* JWS preprint
    * paper by Paulheim about DBpedia classification
    * some recent paper about Tipole
+   * some paper about Babelnet
 3. Ontology mapping approaches
    * *Ontology matching: state of the art and future challenges*, Shvaiko, Euzenat
    * *New ways of mapping Knowledge Organization Systems*, Kempf, Ritze, ...
