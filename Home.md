@@ -12,7 +12,7 @@
   * [[validation approaches]]
   * [[papers]]
   * [[publication]]
-  * [[Special-Issue-on-Knowledge-Graphs]]
+  * [[special issue on knowledge graphs]]
 * Documentation
   * [[Wikipedia categories]]
   * [[Wikipedia articles]]
