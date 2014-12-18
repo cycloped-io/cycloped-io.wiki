@@ -8,6 +8,8 @@ Ideas and things to do with the article for [Special issue on Knowledge Graphs](
    * paper by Paulheim about DBpedia classification
    * some recent paper about Tipole
    * some paper about Babelnet
+   * WibiTaxonomy
+   * paper about Wikidata
 3. Ontology mapping approaches
    * *Ontology matching: state of the art and future challenges*, Shvaiko, Euzenat
    * *New ways of mapping Knowledge Organization Systems*, Kempf, Ritze, ...
