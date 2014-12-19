@@ -10,9 +10,16 @@ Ideas and things to do with the article for [Special issue on Knowledge Graphs](
    * some paper about Babelnet
    * WibiTaxonomy
    * paper about Wikidata
-3. Ontology mapping approaches
+3. AIKBs
+   * BaseKB
+   * DBpedia
+   * Wikidata
+   * Freebase
+   * YAGO
+   * Babelnet
+4. Ontology mapping approaches
    * *Ontology matching: state of the art and future challenges*, Shvaiko, Euzenat
    * *New ways of mapping Knowledge Organization Systems*, Kempf, Ritze, ...
-4. Immediate TODOs:
+5. Immediate TODOs:
    * big picture of coverage, blank areas
    * making the system work within JVM
