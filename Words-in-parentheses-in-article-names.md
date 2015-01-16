@@ -1,8 +1,8 @@
 [Full statistics]()
 
-| word(s) | count |              
-|---------|------:|
-| **number of regular articles with parentheses** | **467960** |
+| word(s) | count | percent of total (excl. special) |             
+|---------|------:|--------:|
+| **number of regular articles with parentheses** | **467960** | 11.5% |
 | album | 16467 |
 | film | 14138 |
 | song | 8155 |
