@@ -1,3 +1,3 @@
-h2. Coverage
+## Coverage
 
 [[Special pages stats|Special-Wikipedia-pages-2014]]
