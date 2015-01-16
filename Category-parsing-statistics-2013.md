@@ -8,7 +8,7 @@
  * by : 67 246
  * in : 33 9905
  * of : 170 827
- * starting with a digit : 166 795
+ * starting with digits : 166 795
 
 
 # Results for non-administrative categories
