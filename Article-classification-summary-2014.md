@@ -10,5 +10,5 @@ The results given on this page exclude special pages.
 | category mapping | gs | | |
 | compound categories | cp | | | 
 | DBpedia infoboxes | db | | |
-| direct mapping | di | | |
+| direct mapping | di | 15390 | 0.4 |
 | first sentence | fs | | |
