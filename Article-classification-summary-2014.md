@@ -4,6 +4,9 @@
 
 The results given on this page exclude special pages.
 
+So far they are taken from more or less 'random' results from our development server, so should be rather 
+treated as estimations.
+
 | Method | Code | Classified articles | Percentage |
 |--------|------|--------------------:|-----------:|
 | **Total pages** | | 4085603 | 100.0% |
