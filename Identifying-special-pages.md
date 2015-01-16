@@ -32,7 +32,7 @@ http://ceur-ws.org/Vol-1064/Paulheim_Extending_DBpedia.pdf claims to find 586k l
 * _Moscow_ is in category _Incomplete lists from July 2010_ (this was fixed in the current
   Wikipedia)
 
-So far we mark all of them as lists. However some disambiguation pages are marked as lists, so the next set should have higher priority.
+<strike>So far we mark all of them as lists. However some disambiguation pages are marked as lists, so the next set should have higher priority.</strike>
 
 ## Disambiguation pages
 
