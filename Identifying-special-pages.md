@@ -1,5 +1,5 @@
 We identify special pages, e.g. lists, disambiguation pages, that are excluded from the classification.
-On the other hand lists and disambiguation pages are an important source of classification information.
+On the other hand the excluded pages are an important source of classification information.
 
 ## Lists
 
