@@ -14,4 +14,4 @@ treated as estimations.
 | compound categories | cp | 3251304 | 79.6% | 
 | DBpedia infoboxes | db |  | |
 | direct mapping | di | 15390 | 0.4% |
-| first sentence | fs | | |
+| first sentence | fs | 2932695 | 71.8% |
