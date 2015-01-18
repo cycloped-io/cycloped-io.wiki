@@ -15,3 +15,4 @@ treated as estimations.
 | DBpedia infoboxes | db | 3030145 | 74.2% |
 | direct mapping | di | 15390 | 0.4% |
 | first sentence | fs | 2932695 | 71.8% |
+| **accumulative** | | 3930338 | 96.2% |
