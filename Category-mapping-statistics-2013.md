@@ -22,7 +22,7 @@ Article coverage (number of articles that will receive at least one type based o
 | all                   | 3654219  |     83.7% | 87.4% |
 
 
-Precision/recall of mapping
+Precision/recall of mapping validated against manual mapping (SD+A.Pohl)
 
 | disambiguation method    | precision | recall | f-measure |
 |--------------------------|----------:|-------:|----------:|
