@@ -18,6 +18,7 @@ Ideas and things to do with the article for [Special issue on Knowledge Graphs](
    * YAGO
    * Babelnet
    * Menta (!)
+   * AirPedia
 4. Ontology mapping approaches
    * *Ontology matching: state of the art and future challenges*, Shvaiko, Euzenat
    * *New ways of mapping Knowledge Organization Systems*, Kempf, Ritze, ...
