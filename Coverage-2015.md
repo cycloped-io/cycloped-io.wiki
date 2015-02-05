@@ -12,7 +12,7 @@ treated as estimations.
 | **Total pages** | | 4085603 | 100.0% |
 | category mapping  | lh | 3404935  | 83.4%  |
 | compound categories (from categories) | cc | 2010611 | 49.2% | 
-| compound categories (from DBpedia) | cd | 1806544 | 44.2 | 
+| compound categories (from DBpedia) | cd | 1806544 | 44.2% | 
 | DBpedia infoboxes | db | 3030145 | 74.2% |
 | direct mapping | di |  |  |
 | first sentence | fs |  |  |
