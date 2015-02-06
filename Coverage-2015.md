@@ -14,7 +14,7 @@ treated as estimations.
 | category mapping  | lh | 3424401  | 83.8%  |
 | compound categories (from categories) | cc | 2010611 | 49.2% | 
 | compound categories (from DBpedia) | cd | 1806544 | 44.2% | 
-| DBpedia infoboxes | db | 3030145 | 74.2% |
+| DBpedia infoboxes | db | 3017632 | 73.9% |
 | direct mapping | di | 42666 | 1.0% |
 | - collections  |    | 19085 |      |
 | - individuals  |    | 26602 |      |
