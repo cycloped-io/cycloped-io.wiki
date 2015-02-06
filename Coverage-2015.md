@@ -15,6 +15,6 @@ treated as estimations.
 | compound categories (from categories) | cc | 2010611 | 49.2% | 
 | compound categories (from DBpedia) | cd | 1806544 | 44.2% | 
 | DBpedia infoboxes | db | 3030145 | 74.2% |
-| direct mapping | di | 42666 | 10.4% |
+| direct mapping | di | 42666 | 1.0% |
 | first sentence | fs | 2268581 | 55.5% |
 | **accumulative** | |  |  |
