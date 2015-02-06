@@ -19,4 +19,4 @@ treated as estimations.
 | - collections  |    | 19085 |      |
 | - individuals  |    | 26602 |      |
 | first sentence | fs | 2268581 | 55.5% |
-| **accumulative** | |  |  |
+| **accumulative** | | 3933154 | 96.3% |
