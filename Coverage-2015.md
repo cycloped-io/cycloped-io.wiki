@@ -1,6 +1,7 @@
 ## Coverage
 
-[[Special pages stats|Special-Wikipedia-pages-2014]]
+* [[Special pages stats|Special-Wikipedia-pages-2014]] 
+* [[Previous results | Article classification summary 2014]]
 
 The results given on this page exclude special pages.
 
