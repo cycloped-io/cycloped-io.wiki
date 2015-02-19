@@ -6,7 +6,7 @@ Ideas and things to do with the article for [Special issue on Knowledge Graphs](
    * Some recent YAGO paper
    * *Linked Hypernyms (LHD): Enriching Dbpedia with Targeted Hypernym Discovery* JWS preprint
    * paper by Paulheim about DBpedia classification
-   * some recent paper about Tipole
+   * some recent paper about Tipalo
    * some paper about Babelnet
    * WibiTaxonomy
    * paper about Wikidata
@@ -20,6 +20,7 @@ Ideas and things to do with the article for [Special issue on Knowledge Graphs](
    * Menta (!)
    * AirPedia
    * Linked Hypernyms
+   * Tipalo
 4. Ontology mapping approaches
    * *Ontology matching: state of the art and future challenges*, Shvaiko, Euzenat
    * *New ways of mapping Knowledge Organization Systems*, Kempf, Ritze, ...
