@@ -17,8 +17,10 @@ tl;dr
 ```bash
 rlp$ export RLP_DATA_PATH=/path/to/data
 rlp$ export RLP_DB_PATH=/path/to/db
+rlp$ bundle
 rlp$ rake download
 rlp$ cd ../sql-parser
+sql-parser$ bundle
 sql-parser$ rake compile
 sql-parser$ rake
 sql-parser$ cd ../rlp
