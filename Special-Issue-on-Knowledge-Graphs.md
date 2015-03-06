@@ -27,3 +27,5 @@ Ideas and things to do with the article for [Special issue on Knowledge Graphs](
 5. Immediate TODOs:
    * big picture of coverage, blank areas
    * making the system work within JVM
+6. Ground-level
+   * [[ground-level]]
