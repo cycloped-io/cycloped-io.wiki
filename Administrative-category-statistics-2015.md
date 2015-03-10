@@ -11,8 +11,9 @@ Including:
 | redir | 1179 |
 | index | 2131 |
 | data | 139 |
+| **Total ** | 228820 |
 
-Samples: 
+Orphan samples: 
  * [Syntactic category](http://en.wikipedia.org/wiki/Syntactic_category)
  * [Article Seven of the United States Constitution](http://en.wikipedia.org/wiki/Article_Seven_of_the_United_States_Constitution)
  * [Eccentric exercise](http://en.wikipedia.org/wiki/Eccentric_exercise)
