@@ -33,7 +33,7 @@ rlp$ rake
 1. [Mark administrative categories in ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#marking-administrative-categories-in-rod)
 1. [Export administrative and stub categories to CSV](/structureddynamics/wikipedia-umbel/tree/master/rlp#export-administrative-categories)
 1. Category parsing
-  1. [Install Stanford English parser](/structureddynamics/wikipedia-umbel/wiki/tools#stanford-parser)
+  1. [Install Stanford English parser and models](/structureddynamics/wikipedia-umbel/wiki/tools#stanford-parser)
   1. [Category name cleaning](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#remove-commas-and-brackets-for-better-parsing)
   1. [Create sentences from category names](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#prepare-data-for-stanford-parser-by-adding-suffix-are-good-to-category-names)
   1. [Parse categories](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#parse-using-stanford-parser)
@@ -62,7 +62,7 @@ tl;dr
 rlp$ export RLP_DATA_PATH=/path/to/data
 rlp$ export RLP_DB_PATH=/path/to/db
 rlp$ export STANFORD_PARSER_PATH=/path/to/parser
-rlp$ export STANFORD_MODELS_PATH=/path/to/models
+rlp$ export STANFORD_MODELS_PATH=/path/to/models.jar
 rlp$ export JAVA_HOME=/path/to/java
 rlp$ export CYC_HOST=cyc_host # localhost by default
 rlp$ rake administrative:all
