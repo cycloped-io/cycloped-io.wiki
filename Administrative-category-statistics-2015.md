@@ -11,7 +11,7 @@ Including:
 | redir | 1179 |
 | index | 2131 |
 | data | 139 |
-| **Total ** | 228820 |
+| **Total** | 228820 |
 
 Orphan samples: 
  * [Syntactic category](http://en.wikipedia.org/wiki/Syntactic_category)
