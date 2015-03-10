@@ -8,7 +8,8 @@ As an input Wikipedia Miner requires [Wikipedia Dump](Resources#wikipedia-dumps)
 
 ## Stanford Parser
 
-* Stanford Parser - http://nlp.stanford.edu/software/lex-parser.shtml
+* Stanford Parser - http://nlp.stanford.edu/software/nndep.shtml (latest) or http://nlp.stanford.edu/software/lex-parser.shtml
+* Stanford models - http://search.maven.org/#browse|11864822
 * Penn Treebank II Tags - http://bulba.sdsu.edu/jeanette/thesis/PennTags.html
 * Stanford typed dependencies manual - http://nlp.stanford.edu/software/dependencies_manual.pdf, http://www.surdeanu.info/mihai/teaching/ista555-fall13/readings/PennTreebankConstituents.html
 
