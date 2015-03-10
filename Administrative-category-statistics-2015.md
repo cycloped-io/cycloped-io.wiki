@@ -3,6 +3,9 @@
 * Orphaned concepts: 231200
 
 Including: 
+
+| Type   | Count  |
+|--------|-------:|
 | disamb | 207000 |
 | list | 18371 |
 | redir | 1179 |
