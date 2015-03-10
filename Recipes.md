@@ -56,11 +56,13 @@ rlp$ rake
 tl;dr 
 
 * install Stanford Parser
+* download Stanford models
 
 ```bash
 rlp$ export RLP_DATA_PATH=/path/to/data
 rlp$ export RLP_DB_PATH=/path/to/db
 rlp$ export STANFORD_PARSER_PATH=/path/to/parser
+rlp$ export STANFORD_MODELS_PATH=/path/to/models
 rlp$ export JAVA_HOME=/path/to/java
 rlp$ export CYC_HOST=cyc_host # localhost by default
 rlp$ rake administrative:all
