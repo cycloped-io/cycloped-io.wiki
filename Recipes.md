@@ -61,10 +61,13 @@ rlp$ export CYC_HOST=cyc_host # localhost by default
 rlp$ export PROCESS_COUNT=3 # 5 by default
 rlp$ rake administrative:all
 rlp$ cd ../category-parsing
+category-parsing$ bundle
 category-parsing$ rake
 category-parsing$ cd ../rlp
 rlp$ rake load:heads
 # run Cyc server
+rlp$ cd ../category-mapping
+category-mapping$ bundle
 category-mapping$ rake mapping:local
 ```
 
@@ -80,7 +83,17 @@ TODO
 
 ## Direct article mapping
 
-TODO
+tl;dr
+
+```bash
+rlp$ export RLP_DATA_PATH=/path/to/data
+rlp$ export RLP_DB_PATH=/path/to/db
+rlp$ export CYC_HOST=cyc_host # localhost by default
+rlp$ export PROCESS_COUNT=3 # 5 by default
+rlp$ cd ../article-mapping
+article-mapping$ bundle
+article-mapping$ rake mapping:articles
+```
 
 ## First sentence
 
