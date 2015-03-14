@@ -65,18 +65,14 @@ rlp$ export STANFORD_PARSER_PATH=/path/to/parser
 rlp$ export STANFORD_MODELS_PATH=/path/to/models.jar
 rlp$ export JAVA_HOME=/path/to/java
 rlp$ export CYC_HOST=cyc_host # localhost by default
+rlp$ export PROCESS_COUNT=3 # 5 by default
 rlp$ rake administrative:all
 rlp$ cd ../category-parsing
 category-parsing$ rake
 category-parsing$ cd ../rlp
 rlp$ rake load:heads
-rlp$ cd ../category-mapping
 # run Cyc server
-category-mapping$ rake semantic:parents semantic:cycles
-# semantic_cycles.csv contains detected cycles
-# create file resolve_cycles.csv with resolved cycles (consult category-mapping/data/resolve_cycles.csv)
-category-mapping$ rake semantic:delete semantic:check semantic:load semantic:children
-category-mapping$ rake mapping:all
+category-mapping$ rake mapping:local
 ```
 
 [Script dependency diagram](http://equationmap.com/#ejhMWpoBA1)
