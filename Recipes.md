@@ -42,7 +42,7 @@ rlp$ rake
   1. [Load parsed names and heads to ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#load-category-heads-to-rod)
 1. Mapping
   1. [Compute local support](https://github.com/structureddynamics/wikipedia-umbel/tree/master/category-mapping#compute-local-support) (Cyc server needed)
-  1. Classify using local heuristic
+  1. Disambiguate using local heuristic
   1. [Export mapping](https://github.com/structureddynamics/wikipedia-umbel/tree/master/category-mapping#export-results-of-mapping)
   1. Assign types to articles
 
