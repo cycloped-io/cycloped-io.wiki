@@ -40,18 +40,11 @@ rlp$ rake
   1. [Merge parsing results](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#merge-parsing-results-with-category-names-in-csv)
   1. [Detect heads of categories](/structureddynamics/wikipedia-umbel/blob/master/category-parsing/README.md#fix-plurals-using-wiktionary-data-and-find-noun-heads)
   1. [Load parsed names and heads to ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#load-category-heads-to-rod)
-1. Find semantic parents and remove cycles in the category graph
-  1. [Download and run OpenCyc](https://github.com/structureddynamics/wikipedia-umbel/wiki/Tools#opencyc)
-  1. [Find semantic parents](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#finding-semantic-parents)
-  1. [Find semantic cycles](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#find-cycles-in-semantic-parents)
-  1. [Resolve cycles manually](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#generate-description-about-cycles-in-markdown-format)
-  1. [Delete cycles](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#remove-cycles-using-resolve_cyclescsv-data) and [check](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#check-if-cycles-still-exist) if do not exists for sure
-  1. [Load semantic parents to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#load-semantic-parents-to-rod)
-  1. [Load semantic children to ROD](https://github.com/structureddynamics/wikipedia-umbel/blob/master/category-mapping/Readme.md#load-semantic-children-to-rod)
 1. Mapping
   1. [Compute local support](https://github.com/structureddynamics/wikipedia-umbel/tree/master/category-mapping#compute-local-support) (Cyc server needed)
-  1. [Compute global support](https://github.com/structureddynamics/wikipedia-umbel/tree/master/category-mapping#compute-global-support)
+  1. Classify using local heuristic
   1. [Export mapping](https://github.com/structureddynamics/wikipedia-umbel/tree/master/category-mapping#export-results-of-mapping)
+  1. Assign types to articles
 
 tl;dr 
 
@@ -76,6 +69,26 @@ category-mapping$ rake mapping:local
 ```
 
 [Script dependency diagram](http://equationmap.com/#ejhMWpoBA1)
+
+## Category name patterns
+
+TODO
+
+## DBpedia mapping
+
+TODO
+
+## Direct article mapping
+
+TODO
+
+## First sentence
+
+TODO
+
+## List of mapping
+
+TODO
 
 ## Type assignment
 
