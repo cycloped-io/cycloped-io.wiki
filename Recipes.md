@@ -68,7 +68,7 @@ rlp$ rake load:heads
 # run Cyc server
 rlp$ cd ../category-mapping
 category-mapping$ bundle
-category-mapping$ rake mapping:local
+category-mapping$ rake mapping:local mapping:extend mapping:stats
 ```
 
 [Script dependency diagram](http://equationmap.com/#ejhMWpoBA1)
