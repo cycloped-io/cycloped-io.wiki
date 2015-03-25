@@ -55,6 +55,7 @@
 | highest probability sum                | 96.8      | 90.7       | 93.7        | 88.6       |
 | most frequent and then the highest probability sum | 97.1      | 91.4       | 94.2        | 89.4       |
 | lowest probability multiplication                | 95.9      | 77.2       | 85.5        | 75.6       |
+| lowest probability multiplication error | 96.8      | 90.5       | 93.6        | 88.4       |
 
 # Results of merged methods against test sets
 
