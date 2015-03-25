@@ -8,7 +8,7 @@
 | di                        | 93.6      | 98.8       | 96.1        | **92.5**       |
 | fs                        | 94.8      | 98.9       | 96.8        | 93.8       |
 | lh                        | 93.3      | 95.2       | 94.3        | 89.5       |
-| all_merged                |
+| all_merged                | 96.8      | 93.3       | 95.0        | **90.8**       |
 
 ## The highest probability sum
 
@@ -20,7 +20,7 @@
 | di                        | 93.7      | 98.4       | 96.0        | 92.3       |
 | fs                        | 95.2      | 98.9       | 97.1        | **94.3**       |
 | lh                        | 95.4      | 91.7       | 93.5        | **88.5**       |
-| all_merged                |
+| all_merged                | 96.8      | 90.7       | 93.7        | 88.6       |
 
 ## The most frequent and then the highest probability sum
 
