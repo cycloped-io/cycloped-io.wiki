@@ -1,5 +1,3 @@
-Order: cc cd db di fs lh
-
 ## The most frequent
 
 |                           | Precision | Recall     | F1          | Accuracy   |
