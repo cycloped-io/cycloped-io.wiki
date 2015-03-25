@@ -32,7 +32,7 @@
 | di                        | 93.7      | 98.4       | 96.0        | 92.3       |
 | fs                        | 95.1      | 98.8       | 96.9        | 94.0       |
 | lh                        | 95.0      | 91.6       | 93.3        | 88.0       |
-| all_merged                |
+| all_merged                | 97.1      | 91.4       | 94.2        | 89.4       |
 
 ## The lowest probability multiplication
 
