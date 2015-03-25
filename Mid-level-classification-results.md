@@ -53,5 +53,18 @@
 | ------------------------- | --------- | ---------- | ----------- | ---------- |
 | most frequent                | 96.8      | 93.3       | 95.0        | **90.8**       |
 | highest probability sum                | 96.8      | 90.7       | 93.7        | 88.6       |
-| most frequent and then the highest probability sum                | 97.1      | 91.4       | 94.2        | 89.4       |
+| most frequent and then the highest probability sum | 97.1      | 91.4       | 94.2        | 89.4       |
 | lowest probability multiplication                | 95.9      | 77.2       | 85.5        | 75.6       |
+
+# Results of merged methods against test sets
+
+## The most frequent
+
+|                           | Precision | Recall     | F1          | Accuracy   |
+| ------------------------- | --------- | ---------- | ----------- | ---------- |
+| cc                        | 97.8      | 98.0       | 97.9        | **96.2**       |
+| cd                        | 97.7      | 96.1       | 96.9        | **94.2**       |
+| db                        | 97.8      | 92.5       | 95.1        | 90.8       |
+| di                        | 96.0      | 90.0       | 92.9        | 87.2       |
+| fs                        | 96.5      | 93.3       | 94.9        | 90.5       |
+| lh                        
