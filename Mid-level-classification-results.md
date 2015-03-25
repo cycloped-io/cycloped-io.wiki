@@ -1,3 +1,5 @@
+# Results of methods against its gold sets
+
 ## The most frequent
 
 |                           | Precision | Recall     | F1          | Accuracy   |
@@ -8,7 +10,6 @@
 | di                        | 93.6      | 98.8       | 96.1        | **92.5**       |
 | fs                        | 94.8      | 98.9       | 96.8        | 93.8       |
 | lh                        | 93.3      | 95.2       | 94.3        | 89.5       |
-| all_merged                | 96.8      | 93.3       | 95.0        | **90.8**       |
 
 ## The highest probability sum
 
@@ -20,7 +21,7 @@
 | di                        | 93.7      | 98.4       | 96.0        | 92.3       |
 | fs                        | 95.2      | 98.9       | 97.1        | **94.3**       |
 | lh                        | 95.4      | 91.7       | 93.5        | **88.5**       |
-| all_merged                | 96.8      | 90.7       | 93.7        | 88.6       |
+
 
 ## The most frequent and then the highest probability sum
 
@@ -32,7 +33,7 @@
 | di                        | 93.7      | 98.4       | 96.0        | 92.3       |
 | fs                        | 95.1      | 98.8       | 96.9        | 94.0       |
 | lh                        | 95.0      | 91.6       | 93.3        | 88.0       |
-| all_merged                | 97.1      | 91.4       | 94.2        | 89.4       |
+
 
 ## The lowest probability multiplication
 
@@ -44,4 +45,13 @@
 | di                        | 93.5      | 98.4       | 95.9        | 92.2       |
 | fs                        | 94.8      | 98.8       | 96.7        | 93.7       |
 | lh                        | 91.0      | 85.1       | 88.0        | 78.8       |
-| all_merged                | 95.9      | 77.2       | 85.5        | 75.6       |
+
+
+# Results of merged methods against merged gold sets
+
+|                           | Precision | Recall     | F1          | Accuracy   |
+| ------------------------- | --------- | ---------- | ----------- | ---------- |
+| most frequent                | 96.8      | 93.3       | 95.0        | **90.8**       |
+| highest probability sum                | 96.8      | 90.7       | 93.7        | 88.6       |
+| most frequent and then the highest probability sum                | 97.1      | 91.4       | 94.2        | 89.4       |
+| lowest probability multiplication                | 95.9      | 77.2       | 85.5        | 75.6       |
