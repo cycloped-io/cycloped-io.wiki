@@ -115,6 +115,12 @@ Types are sorted by measure and chosen these with maximum score.
 | ------------------------- | --------- | ---------- | ----------- | ---------- |
 | most frequent             | 96.2      | 96.6       | 96.4        | 93.3       |
 
+## With genls to and from reference type (Thing is not excluded)
+
+|                           | Precision | Recall     | F1          | Accuracy   |
+| ------------------------- | --------- | ---------- | ----------- | ---------- |
+| most frequent             | 96.0      | 98.4       | 97.2        | 94.7       |
+
 # Results of merged methods against test sets
 
 ## The most frequent
