@@ -2,7 +2,7 @@
 
 ## The most frequent
 
-|                           | Precision | Recall     | F1          | Accuracy   |
+| Method                    | Precision | Recall     | F1          | Accuracy   |
 | ------------------------- | --------- | ---------- | ----------- | ---------- |
 | cc                        | 92.4      | 98.5       | 95.4        | 91.3       |
 | cd                        | 94.6      | 98.9       | 96.7        | 93.7       |
@@ -13,7 +13,7 @@
 
 ## The highest probability sum
 
-|                           | Precision | Recall     | F1          | Accuracy   |
+| Method                    | Precision | Recall     | F1          | Accuracy   |
 | ------------------------- | --------- | ---------- | ----------- | ---------- |
 | cc                        | 94.3      | 98.2       | 96.2        | **93.0**       |
 | cd                        | 94.9      | 98.4       | 96.6        | 93.5       |
@@ -25,7 +25,7 @@
 
 ## The most frequent and then the highest probability sum
 
-|                           | Precision | Recall     | F1          | Accuracy   |
+| Method                    | Precision | Recall     | F1          | Accuracy   |
 | ------------------------- | --------- | ---------- | ----------- | ---------- |
 | cc                        | 94.3      | 97.6       | 95.9        | 92.5       |
 | cd                        | 94.9      | 98.6       | 96.7        | 93.7       |
@@ -37,7 +37,7 @@
 
 ## The lowest probability multiplication error
 
-|                           | Precision | Recall     | F1          | Accuracy   |
+| Method                    | Precision | Recall     | F1          | Accuracy   |
 | ------------------------- | --------- | ---------- | ----------- | ---------- |
 | cc                        | 94.3      | 98.0       | 96.1        | 92.8       |
 | cd                        | 94.9      | 98.6       | 96.7        | 93.7       |
@@ -47,6 +47,8 @@
 | lh                        | 95.4      | 91.9       | 93.6        | **88.7**       |
 
 # Results of methods against merged gold sets
+
+## The lowest probability multiplication error
 
 | Method                    | Precision | Recall     | F1          | Accuracy   |
 | ------------------------- | --------- | ---------- | ----------- | ---------- |
@@ -71,7 +73,7 @@
 
 ## The most frequent
 
-|                           | Precision | Recall     | F1          | Accuracy   |
+| Test set                  | Precision | Recall     | F1          | Accuracy   |
 | ------------------------- | --------- | ---------- | ----------- | ---------- |
 | cc                        | 97.8      | 98.0       | 97.9        | **96.2**       |
 | cd                        | 97.7      | 96.1       | 96.9        | **94.2**       |
@@ -82,7 +84,7 @@
 
 ## The lowest probability multiplication error
 
-|                           | Precision | Recall     | F1          | Accuracy   |
+| Test set                  | Precision | Recall     | F1          | Accuracy   |
 | ------------------------- | --------- | ---------- | ----------- | ---------- |
 | cc                        | 97.6      | 96.5       | 97.0        | 94.7       |
 | cd                        | 97.5      | 95.1       | 96.2        | 93.0       |
