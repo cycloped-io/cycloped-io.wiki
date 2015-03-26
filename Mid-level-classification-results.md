@@ -46,6 +46,16 @@
 | fs                        | 95.2      | 98.9       | 97.1        | **94.3**       |
 | lh                        | 95.4      | 91.9       | 93.6        | **88.7**       |
 
+# Results of methods against merged gold sets
+
+| Method                    | Precision | Recall     | F1          | Accuracy   |
+| ------------------------- | --------- | ---------- | ----------- | ---------- |
+| cc                        
+| cd                        
+| db                        
+| di                        
+| fs                        
+| lh                        
 
 # Results of merged methods against merged gold sets
 
