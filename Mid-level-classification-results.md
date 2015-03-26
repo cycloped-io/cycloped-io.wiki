@@ -1,3 +1,12 @@
+We have 6 methods of classification. For each one we created test set containing 600 samples. _Merged gold sets_ is a concatenation of all test sets. _Merged methods_ is classification based on all 6 methods without postprocessing.
+
+Measures of choosing mid-level type:
+* the most frequent
+* the highest probability sum
+* the lowest probability multiplication error
+
+Types are sorted by measure and chosen these with maximum score. 
+
 # Results of methods against its gold sets
 
 ## The most frequent
