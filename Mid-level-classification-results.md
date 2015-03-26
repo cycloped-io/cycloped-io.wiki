@@ -109,6 +109,12 @@ Types are sorted by measure and chosen these with maximum score.
 | lowest probability multiplication                | 95.9      | 77.2       | 85.5        | 75.6       |
 | lowest probability multiplication error | 96.8      | 90.5       | 93.6        | 88.4       |
 
+## With genls to reference type
+
+|                           | Precision | Recall     | F1          | Accuracy   |
+| ------------------------- | --------- | ---------- | ----------- | ---------- |
+| most frequent             | 96.2      | 96.6       | 96.4        | 93.3       |
+
 # Results of merged methods against test sets
 
 ## The most frequent
