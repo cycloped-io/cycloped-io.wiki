@@ -48,6 +48,17 @@
 
 # Results of methods against merged gold sets
 
+## The most frequent
+
+| Method | 1 type assigned | more than 1 type assigned | no candidates |
+| ------ | --------------- | ------------------------- | ------------- |
+| cc     | 1899905 | 110706 |  |
+| cd     | 1780879 | 25665 |  |
+| db     | 2969675 | 47765 | 192 |
+| di     | 40968 | 1612 | 86 |
+| fs     | 2124439 | 144058 | 84 |
+| lh     | 3118083 | 306126 | 192 |
+
 ## The lowest probability multiplication error
 
 | Method                    | Precision | Recall     | F1          | Accuracy   | Coverage |
