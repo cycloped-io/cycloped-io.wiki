@@ -76,6 +76,18 @@ Types are sorted by measure and chosen these with maximum score.
 | fs     | 2268581 | 55.5 | 2124439 | 144058 | 84 |
 | lh     | 3424401 | 83.8 | 3118083 | 306126 | 192 |
 
+
+### With genls to reference type
+
+| Method                    | Precision | Recall     | F1          | Accuracy   | Coverage | F1' |
+| ------------------------- | --------- | ---------- | ----------- | ---------- | -------- | ---- |
+| cc                        | 96.5      | 94.4       | 95.4        | 91.4       | 65.0     | 76.0 |
+| cd                        | 97.3      | 95.6       | 96.4        | 93.2       | 59.5     | 72.6 |
+| db                        | 98.2      | 93.8       | 95.9        | 92.4       | 84.1     | 88.1 |
+| di                        | 93.8      | 99.2       | 96.4        | 93.1       | 17.8     | 29.9 |
+| fs                        | 97.7      | 96.3       | 97.0        | 94.3       | 67.3     | 78.6 |
+| lh                        | 97.4      | 91.8       | 94.5        | 90.0       | 93.7     | 91.8 |
+
 ## The lowest probability multiplication error
 
 | Method                    | Precision | Recall     | F1          | Accuracy   | Coverage | F1' |
