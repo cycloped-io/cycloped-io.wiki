@@ -10,6 +10,7 @@ Main papers related to Cyc and YAGO are:
 * G De Melo, F Suchanek, A Pease
  * Integrating YAGO into the Suggested Upper Merged Ontology
  * http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4669688
+ * http://pubman.mpdl.mpg.de/pubman/item/escidoc:1819062/component/escidoc:1840679/MPI-I-2008-5-003.pdf
  * de2008integrating
 * FM Suchanek, G Kasneci, G Weikum
  * Yago: A large ontology from wikipedia and wordnet
