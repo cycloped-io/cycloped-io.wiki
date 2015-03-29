@@ -21,6 +21,7 @@ Main papers related to Cyc and YAGO are:
  * Special issue of the Artificial Intelligence Journal, 2012
  * http://www.mpi-inf.mpg.de/yago-naga/yago/publications/aij.pdf
  * 2013, https://people.mpi-inf.mpg.de/~kberberi/publications/2013-ai.pdf
+ * 2010, https://people.mpi-inf.mpg.de/~kberberi/publications/2010-mpii-tra.pdf
  * hoffart2012yago2
 * Johannes Hoffart, Fabian M. Suchanek, et al.
  * YAGO2: Exploring and Querying World Knowledge in Time, Space, Context, and Many Languages (pdf) 
