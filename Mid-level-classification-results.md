@@ -108,18 +108,21 @@ Types are sorted by measure and chosen these with maximum score.
 | most frequent and then the highest probability sum | 97.1      | 91.4       | 94.2        | 89.4       |
 | lowest probability multiplication                | 95.9      | 77.2       | 85.5        | 75.6       |
 | lowest probability multiplication error | 96.8      | 90.5       | 93.6        | 88.4       |
+| maximum probability |  96.5      | 87.2       | 91.6        | 85.2       |
 
 ## With genls to reference type
 
 |                           | Precision | Recall     | F1          | Accuracy   |
 | ------------------------- | --------- | ---------- | ----------- | ---------- |
 | most frequent             | 96.2      | 96.6       | 96.4        | 93.3       |
+| maximum probability       | 95.9      | 91.2       | 93.5        | 88.2       |
 
 ## With genls to and from reference type (Thing is not excluded)
 
 |                           | Precision | Recall     | F1          | Accuracy   |
 | ------------------------- | --------- | ---------- | ----------- | ---------- |
 | most frequent             | 96.0      | 98.4       | 97.2        | 94.7       |
+| maximum probability       | 95.4      | 95.2       | 95.3        | 91.3       |
 
 # Results of merged methods against test sets
 
