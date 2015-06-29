@@ -6,10 +6,33 @@ Measures:
 2. from aprosio2013
 3. from aprosio2013 - normalized
 
-## Merged methods with voting
+## Merged methods with voting against merged test set
 
 | Measure                   | Precision | Recall     | F1          |
 | ------------------------- | --------- | ---------- | ----------- |
 | 1.                        | 83.2      | 91.0       | 86.9        |
 | 2.                        | 95.0      | 97.7       | 96.3        |
 | 3.                        | 95.9      | 98.1       | 97.0        |
+
+## Methods - measure 3
+
+|                           | Precision | Recall     | F1          |
+| ------------------------- | --------- | ---------- | ----------- |
+| cc                        | 95.8      | 98.4       | 97.1        |
+| cd                        | 96.6      | 98.9       | 97.7        |
+| db                        | 98.3      | 98.2       | 98.3        |
+| di                        | 97.4      | 97.3       | 97.3        |
+| fs                        | 97.6      | 98.5       | 98.0        |
+| lh                        | 94.4      | 96.7       | 95.5        |
+
+
+## Methods against merged test set - measure 3
+
+|                           | Precision | Recall     | F1          |
+| ------------------------- | --------- | ---------- | ----------- |
+| cc                        | 96.2      | 97.6       | 96.9        |
+| cd                        | 96.9      | 98.1       | 97.5        |
+| db                        | 97.6      | 96.7       | 97.1        |
+| di                        | 97.4      | 97.2       | 97.3        |
+| fs                        | 96.9      | 97.8       | 97.4        |
+| lh                        | 95.7      | 95.5       | 95.6        |
