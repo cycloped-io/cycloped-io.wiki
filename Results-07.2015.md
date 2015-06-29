@@ -1,5 +1,7 @@
 # Categories mid-level
 
+If some entity is not classified then it has `#$Thing` assigned.
+
 Measures:
 
 1. simple exact
