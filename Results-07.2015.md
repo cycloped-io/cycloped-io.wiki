@@ -1,4 +1,4 @@
-# Categories mid-level
+# Articles mid-level
 
 If some entity is not classified then it has `#$Thing` assigned.
 
