@@ -41,3 +41,13 @@ Cyc terms with 2 category/ies assigned: 15
 Categories assigned to more than one Cyc term: 85
 
 | 0.00 | 93.5% | 96.2% | 71.5% | 81.0% |
+
+### core_support_article_genls_distance_2.csv
+
+Cyc terms with 1 category/ies assigned: 4138
+
+Cyc terms with 2 category/ies assigned: 8
+
+Categories assigned to more than one Cyc term: 74
+
+| 0.00 | 93.8% | 95.8% | 75.2% | 83.5% |
