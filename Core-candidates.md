@@ -33,3 +33,11 @@ Categories assigned to more than one Cyc term: 100
 | 0.00 | 93.1% | 96.2% | 69.9% | 79.8% |
 
 ### core_support_distance_2.csv
+
+Cyc terms with 1 category/ies assigned: 3944
+
+Cyc terms with 2 category/ies assigned: 15
+
+Categories assigned to more than one Cyc term: 85
+
+| 0.00 | 93.5% | 96.2% | 71.5% | 81.0% |
