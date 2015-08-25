@@ -69,3 +69,21 @@ Categories assigned to more than one Cyc term: 71
 After standard disambiguation:
 
 | 0.00 | 93.9% | 95.3% | 84.0% | 88.7% |
+
+## Fixed Noun
+
+### core_support2_article_genls_distance_2.csv
+
+Cyc terms with 1 category/ies assigned: 4407
+
+Cyc terms with 2 category/ies assigned: 10
+
+Categories assigned to more than one Cyc term: 84
+
+| 0.00 | 93.7% | 96.0% | 77.6% | 84.9% |
+
+After standard disambiguation: | 0.00 | 94.3% | 95.6% | 87.4% | 90.7% |
+
+Fixed reference: | 0.00 | 94.0% | 96.1% | 81.1% | 87.1% |
+
+After standard disambiguation (fixed reference): | 0.00 | 94.6% | 95.8% | 90.0% | 92.2% |
