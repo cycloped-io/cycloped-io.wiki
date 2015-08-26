@@ -31,6 +31,13 @@ wiki$ rake
 
 ## Eponymous links discovery
 
+1. Extract eponymous links based on template inclusion from SQL dumps
+2. Find article names in category names
+3. Filter eponymous links from category-article matches
+4. Convert template-links to common format
+5. Convert category-article matches to common format
+6. Load both to ROD
+
 tl;dr
 
 ```bash
