@@ -15,16 +15,31 @@ tl;dr
 * install Berkeley DB
 
 ```bash
-rlp$ export RLP_DATA_PATH=/path/to/data
-rlp$ export RLP_DB_PATH=/path/to/db
-rlp$ bundle
-rlp$ rake download
-rlp$ cd ../sql-parser
-sql-parser$ bundle
-sql-parser$ rake compile
-sql-parser$ rake
-sql-parser$ cd ../rlp
-rlp$ rake
+wiki$ export WIKI_DATA=/path/to/data
+wiki$ export WIKI_DB=/path/to/db
+wiki$ export WIKI_LANG=en
+wiki$ export WIKI_CONFIG=/path/to/en.yml
+wiki$ bundle
+wiki$ rake download
+wiki$ cd ../sql
+sql$ bundle
+sql$ rake compile
+sql$ rake
+sql$ cd ../wiki
+wiki$ rake
+```
+
+## Eponymous links discovery
+
+tl;dr
+
+```bash
+sql$ rake extract:eponymy # by default is extracted in the default task
+sql$ cd ../compound-categories
+compound-categories$ bundle
+compound-categories$ rake pattern:entities pattern:eponymy
+compound-categories$ cd ../wiki
+wiki$ rake eponymous:templates eponymous:compound load:eponymous_templates load:eponymous_compounds
 ```
 
 ## Category mapping
