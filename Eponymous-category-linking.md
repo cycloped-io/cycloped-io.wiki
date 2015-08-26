@@ -34,7 +34,13 @@ This is why we employed a set of white-list heuristics, indicating that a given 
 * the category name is a plural of the article name (with plural word at the end or inside the category name)
 * the category name ends with 'people' (e.g. Slovenian people - Slovenes)
 
-These heuristics gave **53k new links** vs 73k potential mappings.
+Results
+
+| Year.Month | Potential | Exported |
+|------------|----------:|---------:|
+| 2013.10    |  73k      | 53k      |
+| 2015.03    | 147k      | 112k     |
+
 
 ## Source code
 
