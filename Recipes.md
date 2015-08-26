@@ -38,6 +38,8 @@ wiki$ rake
 5. Convert category-article matches to common format
 6. Load both to ROD
 
+[Full description](/cycloped-io/cycloped-io/wiki/Eponymous-category-linking)
+
 tl;dr
 
 ```bash
