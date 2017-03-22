@@ -77,7 +77,7 @@ export LANGUAGE=en_US.UTF-8
 ### Hadoop JAVA_HOME
 
 ```bash
-sed -i -e "s/# export JAVA_HOME.*/export JAVA_HOME=\/path\/to\/java-8-sun-amd64/" /usr/local/hadoop/etc/hadoop/hadoop-env.sh 
+sed -i -e "s/export JAVA_HOME.*/export JAVA_HOME=\/path\/to\/java-8-sun-amd64/" /usr/local/hadoop/etc/hadoop/hadoop-env.sh 
 exit # hduser session
 ```
 
