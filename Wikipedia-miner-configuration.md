@@ -30,6 +30,12 @@ bin/hadoop fs -put $DATA_PATH/pages-articles.xml input
 bin/hadoop jar $MINER_PATH/wikipedia-miner-hadoop.jar org.wikipedia.miner.extraction.DumpExtractor input/pages-articles.xml input/languages.xml en input/en-sent.bin output
 ```
 
+### Monitoring 
+
+* http://localhost:50070/ – web UI of the NameNode daemon
+* http://localhost:50030/ – web UI of the JobTracker daemon
+* http://localhost:50060/ – web UI of the TaskTracker daemon
+
 ### Obtain summaries
 
 ```bash
