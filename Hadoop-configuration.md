@@ -66,7 +66,7 @@ sudo chmod 750 /home/hadoop/tmp
 sudo su - hduser
 echo '
 export HADOOP_PREFIX=/usr/local/hadoop
-export JAVA_HOME=/usr/lib/jvm/java-6-openjdk-amd64
+export JAVA_HOME=/path/to/java-8-sun-amd64
 export PATH=$PATH:$HADOOP_PREFIX/bin
 export LC_ALL=en_US.UTF-8
 export LANG=en_US.UTF-8
@@ -77,7 +77,7 @@ export LANGUAGE=en_US.UTF-8
 ### Hadoop JAVA_HOME
 
 ```bash
-sed -i -e "s/# export JAVA_HOME.*/export JAVA_HOME=\/usr\/lib\/jvm\/java-6-openjdk-amd64/" /usr/local/hadoop/conf/hadoop-env.sh 
+sed -i -e "s/# export JAVA_HOME.*/export JAVA_HOME=\/path\/to\/java-8-sun-amd64/" /usr/local/hadoop/etc/hadoop/hadoop-env.sh 
 exit # hduser session
 ```
 
