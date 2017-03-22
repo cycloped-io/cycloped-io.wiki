@@ -33,8 +33,7 @@ bin/hadoop jar $MINER_PATH/wikipedia-miner-hadoop.jar org.wikipedia.miner.extrac
 ### Monitoring 
 
 * http://localhost:50070/ – web UI of the NameNode daemon
-* http://localhost:50030/ – web UI of the JobTracker daemon
-* http://localhost:50060/ – web UI of the TaskTracker daemon
+* http://localhost:8088/ – web UI of YARN
 
 ### Obtain summaries
 
