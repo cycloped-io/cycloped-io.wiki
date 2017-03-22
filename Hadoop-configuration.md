@@ -9,11 +9,11 @@ If you wish to use the official Oracle Java, you have to [download it manually](
 
 Direct download & install from command line:
 ```bash
-sudo wget --no-cookies --header "Cookie: gpw_e24=http%3A%2F%2Fwww.oracle.com" http://download.oracle.com/otn-pub/java/jdk/8u121-b13/e9e7ea248e2c4826b92b3f075a80e441/jdk-8u121-linux-x64.tar.gz
-sudo tar -xzf server-jre-7u40-linux-x64.tar.gz
-sudo ln -s jdk1.7.0_40 java-7-sun-amd64
-sudo chown -R root:root java-7-sun-amd64
-sudo rm server-jre-7u40-linux-x64.tar.gz
+sudo wget --no-cookies --header "Cookie: oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/8u121-b13/e9e7ea248e2c4826b92b3f075a80e441/jdk-8u121-linux-x64.tar.gz
+sudo tar -xzf jdk-8u121-linux-x64.tar.gz
+sudo ln -s jdk1.8.0_121 java-8-sun-amd64
+sudo chown -R root:root java-8-sun-amd64
+sudo rm jdk-8u121-linux-x64.tar.gz
 ```
 
 ### Users and groups
