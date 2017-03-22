@@ -98,10 +98,10 @@ echo '<?xml version="1.0"?>
 
 <property>
   <name>fs.default.name</name>
-  <value>hdfs://klon.wzks.uj.edu.pl:54310</value>
+  <value>hdfs://master:54310</value>
 </property>
 </configuration>
-' > /usr/local/hadoop/conf/core-site.xml
+' > /usr/local/hadoop/etc/hadoop/core-site.xml
 ```
 
 mapred-site.xml:
@@ -111,15 +111,15 @@ echo '<?xml version="1.0"?>
 <configuration>
 <property>
   <name>mapred.job.tracker</name>
-  <value>klon.wzks.uj.edu.pl:54311</value>
+  <value>master:54311</value>
 </property>
 <property>
   <name>mapred.child.java.opts</name>
-  <value>-Xmx1536</value>
+  <value>-Xmx3072</value>
 </property>
 
 </configuration>
-' > /usr/local/hadoop/conf/mapred-site.xml
+' > /usr/local/hadoop/etc/hadoop/mapred-site.xml
 ```
 
 hdfs-site.xml
@@ -129,10 +129,10 @@ echo '<?xml version="1.0"?>
 <configuration>
 <property>
   <name>dfs.replication</name>
-  <value>2</value>
+  <value>1</value>
 </property>
 </configuration>
-' > /usr/local/hadoop/conf/hdfs-site.xml
+' > /usr/local/hadoop/etc/hadoop/hdfs-site.xml
 ```
 
 ### HDFS format
