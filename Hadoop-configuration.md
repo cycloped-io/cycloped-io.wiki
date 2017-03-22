@@ -44,6 +44,7 @@ Install from [sources](http://ftp.ps.pl/pub/apache/hadoop/common/hadoop-2.7.3/ha
 ```bash
 cd /usr/local
 sudo wget http://ftp.ps.pl/pub/apache/hadoop/common/hadoop-2.7.3/hadoop-2.7.3.tar.gz?pphdjecjmglnophd
+sudo mv hadoop-2.7.3.tar.gz\?pphdjecjmglnophd hadoop-2.7.3.tar.gz
 sudo tar xzf hadoop-2.7.3.tar.gz
 sudo mv hadoop-2.7.3 hadoop
 sudo chown -R hduser:hadoop hadoop
