@@ -40,12 +40,12 @@ exit # from hduser session
 
 ### Hadoop  Installation
 
-Install from [sources](http://ftp.ps.pl/pub/apache/hadoop/common/hadoop-1.2.1/) - hadoop (without bin):
+Install from [sources](http://ftp.ps.pl/pub/apache/hadoop/common/hadoop-2.7.3/) - hadoop (without bin):
 ```bash
 cd /usr/local
-sudo wget http://ftp.ps.pl/pub/apache/hadoop/common/hadoop-1.2.1/hadoop-1.2.1.tar.gz
-sudo tar xzf hadoop-1.2.1.tar.gz
-sudo mv hadoop-1.2.1 hadoop
+sudo wget http://ftp.ps.pl/pub/apache/hadoop/common/hadoop-2.7.3/hadoop-2.7.3.tar.gz
+sudo tar xzf hadoop-2.7.3.tar.gz
+sudo mv hadoop-2.7.3 hadoop
 sudo chown -R hduser:hadoop hadoop
 ```
 
