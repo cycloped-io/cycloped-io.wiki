@@ -6,8 +6,8 @@
 
 ```bash
 cd /usr/local/hadoop
-bin/start-dfs.sh
-bin/start-mapred.sh
+sbin/start-dfs.sh
+sbin/start-mapred.sh
 ```
 
 ### Upload files
