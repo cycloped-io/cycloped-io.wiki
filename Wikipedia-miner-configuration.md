@@ -7,7 +7,7 @@
 ```bash
 cd /usr/local/hadoop
 sbin/start-dfs.sh
-sbin/start-mapred.sh
+sbin/start-yarn.sh
 ```
 
 ### Upload files
