@@ -2,10 +2,10 @@
 
 1. [Install Ruby](/cycloped-io/cycloped-io/wiki/Tools#wiki-ruby-programming-language)
 1. [Download Wikipedia dumps](/cycloped-io/wiki#download)
-1. [Compile content_offset script](/cycloped-io/wiki/tree/master/sql-parser#ragel)
-1. [Extract data from SQL files](/cycloped-io/wiki/tree/master/sql-parser#scripts)
+1. [Compile content_offset script](/cycloped-io/sql#ragel)
+1. [Extract data from SQL files](/cycloped-io/sql#scripts)
 1. [Install Berkeley DB](/cycloped-io/cycloped-io/wiki/Tools#berkeley-db)
-1. [Load data to ROD](/cycloped-io/wiki/tree/master/rlp#loading)
+1. [Load data to ROD](/cycloped-io/wiki#loading)
 
 [Script dependency graph](http://equationmap.com/#hBI4KuJMgw)
 
