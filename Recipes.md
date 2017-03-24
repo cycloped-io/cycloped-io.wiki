@@ -23,6 +23,7 @@ wiki$ bundle
 wiki$ rake download
 wiki$ cd ../sql
 sql$ bundle
+sql$ sudo apt-get install ragel
 sql$ rake compile
 sql$ rake
 sql$ cd ../wiki
