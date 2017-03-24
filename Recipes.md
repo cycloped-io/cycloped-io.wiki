@@ -1,11 +1,11 @@
 ## Wikipedia data loaded to ROD
 
-1. [Install Ruby](/structureddynamics/wikipedia-umbel/wiki/Tools#wiki-ruby-programming-language)
-1. [Download Wikipedia dumps](/structureddynamics/wikipedia-umbel/tree/master/rlp#download)
-1. [Compile content_offset script](/structureddynamics/wikipedia-umbel/tree/master/sql-parser#ragel)
-1. [Extract data from SQL files](/structureddynamics/wikipedia-umbel/tree/master/sql-parser#scripts)
-1. [Install Berkeley DB](/structureddynamics/wikipedia-umbel/wiki/Tools#berkeley-db)
-1. [Load data to ROD](/structureddynamics/wikipedia-umbel/tree/master/rlp#loading)
+1. [Install Ruby](/cycloped-io/cycloped-io/wiki/Tools#wiki-ruby-programming-language)
+1. [Download Wikipedia dumps](/cycloped-io/wiki/tree/master/rlp#download)
+1. [Compile content_offset script](/cycloped-io/wiki/tree/master/sql-parser#ragel)
+1. [Extract data from SQL files](/cycloped-io/wiki/tree/master/sql-parser#scripts)
+1. [Install Berkeley DB](/cycloped-io/cycloped-io/wiki/Tools#berkeley-db)
+1. [Load data to ROD](/cycloped-io/wiki/tree/master/rlp#loading)
 
 [Script dependency graph](http://equationmap.com/#hBI4KuJMgw)
 
