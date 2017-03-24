@@ -2,6 +2,18 @@
 
 [Obtaining wikipedia data](https://github.com/dnmilne/wikipediaminer/wiki/Obtaining-wikipedia-data)
 
+### Replace Avro library version
+
+There is an issue with the Avro library. Wikipedia Miner uses Avro v. 1.7.5, while at the same time,
+the latest Hatoop is shipped with Avro v. 1.7.4. These libraries are incompatible.
+To make things work as expected, you have to remove the v. 1.7.4 from the Hadoop classpath
+(although some other solutions are possible, none of them worked for us).
+
+```bash
+rm /usr/local/hadoop/share/hadoop/common/lib/avro-1.7.4.jar
+cp ~/avro-1.7.5-cdh5.1.0.jar /usr/local/hadoop/share/hadoop/common/lib/
+```
+
 ### Start the Hadoop services (on master server)
 
 ```bash
