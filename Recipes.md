@@ -1,7 +1,7 @@
 ## Wikipedia data loaded to ROD
 
 1. [Install Ruby](/cycloped-io/cycloped-io/wiki/Tools#wiki-ruby-programming-language)
-1. [Download Wikipedia dumps](/cycloped-io/wiki/tree/master/rlp#download)
+1. [Download Wikipedia dumps](/cycloped-io/wiki#download)
 1. [Compile content_offset script](/cycloped-io/wiki/tree/master/sql-parser#ragel)
 1. [Extract data from SQL files](/cycloped-io/wiki/tree/master/sql-parser#scripts)
 1. [Install Berkeley DB](/cycloped-io/cycloped-io/wiki/Tools#berkeley-db)
