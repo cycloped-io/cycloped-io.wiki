@@ -19,6 +19,7 @@ wiki$ export WIKI_DATA=/path/to/data
 wiki$ export WIKI_DB=/path/to/db
 wiki$ export WIKI_LANG=en
 wiki$ export WIKI_CONFIG=/path/to/en.yml
+wiki$ gem install bundler
 wiki$ bundle
 wiki$ rake download
 wiki$ cd ../sql
